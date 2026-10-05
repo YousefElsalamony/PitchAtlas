@@ -1,0 +1,5 @@
+# Git LFS tracking for heavy Parquet datasets (>50 MB)
+artifacts/gold/matches_enriched.parquet filter=lfs diff=lfs merge=lfs -text
+artifacts/features/features.parquet filter=lfs diff=lfs merge=lfs -text
+artifacts/gold/match_rating_diagnostics.parquet filter=lfs diff=lfs merge=lfs -text
+artifacts/gold/ratings_history.parquet filter=lfs diff=lfs merge=lfs -text

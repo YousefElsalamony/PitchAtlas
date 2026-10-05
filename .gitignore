@@ -1,0 +1,65 @@
+# Raw workbooks & standalone database/tabular dumps
+*.xlsx
+*.xls
+*.xlsm
+*.duckdb
+*.parquet
+
+# Keep versioned lakehouse deliverables & curated datasets
+!artifacts/**/*.json
+!artifacts/**/*.parquet
+!artifacts/pitchatlas.duckdb
+!data/external_harvest/**/*.parquet
+!reports/figures/*.png
+!reports/*.md
+
+# Python & Node caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+src/*.egg-info/
+.venv/
+venv/
+env/
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+frontend/out/
+.turbo/
+
+# OS, logs & local environment secrets
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.local
+.env.*.local
+
+# Local backups & diagnostic scratch (kept on disk, never committed)
+_*backup*/
+*_backup_*/
+AUDIT_REPORT_FULL.txt
+DEEP_BUG_DIAGNOSTIC.txt
+MAP_CODE_DUMP.txt
+PitchAtlas_FixReport.txt
+PITCHATLAS_FULL_CONTEXT.txt
+PitchAtlas_vs_ca7538e.patch
+pitchatlas_logos_v2 (1).html
+scripts/full_audit.py
+scripts/fix_audit_findings.py
+scripts/finish_audit_fixes.py
+scripts/fix_map_and_palestine.py
+scripts/fix_maps_root_cause.py
+scripts/fix_ts_and_cors.py
+scripts/fix_cors_order.py
+scripts/deep_bug_diagnostic.py
+scripts/inspect_map_bugs.py
+scripts/inspect_maps_and_header.py
+scripts/patch_ui_and_inspect.py
+scripts/repair_data_and_portraits.py
+scripts/build_clean_history.py
