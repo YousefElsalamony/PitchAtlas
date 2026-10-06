@@ -1,0 +1,175 @@
+# PitchAtlas global pipeline configuration
+# 38 professional leagues | 4 continents | 31 years (1995/96 - 2026/27)
+version: 1
+
+paths:
+  euro_dir: "D:/Zewail City/Year 2/Semester 1/All Euros data"
+  extra_dir: "D:/Zewail City/Year 2/Semester 1/All Euros data/extra"
+  artifacts_dir: "artifacts"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+
+project:
+  name: "PitchAtlas"
+  version: "1.0.0"
+  seed: 20261225
+  n_jobs: 4
+
+# ---------------------------------------------------------------------------
+# 38 league registry: code, display name, country, continent, tier, pyramid
+# ---------------------------------------------------------------------------
+leagues:
+  # ---- Source A: 22 European leagues (root workbooks, 1995/96 - 2025/26) ----
+  E0:  {name: "Premier League",            country: England,     continent: Europe,        tier: 1, pyramid: england,  source: euro,  format: autumn_spring}
+  E1:  {name: "Championship",              country: England,     continent: Europe,        tier: 2, pyramid: england,  source: euro,  format: autumn_spring}
+  E2:  {name: "League One",                country: England,     continent: Europe,        tier: 3, pyramid: england,  source: euro,  format: autumn_spring}
+  E3:  {name: "League Two",                country: England,     continent: Europe,        tier: 4, pyramid: england,  source: euro,  format: autumn_spring}
+  EC:  {name: "National League",           country: England,     continent: Europe,        tier: 5, pyramid: england,  source: euro,  format: autumn_spring}
+  SC0: {name: "Scottish Premiership",      country: Scotland,    continent: Europe,        tier: 1, pyramid: scotland, source: euro,  format: autumn_spring}
+  SC1: {name: "Scottish Championship",     country: Scotland,    continent: Europe,        tier: 2, pyramid: scotland, source: euro,  format: autumn_spring}
+  SC2: {name: "Scottish League One",       country: Scotland,    continent: Europe,        tier: 3, pyramid: scotland, source: euro,  format: autumn_spring}
+  SC3: {name: "Scottish League Two",       country: Scotland,    continent: Europe,        tier: 4, pyramid: scotland, source: euro,  format: autumn_spring}
+  D1:  {name: "Bundesliga",                country: Germany,     continent: Europe,        tier: 1, pyramid: germany,  source: euro,  format: autumn_spring}
+  D2:  {name: "2. Bundesliga",             country: Germany,     continent: Europe,        tier: 2, pyramid: germany,  source: euro,  format: autumn_spring}
+  I1:  {name: "Serie A",                   country: Italy,       continent: Europe,        tier: 1, pyramid: italy,    source: euro,  format: autumn_spring}
+  I2:  {name: "Serie B",                   country: Italy,       continent: Europe,        tier: 2, pyramid: italy,    source: euro,  format: autumn_spring}
+  SP1: {name: "La Liga",                   country: Spain,       continent: Europe,        tier: 1, pyramid: spain,    source: euro,  format: autumn_spring}
+  SP2: {name: "Segunda Division",          country: Spain,       continent: Europe,        tier: 2, pyramid: spain,    source: euro,  format: autumn_spring}
+  F1:  {name: "Ligue 1",                   country: France,      continent: Europe,        tier: 1, pyramid: france,   source: euro,  format: autumn_spring}
+  F2:  {name: "Ligue 2",                   country: France,      continent: Europe,        tier: 2, pyramid: france,   source: euro,  format: autumn_spring}
+  N1:  {name: "Eredivisie",                country: Netherlands, continent: Europe,        tier: 1, pyramid: netherlands, source: euro, format: autumn_spring}
+  B1:  {name: "Belgian Pro League",        country: Belgium,     continent: Europe,        tier: 1, pyramid: belgium,   source: euro,  format: autumn_spring}
+  P1:  {name: "Primeira Liga",             country: Portugal,    continent: Europe,        tier: 1, pyramid: portugal,  source: euro,  format: autumn_spring}
+  T1:  {name: "Super Lig",                 country: Turkey,      continent: Europe,        tier: 1, pyramid: turkey,    source: euro,  format: autumn_spring}
+  G1:  {name: "Super League Greece",       country: Greece,      continent: Europe,        tier: 1, pyramid: greece,    source: euro,  format: autumn_spring}
+  # ---- Source B: 16 global extra leagues (extra/*.xlsx, 2012 - 2026/27) ------
+  ARG: {name: "Liga Profesional",          country: Argentina,   continent: South America, tier: 1, pyramid: argentina, source: extra, format: hybrid}
+  AUT: {name: "Austrian Bundesliga",       country: Austria,     continent: Europe,        tier: 1, pyramid: austria,   source: extra, format: autumn_spring}
+  BRA: {name: "Serie A",                   country: Brazil,      continent: South America, tier: 1, pyramid: brazil,    source: extra, format: calendar}
+  CHN: {name: "Super League",              country: China,       continent: Asia,          tier: 1, pyramid: china,     source: extra, format: calendar}
+  DNK: {name: "Superliga",                 country: Denmark,     continent: Europe,        tier: 1, pyramid: denmark,   source: extra, format: autumn_spring}
+  FIN: {name: "Veikkausliiga",             country: Finland,     continent: Europe,        tier: 1, pyramid: finland,   source: extra, format: calendar}
+  IRL: {name: "Premier Division",          country: Ireland,     continent: Europe,        tier: 1, pyramid: ireland,   source: extra, format: calendar}
+  JPN: {name: "J1 League",                 country: Japan,       continent: Asia,          tier: 1, pyramid: japan,     source: extra, format: hybrid}
+  MEX: {name: "Liga MX",                   country: Mexico,      continent: North America, tier: 1, pyramid: mexico,    source: extra, format: split}
+  NOR: {name: "Eliteserien",               country: Norway,      continent: Europe,        tier: 1, pyramid: norway,    source: extra, format: calendar}
+  POL: {name: "Ekstraklasa",               country: Poland,      continent: Europe,        tier: 1, pyramid: poland,    source: extra, format: autumn_spring}
+  ROU: {name: "Superliga",                 country: Romania,     continent: Europe,        tier: 1, pyramid: romania,   source: extra, format: autumn_spring}
+  RUS: {name: "Premier League",            country: Russia,      continent: Europe,        tier: 1, pyramid: russia,    source: extra, format: autumn_spring}
+  SWE: {name: "Allsvenskan",               country: Sweden,      continent: Europe,        tier: 1, pyramid: sweden,    source: extra, format: calendar}
+  SWZ: {name: "Super League",              country: Switzerland, continent: Europe,        tier: 1, pyramid: switzerland, source: extra, format: autumn_spring}
+  USA: {name: "MLS",                       country: USA,         continent: North America, tier: 1, pyramid: usa,       source: extra, format: calendar}
+
+pyramids:
+  england:  [E0, E1, E2, E3, EC]
+  scotland: [SC0, SC1, SC2, SC3]
+  germany:  [D1, D2]
+  italy:    [I1, I2]
+  spain:    [SP1, SP2]
+  france:   [F1, F2]
+
+# Live mid-season 2026/27 showcase leagues (verified partial seasons as of Dec 2026)
+live_partial_seasons:
+  season_label: "2026/27"
+  leagues: [AUT, DNK, JPN, MEX, POL, ROU, RUS, SWZ]
+
+# ---------------------------------------------------------------------------
+# Validation & modelling protocol
+# ---------------------------------------------------------------------------
+validation:
+  oos_seasons: ["2021/22", "2022/23", "2023/24", "2024/25", "2025/26"]
+  burn_in_season: "2020/21"
+  rich_track_start: "2019/20"
+  min_train_seasons: 3
+
+arena:
+  seeds: {climatology: 1, dixon_coles: 2, ratings_logit: 3, gbdt: 4, neural: 5, meta_stack: 6}
+  dixon_coles:
+    xi_per_day: 0.0045
+    max_goals: 10
+    train_window_seasons: 4
+  gbdt:
+    n_estimators: 350
+    learning_rate: 0.04
+    num_leaves: 31
+    min_child_samples: 120
+    subsample: 0.8
+    colsample_bytree: 0.8
+  neural:
+    hidden: [128, 64]
+    epochs: 10
+    batch_size: 4096
+    lr: 0.002
+    weight_decay: 0.0001
+  dm_test:
+    hac_lag: 10
+    bootstrap_reps: 400
+    block_length: 20
+
+calibration:
+  target_coverages: [0.90, 0.95]
+  dirichlet_reg: 0.01
+
+ratings:
+  elo:
+    initial: 1500.0
+    k_base: 20.0
+    home_initial_elo: 60.0
+    sigma_initial: 90.0
+    sigma_min: 18.0
+    sigma_process: 2.5
+    tier_gap_elo: 70.0
+    mov_multiplier: true
+  golo:
+    learning_rate: 0.035
+    decay: 0.999
+    initial_home_goals: 1.45
+    initial_away_goals: 1.15
+    hfa_initial: 0.25
+  glicko2:
+    initial_rating: 1500.0
+    initial_rd: 250.0
+    initial_volatility: 0.06
+    tau: 0.5
+  pi_ratings:
+    learning_rate: 0.12
+    decay: 0.998
+    draw_scale: 0.55
+
+simulation:
+  n_sims: 10000
+  seed: 20261225
+  top_k: 4
+  top_k_alt: 5
+  backtest_seasons: ["2023/24", "2024/25", "2025/26"]
+  historical_at_stake:
+    - {league: E0, season: "2021/22", as_of_matchday: 30}
+    - {league: E0, season: "2023/24", as_of_matchday: 30}
+    - {league: SP1, season: "2024/25", as_of_matchday: 30}
+    - {league: D1, season: "2023/24", as_of_matchday: 28}
+
+research:
+  covid:
+    exposed_start: "2020-06-01"
+    exposed_end: "2021-05-31"
+    baseline_seasons: 2
+    ended_early_leagues: [F1, F2, N1]
+  referee:
+    min_matches: 20
+    british_leagues: [E0, E1, E2, E3, EC, SC0, SC1, SC2, SC3]
+  promotion:
+    pyramids: [england, scotland, germany, italy, spain, france]
+    bounce_window: 4
+  rules:
+    var_adoption:
+      D1: "2017/18"
+      I1: "2017/18"
+      SP1: "2018/19"
+      F1: "2018/19"
+      E0: "2019/20"
+    five_subs_start: "2020/21"
+    rich_leagues: [E0, E1, E2, E3, D1, D2, I1, I2, SP1, SP2, F1, F2, SC0, SC1, SC2, SC3, N1, B1, P1, T1, G1]
+
+api:
+  host: "0.0.0.0"
+  port: 8000
