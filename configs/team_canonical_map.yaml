@@ -1,0 +1,82 @@
+# PitchAtlas surgical entity resolution.
+# Only verified aliases of the SAME club are merged (country-scoped).
+# Every entry in `do_not_merge` is asserted distinct in tests/test_entity_resolution.py.
+
+version: 1
+
+# Country-scoped alias -> canonical club name
+merge:
+  England:
+    "Middlesboro": "Middlesbrough"
+    "AFC Telford United": "Telford United"
+  Germany:
+    "F Koln": "FC Koln"
+    "Leipzig": "RB Leipzig"
+  Spain:
+    "Villareal": "Villarreal"
+    "Orense": "Ourense"
+  Greece:
+    "Eth Asteras": "Ethnikos Asteras"
+    "Yiannina": "Giannina"
+    "Kalithea": "Kallithea"
+    "Proodeytiki": "Proodeftiki"
+    "Veroia": "Veria"
+  Netherlands:
+    "Roda": "Roda JC"
+  Portugal:
+    "Campomaior": "Campomaiorense"
+  Belgium:
+    "Molenbeek": "RWD Molenbeek"
+  France:
+    "Red Star 93": "Red Star"
+  Russia:
+    "T. Moscow": "Torpedo Moscow"
+  Argentina:
+    "Colon Santa FE": "Colon Santa Fe"
+  Norway:
+    "Ham-Kam": "HamKam"
+  Romania:
+    "Din. Bucuresti": "Dinamo Bucuresti"
+    "U Craiova": "Univ. Craiova"
+  Sweden:
+    "Osters": "Oster"
+  China:
+    "Guangzhou Evergrande": "Guangzhou FC"
+    "Guangzhou R&F": "Guangzhou City"
+
+# Verified distinct clubs that must NEVER collapse to the same canonical id.
+do_not_merge:
+  - {country: Italy,     a: "Reggiana",          b: "Reggina"}
+  - {country: Portugal,  a: "AVS",               b: "Aves"}
+  - {country: France,    a: "Bastia",            b: "CA Bastia"}
+  - {country: Germany,   a: "Stuttgart",         b: "Stuttgarter K"}
+  - {country: England,   a: "Barnsley",          b: "Burnley"}
+  - {country: Germany,   a: "Aalen",             b: "Ahlen"}
+  - {country: Italy,     a: "Lecce",             b: "Lecco"}
+  - {country: Italy,     a: "Piacenza",          b: "Vicenza"}
+  - {country: Spain,     a: "Celta",             b: "Ceuta"}
+  - {country: Portugal,  a: "Farense",           b: "Feirense"}
+  - {country: Greece,    a: "Olympiakos",        b: "Olympiakos Volou"}
+  # Reserve / B teams are distinct from their senior clubs
+  - {country: Spain,     a: "Ath Madrid",        b: "Ath Madrid B"}
+  - {country: Spain,     a: "Sevilla",           b: "Sevilla B"}
+  - {country: Spain,     a: "Villarreal",        b: "Villarreal B"}
+  - {country: Spain,     a: "Malaga",            b: "Malaga B"}
+  - {country: Spain,     a: "Mallorca",          b: "Mallorca B"}
+  - {country: Spain,     a: "Sociedad",          b: "Sociedad B"}
+  # Cross-league / cross-club lookalikes
+  - {country: Romania,   a: "Univ. Craiova",     b: "U Craiova 1948"}
+  - {country: China,     a: "Guangzhou FC",      b: "Guangzhou City"}
+  - {country: China,     a: "Shanghai Shenhua",  b: "Shanghai Shenxin"}
+  - {country: Brazil,    a: "Atletico GO",       b: "Atletico-MG"}
+  - {country: Brazil,    a: "Atletico-MG",       b: "Athletico-PR"}
+  - {country: Brazil,    a: "Atletico GO",       b: "Athletico-PR"}
+  - {country: Argentina, a: "San Martin S.J.",   b: "San Martin T."}
+  - {country: Poland,    a: "Legia",             b: "Legnica"}
+  - {country: Finland,   a: "PK-35",             b: "PK-35 Vantaa"}
+
+# Explicit mojibake / smart-punctuation fixes applied before ASCII folding
+encoding_fixes:
+  "Preu\u00dfen M\u00fcnster": "Preussen Munster"
+  "King\u2019s Lynn": "King's Lynn"
+  "Andr\u00e9 Stachowiak": "Andre Stachowiak"
