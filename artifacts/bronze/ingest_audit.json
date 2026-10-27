@@ -1,0 +1,497 @@
+{
+  "n_files": 47,
+  "n_euro_files": 31,
+  "n_extra_files": 16,
+  "n_sheets": 672,
+  "n_empty_sheets": 8,
+  "n_columns_dropped_euro": 30635,
+  "n_columns_dropped_extra": 234,
+  "dropped_columns_sha256_euro": [
+    "009b45e13ad55e39fd3245e148b0dc80a6b53989e5979d36aaea2b448aaecb76",
+    "010f7fd854f9fadad81ce4d27a39df5b3632c86382c3117323242ccc801a1e1f",
+    "05db9a5e2c1c3b850f06b31745f630021c7b5aa8572cd30c6bcfb1d78e9f6cbe",
+    "07acf84a1be6e7f702b5d19c1df0ac5f2299723a67eeea8a8453353a4731a33c",
+    "0c7c049b07040c41eb8b298c6a584116bec49053dd51f32766ada9ba82be3cf1",
+    "0ec96960cd7455d8f92742f0d45705557c5f6c08f9bcdd095f146d0a1ef2dc39",
+    "0f436c8304825a18da4bebb02c57e68cb37fca2e2c3a0c0c163f09f418aaf74b",
+    "1156f208f931a4245255915bb5fc09942cf8238cc745dfd361df5ae2ec7791cc",
+    "13e3e0b47fc61f9dfaa493b880ee82f2393cf28a8a8c089f63d8fd4649ba4218",
+    "14f5daad168899f1e57d2e55f0c98eed723ae664efb1f85e6285619f6ed1e3d3"
+  ],
+  "engine_counts": {
+    "xlrd": 474,
+    "openpyxl": 214
+  },
+  "per_file": [
+    {
+      "source": "euro",
+      "file": "all-euro-data-1995-1996.xls",
+      "file_sha256": "680bc0ce4423d30084ac295c13f5e350126d09ee8bdcc43a8e4c6c2cf6c77ae7",
+      "engine": "xlrd",
+      "n_raw": 8832,
+      "n_clean": 5686,
+      "n_columns_raw": 183,
+      "n_columns_dropped": 21
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-1996-1997.xls",
+      "file_sha256": "022263e5b574cd53574ceb9b449574c6ee8fc8202c86952451407372ffab2a7f",
+      "engine": "xlrd",
+      "n_raw": 9936,
+      "n_clean": 6528,
+      "n_columns_raw": 180,
+      "n_columns_dropped": 21
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-1997-1998.xls",
+      "file_sha256": "49b08ab4e140e2140c3b0d4021a4a7b9e8b4fa60a78d1ad716f49f343e0582eb",
+      "engine": "xlrd",
+      "n_raw": 7194,
+      "n_clean": 7194,
+      "n_columns_raw": 180,
+      "n_columns_dropped": 21
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-1998-1999.xls",
+      "file_sha256": "5e9bd0b09e32b472b085758759507cbde7e53c9a325b918664f160530ea14945",
+      "engine": "xlrd",
+      "n_raw": 8760,
+      "n_clean": 7112,
+      "n_columns_raw": 189,
+      "n_columns_dropped": 21
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-1999-2000.xls",
+      "file_sha256": "049229af8227e65d99b2752cdcd760aa7fe83014af0bd44f459e09d3b5df6fe0",
+      "engine": "xlrd",
+      "n_raw": 11592,
+      "n_clean": 7112,
+      "n_columns_raw": 195,
+      "n_columns_dropped": 21
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2000-2001.xls",
+      "file_sha256": "19d47292bc058fdabd180aca7b2bc059660d16c15321f1592a2040f6fca885f5",
+      "engine": "xlrd",
+      "n_raw": 7094,
+      "n_clean": 7094,
+      "n_columns_raw": 656,
+      "n_columns_dropped": 337
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2001-2002.xls",
+      "file_sha256": "41b164aa256a26d2886c893c8cfb60ad542193593ed323721c8ceed2eac134dc",
+      "engine": "xlrd",
+      "n_raw": 7036,
+      "n_clean": 7036,
+      "n_columns_raw": 740,
+      "n_columns_dropped": 421
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2002-2003.xls",
+      "file_sha256": "21b31d27e2d4d29b1cfe291082d63e6e132cbdca30c3fe2b29fa66639cd62e4e",
+      "engine": "xlrd",
+      "n_raw": 7134,
+      "n_clean": 7134,
+      "n_columns_raw": 709,
+      "n_columns_dropped": 455
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2003-2004.xls",
+      "file_sha256": "0744754a69777ca7871fd1e40217ebf0724e3bd0cbca3c9a81593fe99bade215",
+      "engine": "xlrd",
+      "n_raw": 7412,
+      "n_clean": 7340,
+      "n_columns_raw": 932,
+      "n_columns_dropped": 668
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2004-2005.xls",
+      "file_sha256": "e49cf1b062d2433044a8d4d639da51472c6dd602f29114ac4e90a0c40f5171e2",
+      "engine": "xlrd",
+      "n_raw": 7324,
+      "n_clean": 7324,
+      "n_columns_raw": 956,
+      "n_columns_dropped": 692
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2005-2006.xls",
+      "file_sha256": "a5787e764772a364b6c457c5249595413fe3ea48f242a2c7dd2b7109c1f7a03d",
+      "engine": "xlrd",
+      "n_raw": 7786,
+      "n_clean": 7786,
+      "n_columns_raw": 1331,
+      "n_columns_dropped": 1012
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2006-2007.xls",
+      "file_sha256": "9c9a43bf5968ef79864c44503648c4f75b5b9837ec56a7dd9911e20c96dcc564",
+      "engine": "xlrd",
+      "n_raw": 7810,
+      "n_clean": 7810,
+      "n_columns_raw": 1355,
+      "n_columns_dropped": 1020
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2007-2008.xls",
+      "file_sha256": "22dcc8d5543683deb467a7dae31f23ea55a9be4df6f56f44e983cfcd7950d932",
+      "engine": "xlrd",
+      "n_raw": 7810,
+      "n_clean": 7810,
+      "n_columns_raw": 1402,
+      "n_columns_dropped": 1078
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2008-2009.xls",
+      "file_sha256": "dc3f8f5cac7d05c03d42b664b4f47ae91e394241fbddb53f1125cc6eb2dc8aae",
+      "engine": "xlrd",
+      "n_raw": 7810,
+      "n_clean": 7810,
+      "n_columns_raw": 1402,
+      "n_columns_dropped": 1078
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2009-2010.xls",
+      "file_sha256": "5d635d8c24ee2d6faa697b4c73426bd14153249837c011d1ef7617c2212abed9",
+      "engine": "xlrd",
+      "n_raw": 7634,
+      "n_clean": 7634,
+      "n_columns_raw": 1402,
+      "n_columns_dropped": 1078
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2010-2011.xls",
+      "file_sha256": "ec5099e0079a574498677ac15192e0106e2664b971dd3de3dcac06816f0a7829",
+      "engine": "xlrd",
+      "n_raw": 7744,
+      "n_clean": 7744,
+      "n_columns_raw": 1402,
+      "n_columns_dropped": 1078
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2011-2012.xls",
+      "file_sha256": "5dd456623b2066f3312b0e0f32f2ab96529f34185e0fb477ca37f0cdd4fe972c",
+      "engine": "xlrd",
+      "n_raw": 7744,
+      "n_clean": 7744,
+      "n_columns_raw": 1402,
+      "n_columns_dropped": 1078
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2012-2013.xls",
+      "file_sha256": "05959670d95700a2c61cbe87a179f3bbefe77a205a4afbb6c5bf455a968a8bf3",
+      "engine": "xlrd",
+      "n_raw": 7744,
+      "n_clean": 7744,
+      "n_columns_raw": 1457,
+      "n_columns_dropped": 1138
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2013-2014.xls",
+      "file_sha256": "b74b3e1b17d225e05b20317bdbd65cf3858a2fa98dbbcfd062d9857a38eede4b",
+      "engine": "xlrd",
+      "n_raw": 7811,
+      "n_clean": 7810,
+      "n_columns_raw": 1330,
+      "n_columns_dropped": 1006
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2014-2015.xls",
+      "file_sha256": "0d8dc818652a49629c997bc3a2c0e9353aa604a23565f79b335fbf7466ece373",
+      "engine": "xlrd",
+      "n_raw": 7876,
+      "n_clean": 7876,
+      "n_columns_raw": 1330,
+      "n_columns_dropped": 1006
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2015-2016.xls",
+      "file_sha256": "3acd5ec4763e0879f649fccb8ee4dac44915c2dc342a12696ef2e1fb918ede99",
+      "engine": "xlrd",
+      "n_raw": 7810,
+      "n_clean": 7810,
+      "n_columns_raw": 1264,
+      "n_columns_dropped": 940
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2016-2017.xls",
+      "file_sha256": "af33e61f1ee0db4e2612c437c2b4dd95697f5dcd6cc4e16b8d7642fc3655dc6b",
+      "engine": "xlrd",
+      "n_raw": 7810,
+      "n_clean": 7810,
+      "n_columns_raw": 1262,
+      "n_columns_dropped": 946
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2017-2018.xlsx",
+      "file_sha256": "446b5a6652ed1e3fc0ac69dcfb0f6d2f4a772f93f76eb80d313b0cd452661e1f",
+      "engine": "openpyxl",
+      "n_raw": 7810,
+      "n_clean": 7810,
+      "n_columns_raw": 1409,
+      "n_columns_dropped": 952
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2018-2019.xlsx",
+      "file_sha256": "0df60860bbcff1ddc0eb37e65801056a69abb728c69bf82a09f9eb89b790d5a3",
+      "engine": "openpyxl",
+      "n_raw": 7690,
+      "n_clean": 7690,
+      "n_columns_raw": 1343,
+      "n_columns_dropped": 884
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2019-2020.xlsx",
+      "file_sha256": "02678bbd188ee2843f4fe78d3482deb69c6750ed7e1f2ac24374cd0ad0d62852",
+      "engine": "openpyxl",
+      "n_raw": 6904,
+      "n_clean": 6904,
+      "n_columns_raw": 2311,
+      "n_columns_dropped": 1826
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2020-2021.xlsx",
+      "file_sha256": "07980f3002d2f63cca1195eec8945bc819d5a7b43d3e2c1558b957d77b25d358",
+      "engine": "openpyxl",
+      "n_raw": 7648,
+      "n_clean": 7648,
+      "n_columns_raw": 2311,
+      "n_columns_dropped": 1826
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2021-2022.xlsx",
+      "file_sha256": "760758dc677ae425cf1bc6e1a25e489eaf98a562949d995532ec13943cc5d733",
+      "engine": "openpyxl",
+      "n_raw": 7822,
+      "n_clean": 7822,
+      "n_columns_raw": 2311,
+      "n_columns_dropped": 1826
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2022-2023.xlsx",
+      "file_sha256": "86bff3c730b696b2070b8b66e2ad5cc255a5788c7f9f483656e5563a1458e6d8",
+      "engine": "openpyxl",
+      "n_raw": 7830,
+      "n_clean": 7830,
+      "n_columns_raw": 2311,
+      "n_columns_dropped": 1826
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2023-2024.xlsx",
+      "file_sha256": "a6d29a9b1c06c9cbee16d640f54bd98106174f28cb78cf7016e71c6fac8151fa",
+      "engine": "openpyxl",
+      "n_raw": 7800,
+      "n_clean": 7800,
+      "n_columns_raw": 2311,
+      "n_columns_dropped": 1826
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2024-2025.xlsx",
+      "file_sha256": "a0f98ef2d5d6043acc0475880a75fdd29c5c1b06aa675ce417122a68ace2f264",
+      "engine": "openpyxl",
+      "n_raw": 7681,
+      "n_clean": 7681,
+      "n_columns_raw": 2619,
+      "n_columns_dropped": 2134
+    },
+    {
+      "source": "euro",
+      "file": "all-euro-data-2025-2026.xlsx",
+      "file_sha256": "7e51490a1221d5b34cdd56f3d9c3018242800b430d259c5364dd26f7d7d443e0",
+      "engine": "openpyxl",
+      "n_raw": 7647,
+      "n_clean": 7647,
+      "n_columns_raw": 2884,
+      "n_columns_dropped": 2399
+    },
+    {
+      "source": "extra",
+      "file": "ARG.xlsx",
+      "file_sha256": "ded6ac41e0c4a9f0f0366fc6d03a8bb33dc63610e2591ae9c93dca86fbaf255b",
+      "engine": "openpyxl",
+      "n_raw": 6490,
+      "n_clean": 6490,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "AUT.xlsx",
+      "file_sha256": "3eeb5f7953afbb9ad1a250a4c1484a22cbf7f80a952f28a46b54a4e5a0c6f6b7",
+      "engine": "openpyxl",
+      "n_raw": 2734,
+      "n_clean": 2734,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "BRA.xlsx",
+      "file_sha256": "6ab66550f2285589ed4b8bace217feb1f8dfe2f93f12b3841917fd13e7b26c79",
+      "engine": "openpyxl",
+      "n_raw": 5700,
+      "n_clean": 5700,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "CHN.xlsx",
+      "file_sha256": "261809a0de637065652d0a71ec596e1d7c2af2f1d402c832a9954ef8b148cd86",
+      "engine": "openpyxl",
+      "n_raw": 3048,
+      "n_clean": 3048,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "DNK.xlsx",
+      "file_sha256": "610d1bebca30ed22f4731b8e861c4ac30b38a5a11d82e7bb540ce88f89bb2d07",
+      "engine": "openpyxl",
+      "n_raw": 3054,
+      "n_clean": 3054,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "FIN.xlsx",
+      "file_sha256": "4ec766fb32ef1f30614d053cc209d9e0e1b84eb03aa748d8939198f66f778a4e",
+      "engine": "openpyxl",
+      "n_raw": 2723,
+      "n_clean": 2723,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "IRL.xlsx",
+      "file_sha256": "6871171277146c117430bcd75f74a7e22e8eea1808f48fb928364c5c57e16643",
+      "engine": "openpyxl",
+      "n_raw": 2744,
+      "n_clean": 2744,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "JPN.xlsx",
+      "file_sha256": "3c251134a22312b479d2a71450ef0d0d96ee7b524b9571e0309cf8376928b522",
+      "engine": "openpyxl",
+      "n_raw": 4722,
+      "n_clean": 4722,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "MEX.xlsx",
+      "file_sha256": "04697d833a1001b33938b08b227b823145edb5b514aaca5f5eb93883f04f7812",
+      "engine": "openpyxl",
+      "n_raw": 4822,
+      "n_clean": 4822,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "NOR.xlsx",
+      "file_sha256": "6e63f7063254b0b6cf53cc178b3be03e1cccbb67de0fdbd9701afcb606ed142d",
+      "engine": "openpyxl",
+      "n_raw": 3622,
+      "n_clean": 3622,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "POL.xlsx",
+      "file_sha256": "e2623f7deb31710f4d339a5004d527805c3b659a209b7a8ac576c4be895eb73a",
+      "engine": "openpyxl",
+      "n_raw": 4244,
+      "n_clean": 4244,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "ROU.xlsx",
+      "file_sha256": "410dc444ed0b0c5fd58ebd03adc582332c9dede99f2b3518cd138fdde8b82aa8",
+      "engine": "openpyxl",
+      "n_raw": 4341,
+      "n_clean": 4341,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "RUS.xlsx",
+      "file_sha256": "d16c1ac12c5a93c5fe191e8b03dd6b3297997dec9e763227492d84ab7624045a",
+      "engine": "openpyxl",
+      "n_raw": 3416,
+      "n_clean": 3416,
+      "n_columns_raw": 19,
+      "n_columns_dropped": 9
+    },
+    {
+      "source": "extra",
+      "file": "SWE.xlsx",
+      "file_sha256": "2d58c7ded2fe287c6526ec18f65f69949ee616571281f3a08e5ca23440752b1b",
+      "engine": "openpyxl",
+      "n_raw": 3624,
+      "n_clean": 3624,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "SWZ.xlsx",
+      "file_sha256": "df61d71c3bbd49082e5e520fd66d892e9fc489e4810b6e842d9905041bdbc3a8",
+      "engine": "openpyxl",
+      "n_raw": 2782,
+      "n_clean": 2782,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    },
+    {
+      "source": "extra",
+      "file": "USA.xlsx",
+      "file_sha256": "e666e547b03c26c2db6bd21d0abe91b12b1cc752359a0accb7d5ddbfb7c66c86",
+      "engine": "openpyxl",
+      "n_raw": 6354,
+      "n_clean": 6354,
+      "n_columns_raw": 25,
+      "n_columns_dropped": 15
+    }
+  ]
+}
