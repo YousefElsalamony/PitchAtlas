@@ -1,0 +1,50 @@
+[
+  {
+    "match_id": "BRA_2016_1892",
+    "league_code": "BRA",
+    "season_label": "2016",
+    "date": "2016-12-11",
+    "home_team": "Chapecoense-SC",
+    "away_team": "Atletico-MG",
+    "fthg": null,
+    "ftag": null,
+    "ftr": null,
+    "quarantine_reason": "missing_final_score_and_result"
+  },
+  {
+    "match_id": "F2_2025-26_11146",
+    "league_code": "F2",
+    "season_label": "2025/26",
+    "date": "2025-12-05",
+    "home_team": "Bastia",
+    "away_team": "Red Star",
+    "fthg": null,
+    "ftag": null,
+    "ftr": null,
+    "quarantine_reason": "missing_final_score_and_result"
+  },
+  {
+    "match_id": "G1_2014-15_5199",
+    "league_code": "G1",
+    "season_label": "2014/15",
+    "date": "2015-05-10",
+    "home_team": "Niki Volos",
+    "away_team": "OFI",
+    "fthg": null,
+    "ftag": null,
+    "ftr": null,
+    "quarantine_reason": "missing_final_score_and_result"
+  },
+  {
+    "match_id": "G1_2018-19_6122",
+    "league_code": "G1",
+    "season_label": "2018/19",
+    "date": "2019-03-17",
+    "home_team": "Panathinaikos",
+    "away_team": "Olympiakos",
+    "fthg": null,
+    "ftag": null,
+    "ftr": null,
+    "quarantine_reason": "missing_final_score_and_result"
+  }
+]
