@@ -1,0 +1,223 @@
+{
+  "generated_at": "2026-12-25T03:08:04Z",
+  "n_files": 47,
+  "n_sheets": 672,
+  "n_empty_sheets_skipped": 8,
+  "rows": {
+    "excel_rows_read": 308955,
+    "blank_trailing_rows_dropped": 12755,
+    "raw_match_rows": 296200,
+    "quarantined": 4,
+    "silver_clean_rows": 296196
+  },
+  "coverage": {
+    "n_leagues": 38,
+    "n_continents": 4,
+    "continents": [
+      "Asia",
+      "Europe",
+      "North America",
+      "South America"
+    ],
+    "euro_seasons": [
+      "1995/96",
+      "2025/26"
+    ],
+    "euro_n_seasons": 31,
+    "extra_seasons": [
+      "2012",
+      "2026/27"
+    ],
+    "season_start_years": [
+      1995,
+      2026
+    ]
+  },
+  "flags": {
+    "partial_season_rows": 1008,
+    "partial_season_leagues": [
+      "AUT",
+      "DNK",
+      "JPN",
+      "MEX",
+      "POL",
+      "ROU",
+      "RUS",
+      "SWZ"
+    ],
+    "playoff_match_rows": 468,
+    "playoff_leagues": [
+      "AUT",
+      "CHN",
+      "DNK",
+      "FIN",
+      "IRL",
+      "JPN",
+      "NOR",
+      "ROU",
+      "RUS",
+      "SWE",
+      "SWZ",
+      "USA"
+    ],
+    "partial_season_rows_by_league": {
+      "AUT": 96,
+      "DNK": 102,
+      "JPN": 199,
+      "MEX": 167,
+      "POL": 162,
+      "ROU": 159,
+      "RUS": 16,
+      "SWZ": 107
+    }
+  },
+  "repairs": {
+    "stat_repaired_rows": 19,
+    "stat_repaired_by_season": [
+      {
+        "league_code": "E0",
+        "season_label": "2000/01",
+        "n": 2
+      },
+      {
+        "league_code": "E0",
+        "season_label": "2021/22",
+        "n": 1
+      },
+      {
+        "league_code": "E1",
+        "season_label": "2000/01",
+        "n": 5
+      },
+      {
+        "league_code": "E1",
+        "season_label": "2024/25",
+        "n": 1
+      },
+      {
+        "league_code": "E2",
+        "season_label": "2000/01",
+        "n": 2
+      },
+      {
+        "league_code": "E2",
+        "season_label": "2022/23",
+        "n": 1
+      },
+      {
+        "league_code": "E3",
+        "season_label": "2000/01",
+        "n": 2
+      },
+      {
+        "league_code": "EC",
+        "season_label": "2014/15",
+        "n": 1
+      },
+      {
+        "league_code": "EC",
+        "season_label": "2015/16",
+        "n": 1
+      },
+      {
+        "league_code": "SC1",
+        "season_label": "2021/22",
+        "n": 1
+      },
+      {
+        "league_code": "SC1",
+        "season_label": "2024/25",
+        "n": 1
+      },
+      {
+        "league_code": "SP2",
+        "season_label": "2024/25",
+        "n": 1
+      }
+    ],
+    "stat_repair_rule": "HS = max(HS, HST); AS = max(AS, AST) when HST > HS or AST > AS",
+    "htr_mismatches_recomputed": 1,
+    "htr_mismatch_fixtures": [
+      {
+        "match_id": "EC_2007-08_1240",
+        "league_code": "EC",
+        "season_label": "2007/08",
+        "date": "2007-11-17",
+        "home_team": "Oxford",
+        "away_team": "Ebbsfleet",
+        "hthg": 0.0,
+        "htag": 0.0,
+        "htr": "A",
+        "htr_recomputed": "D"
+      }
+    ],
+    "ftr_mismatches_found": 0
+  },
+  "quarantined_matches": [
+    {
+      "match_id": "BRA_2016_1892",
+      "league_code": "BRA",
+      "season_label": "2016",
+      "date": "2016-12-11",
+      "home_team": "Chapecoense-SC",
+      "away_team": "Atletico-MG",
+      "fthg": null,
+      "ftag": null,
+      "ftr": null,
+      "quarantine_reason": "missing_final_score_and_result"
+    },
+    {
+      "match_id": "F2_2025-26_11146",
+      "league_code": "F2",
+      "season_label": "2025/26",
+      "date": "2025-12-05",
+      "home_team": "Bastia",
+      "away_team": "Red Star",
+      "fthg": null,
+      "ftag": null,
+      "ftr": null,
+      "quarantine_reason": "missing_final_score_and_result"
+    },
+    {
+      "match_id": "G1_2014-15_5199",
+      "league_code": "G1",
+      "season_label": "2014/15",
+      "date": "2015-05-10",
+      "home_team": "Niki Volos",
+      "away_team": "OFI",
+      "fthg": null,
+      "ftag": null,
+      "ftr": null,
+      "quarantine_reason": "missing_final_score_and_result"
+    },
+    {
+      "match_id": "G1_2018-19_6122",
+      "league_code": "G1",
+      "season_label": "2018/19",
+      "date": "2019-03-17",
+      "home_team": "Panathinaikos",
+      "away_team": "Olympiakos",
+      "fthg": null,
+      "ftag": null,
+      "ftr": null,
+      "quarantine_reason": "missing_final_score_and_result"
+    }
+  ],
+  "entity_resolution": {
+    "team_names_changed": 3113,
+    "referee_names_changed": 4199,
+    "referees_missing": 221268,
+    "unique_team_ids": 1290,
+    "unique_referee_names": 1131,
+    "raw_unique_team_strings": 1324
+  },
+  "checks": {
+    "zero_missing_final_scores": true,
+    "zero_missing_ftr": true,
+    "zero_sot_gt_shots": true,
+    "zero_htr_mismatches": true,
+    "unique_match_ids": true,
+    "zero_non_football_named_columns": true
+  },
+  "silver_sha256": "96ce859e0607b7e21ca2a667fd81bf387e7c5dde3096f35c0b6a094396a649f4"
+}
