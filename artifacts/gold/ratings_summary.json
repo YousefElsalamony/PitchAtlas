@@ -1,0 +1,437 @@
+{
+  "generated_at": "2026-12-25T03:20:08Z",
+  "n_clubs": 1290,
+  "n_matches_enriched": 296196,
+  "n_leagues_hfa": 38,
+  "n_leagues_dc": 38,
+  "top25_global": [
+    {
+      "world_rank": 1,
+      "team_name": "Bayern Munich",
+      "country": "Germany",
+      "last_league": "D1",
+      "elo": 2004.6140644392294,
+      "elo_sigma": 18.0,
+      "glicko": 2061.671911645867,
+      "pi_overall_post": 0.6821280702688061
+    },
+    {
+      "world_rank": 2,
+      "team_name": "Sp Lisbon",
+      "country": "Portugal",
+      "last_league": "P1",
+      "elo": 1964.9917435299533,
+      "elo_sigma": 18.0,
+      "glicko": 2038.3382111869028,
+      "pi_overall_post": 0.622884330423992
+    },
+    {
+      "world_rank": 3,
+      "team_name": "Arsenal",
+      "country": "England",
+      "last_league": "E0",
+      "elo": 1959.3057101179936,
+      "elo_sigma": 18.0,
+      "glicko": 2091.73794747993,
+      "pi_overall_post": 0.540589150261909
+    },
+    {
+      "world_rank": 4,
+      "team_name": "Olympiakos",
+      "country": "Greece",
+      "last_league": "G1",
+      "elo": 1944.5592295154759,
+      "elo_sigma": 18.0,
+      "glicko": 2033.1260714387913,
+      "pi_overall_post": 0.4520582963040827
+    },
+    {
+      "world_rank": 5,
+      "team_name": "Benfica",
+      "country": "Portugal",
+      "last_league": "P1",
+      "elo": 1939.5828995006125,
+      "elo_sigma": 18.0,
+      "glicko": 2034.1053921811445,
+      "pi_overall_post": 0.6215053155042102
+    },
+    {
+      "world_rank": 6,
+      "team_name": "Barcelona",
+      "country": "Spain",
+      "last_league": "SP1",
+      "elo": 1937.6165426351486,
+      "elo_sigma": 18.0,
+      "glicko": 1971.6143215464006,
+      "pi_overall_post": 0.6433081500997035
+    },
+    {
+      "world_rank": 7,
+      "team_name": "Man City",
+      "country": "England",
+      "last_league": "E0",
+      "elo": 1935.6923750045491,
+      "elo_sigma": 18.0,
+      "glicko": 2057.1145002049257,
+      "pi_overall_post": 0.473218912623797
+    },
+    {
+      "world_rank": 8,
+      "team_name": "Inter",
+      "country": "Italy",
+      "last_league": "I1",
+      "elo": 1933.2419427865036,
+      "elo_sigma": 18.0,
+      "glicko": 1989.13607526243,
+      "pi_overall_post": 0.5798864256160599
+    },
+    {
+      "world_rank": 9,
+      "team_name": "Galatasaray",
+      "country": "Turkey",
+      "last_league": "T1",
+      "elo": 1930.5501092488967,
+      "elo_sigma": 18.0,
+      "glicko": 2019.4284210766195,
+      "pi_overall_post": 0.5585745531831205
+    },
+    {
+      "world_rank": 10,
+      "team_name": "PSV Eindhoven",
+      "country": "Netherlands",
+      "last_league": "N1",
+      "elo": 1926.620838955048,
+      "elo_sigma": 18.0,
+      "glicko": 1982.0861594642256,
+      "pi_overall_post": 0.5957392186678151
+    },
+    {
+      "world_rank": 11,
+      "team_name": "Paris SG",
+      "country": "France",
+      "last_league": "F1",
+      "elo": 1922.0981943623617,
+      "elo_sigma": 18.0,
+      "glicko": 1940.1053777566335,
+      "pi_overall_post": 0.523016073898269
+    },
+    {
+      "world_rank": 12,
+      "team_name": "AEK",
+      "country": "Greece",
+      "last_league": "G1",
+      "elo": 1913.2319816724091,
+      "elo_sigma": 18.0,
+      "glicko": 2037.4643366139999,
+      "pi_overall_post": 0.45746941198641133
+    },
+    {
+      "world_rank": 13,
+      "team_name": "Celtic",
+      "country": "Scotland",
+      "last_league": "SC0",
+      "elo": 1903.4956692367825,
+      "elo_sigma": 18.0,
+      "glicko": 1988.2066794303819,
+      "pi_overall_post": 0.5677815335759197
+    },
+    {
+      "world_rank": 14,
+      "team_name": "Porto",
+      "country": "Portugal",
+      "last_league": "P1",
+      "elo": 1898.3654054007734,
+      "elo_sigma": 18.0,
+      "glicko": 2018.1830264312935,
+      "pi_overall_post": 0.596481702696076
+    },
+    {
+      "world_rank": 15,
+      "team_name": "Club Brugge",
+      "country": "Belgium",
+      "last_league": "B1",
+      "elo": 1892.318767271024,
+      "elo_sigma": 18.0,
+      "glicko": 1953.339764162569,
+      "pi_overall_post": 0.5505526513526567
+    },
+    {
+      "world_rank": 16,
+      "team_name": "Fenerbahce",
+      "country": "Turkey",
+      "last_league": "T1",
+      "elo": 1891.1659611008,
+      "elo_sigma": 18.0,
+      "glicko": 1998.5513790022899,
+      "pi_overall_post": 0.5338353751180697
+    },
+    {
+      "world_rank": 17,
+      "team_name": "Real Madrid",
+      "country": "Spain",
+      "last_league": "SP1",
+      "elo": 1887.0388832450953,
+      "elo_sigma": 18.0,
+      "glicko": 1922.0798566429992,
+      "pi_overall_post": 0.5451111909281185
+    },
+    {
+      "world_rank": 18,
+      "team_name": "PAOK",
+      "country": "Greece",
+      "last_league": "G1",
+      "elo": 1884.3958040043353,
+      "elo_sigma": 18.0,
+      "glicko": 1992.2701876162641,
+      "pi_overall_post": 0.35820231651038814
+    },
+    {
+      "world_rank": 19,
+      "team_name": "Zenit",
+      "country": "Russia",
+      "last_league": "RUS",
+      "elo": 1883.4075593243872,
+      "elo_sigma": 18.228034677168186,
+      "glicko": 1849.6524467322831,
+      "pi_overall_post": 0.4698252377556654
+    },
+    {
+      "world_rank": 20,
+      "team_name": "Bodo/Glimt",
+      "country": "Norway",
+      "last_league": "NOR",
+      "elo": 1868.2880722507653,
+      "elo_sigma": 18.0,
+      "glicko": 1929.6729478198936,
+      "pi_overall_post": 0.5627966112784912
+    },
+    {
+      "world_rank": 21,
+      "team_name": "St. Gilloise",
+      "country": "Belgium",
+      "last_league": "B1",
+      "elo": 1867.1073255462877,
+      "elo_sigma": 18.0,
+      "glicko": 1949.0777096055333,
+      "pi_overall_post": 0.5399965240309805
+    },
+    {
+      "world_rank": 22,
+      "team_name": "Dortmund",
+      "country": "Germany",
+      "last_league": "D1",
+      "elo": 1845.1742228599417,
+      "elo_sigma": 18.0,
+      "glicko": 1912.297518398954,
+      "pi_overall_post": 0.4055802376247419
+    },
+    {
+      "world_rank": 23,
+      "team_name": "Rangers",
+      "country": "Scotland",
+      "last_league": "SC0",
+      "elo": 1845.0068919992127,
+      "elo_sigma": 18.0,
+      "glicko": 1908.4267166404434,
+      "pi_overall_post": 0.39273387632314494
+    },
+    {
+      "world_rank": 24,
+      "team_name": "Krasnodar",
+      "country": "Russia",
+      "last_league": "RUS",
+      "elo": 1833.3998849601217,
+      "elo_sigma": 18.22790613884781,
+      "glicko": 1817.6647139772476,
+      "pi_overall_post": 0.4153401083274255
+    },
+    {
+      "world_rank": 25,
+      "team_name": "Viking",
+      "country": "Norway",
+      "last_league": "NOR",
+      "elo": 1831.1965665672485,
+      "elo_sigma": 18.0,
+      "glicko": 1894.3590958704972,
+      "pi_overall_post": 0.4918037695782197
+    }
+  ],
+  "elo_conservation": {
+    "mean_elo_latest": 1459.2942860872824,
+    "median_elo_latest": 1446.2599280810468,
+    "max_elo": 2004.6140644392294,
+    "min_elo": 946.3715861659851,
+    "mean_golo_att": -0.12898385905332552,
+    "mean_golo_def": -0.02157326102460169
+  },
+  "hfa_top10_goals": [
+    {
+      "league_code": "ROU",
+      "country": "Romania",
+      "latest_season": "2026/27",
+      "hfa_goals_latest": 0.5191308026920815,
+      "home_win_pct_latest": 0.4968553459119497,
+      "draw_pct_latest": 0.2389937106918239,
+      "home_points_share_latest": 0.6264236902050114
+    },
+    {
+      "league_code": "NOR",
+      "country": "Norway",
+      "latest_season": "2026",
+      "hfa_goals_latest": 0.49241028680854715,
+      "home_win_pct_latest": 0.5,
+      "draw_pct_latest": 0.2,
+      "home_points_share_latest": 0.6071428571428572
+    },
+    {
+      "league_code": "BRA",
+      "country": "Brazil",
+      "latest_season": "2026",
+      "hfa_goals_latest": 0.4566482797223788,
+      "home_win_pct_latest": 0.4868421052631579,
+      "draw_pct_latest": 0.2631578947368421,
+      "home_points_share_latest": 0.6298076923076924
+    },
+    {
+      "league_code": "CHN",
+      "country": "China",
+      "latest_season": "2026",
+      "hfa_goals_latest": 0.441260748980799,
+      "home_win_pct_latest": 0.45416666666666666,
+      "draw_pct_latest": 0.25833333333333336,
+      "home_points_share_latest": 0.5911854103343465
+    },
+    {
+      "league_code": "USA",
+      "country": "USA",
+      "latest_season": "2026",
+      "hfa_goals_latest": 0.41989192582195217,
+      "home_win_pct_latest": 0.4721189591078067,
+      "draw_pct_latest": 0.24535315985130113,
+      "home_points_share_latest": 0.6032388663967612
+    },
+    {
+      "league_code": "SC0",
+      "country": "Scotland",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.38696394644289,
+      "home_win_pct_latest": 0.4473684210526316,
+      "draw_pct_latest": 0.2675438596491228,
+      "home_points_share_latest": 0.5890850722311397
+    },
+    {
+      "league_code": "N1",
+      "country": "Netherlands",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.38679930982853805,
+      "home_win_pct_latest": 0.4444444444444444,
+      "draw_pct_latest": 0.26143790849673204,
+      "home_points_share_latest": 0.5823389021479713
+    },
+    {
+      "league_code": "SP1",
+      "country": "Spain",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.3674713426908445,
+      "home_win_pct_latest": 0.48947368421052634,
+      "draw_pct_latest": 0.24473684210526317,
+      "home_points_share_latest": 0.6217765042979944
+    },
+    {
+      "league_code": "POL",
+      "country": "Poland",
+      "latest_season": "2026/27",
+      "hfa_goals_latest": 0.35996882822303544,
+      "home_win_pct_latest": 0.48148148148148145,
+      "draw_pct_latest": 0.21604938271604937,
+      "home_points_share_latest": 0.5964523281596452
+    },
+    {
+      "league_code": "F1",
+      "country": "France",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.3544660113430409,
+      "home_win_pct_latest": 0.46078431372549017,
+      "draw_pct_latest": 0.24509803921568626,
+      "home_points_share_latest": 0.5907473309608541
+    }
+  ],
+  "hfa_bottom5_goals": [
+    {
+      "league_code": "SC1",
+      "country": "Scotland",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.21384022770658875,
+      "home_win_pct_latest": 0.3888888888888889,
+      "draw_pct_latest": 0.3388888888888889,
+      "home_points_share_latest": 0.5657620041753654
+    },
+    {
+      "league_code": "D1",
+      "country": "Germany",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.20348071721787597,
+      "home_win_pct_latest": 0.43790849673202614,
+      "draw_pct_latest": 0.24509803921568626,
+      "home_points_share_latest": 0.5658362989323843
+    },
+    {
+      "league_code": "E3",
+      "country": "England",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.16883920358177673,
+      "home_win_pct_latest": 0.42028985507246375,
+      "draw_pct_latest": 0.24818840579710144,
+      "home_points_share_latest": 0.5483870967741935
+    },
+    {
+      "league_code": "I1",
+      "country": "Italy",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.1288077864387338,
+      "home_win_pct_latest": 0.3894736842105263,
+      "draw_pct_latest": 0.26052631578947366,
+      "home_points_share_latest": 0.5216138328530259
+    },
+    {
+      "league_code": "SC2",
+      "country": "Scotland",
+      "latest_season": "2025/26",
+      "hfa_goals_latest": 0.1016778297581892,
+      "home_win_pct_latest": 0.4166666666666667,
+      "draw_pct_latest": 0.2722222222222222,
+      "home_points_share_latest": 0.5580448065173116
+    }
+  ],
+  "dc_checks": {
+    "n_leagues": 38,
+    "max_abs_matrix_sum_error": 4.440892098500626e-16,
+    "min_matrix_entry": 2.8274174535964377e-20,
+    "rho_range": [
+      -0.2,
+      0.03704229868280767
+    ],
+    "gamma_range": [
+      0.10194976283366151,
+      0.5410982459514901
+    ]
+  },
+  "league_season_eval_mean": {
+    "elo_rps": 0.21191,
+    "elo_logloss": 1.03635,
+    "golo_rps": 0.21029,
+    "golo_logloss": 1.02259,
+    "glicko_rps": 0.21873,
+    "glicko_logloss": 1.05044,
+    "pi_rps": 0.21689,
+    "pi_logloss": 1.04225,
+    "dc_rps": 0.225,
+    "dc_logloss": 1.07741
+  },
+  "sha256": {
+    "matches_enriched": "615dca81ceb74a8287cc33e95a6f7f5f99b8fdc9ee58dcea6082a904562773e1",
+    "team_ratings_latest": "afa709f830b850d6f5c33f61c7b9b0edf7688cdf01d89e2fbcfac723c171c4d5",
+    "ratings_history": "d31188fcd4c020845e3df5dd6f12a7ae0de71dd8990bffd5b224e354849b5b89",
+    "league_hfa_history": "739c92fa553589bf593776433502f229f44a456ee7defc2f55bb472161bfc226"
+  }
+}
