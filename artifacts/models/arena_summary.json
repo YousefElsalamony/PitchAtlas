@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-12-25T03:29:01Z",
+  "n_matches_total": 296196,
+  "n_oos_matches": 62130,
+  "oos_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "burnin_year": 2020,
+  "oos_years_note": "European seasons 2021/22-2025/26 and calendar-year leagues seasons 2021-2025 (all selected by season_start_year).",
+  "models": [
+    "climatology",
+    "dixon_coles",
+    "ratings_logit",
+    "gbdt",
+    "neural",
+    "meta_stack"
+  ],
+  "n_features": 59,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "model": "ratings_logit",
+      "rps": 0.20867772866673376,
+      "logloss": 1.0178759188312279,
+      "brier": 0.609908054599846,
+      "ece": 0.009326571833803417,
+      "accuracy": 0.4919845485272815,
+      "raw_rps": 0.208606928655241,
+      "raw_logloss": 1.0176818235472138,
+      "dir_rps": 0.20883569633722618,
+      "dir_logloss": 1.0183925159282734
+    },
+    {
+      "rank": 2,
+      "model": "meta_stack",
+      "rps": 0.20873121112014223,
+      "logloss": 1.0178678326604644,
+      "brier": 0.6099309740707675,
+      "ece": 0.006635906655517753,
+      "accuracy": 0.49031063898277805,
+      "raw_rps": 0.20873315820783558,
+      "raw_logloss": 1.017867073111287,
+      "dir_rps": 0.2087409453873499,
+      "dir_logloss": 1.0179567967962697
+    },
+    {
+      "rank": 3,
+      "model": "neural",
+      "rps": 0.20891336626521462,
+      "logloss": 1.018968431435775,
+      "brier": 0.6106164725263259,
+      "ece": 0.009175484860931664,
+      "accuracy": 0.49069692580074037,
+      "raw_rps": 0.2088326419405884,
+      "raw_logloss": 1.0189314174215174,
+      "dir_rps": 0.208964240447278,
+      "dir_logloss": 1.0186701784738803
+    },
+    {
+      "rank": 4,
+      "model": "gbdt",
+      "rps": 0.20906208190706885,
+      "logloss": 1.0194129773271017,
+      "brier": 0.6109222357732913,
+      "ece": 0.011468331648771448,
+      "accuracy": 0.49122807017543857,
+      "raw_rps": 0.20895026142231682,
+      "raw_logloss": 1.0193769819176794,
+      "dir_rps": 0.20923973909643018,
+      "dir_logloss": 1.0198468694256735
+    },
+    {
+      "rank": 5,
+      "model": "dixon_coles",
+      "rps": 0.21684304184687653,
+      "logloss": 1.0453377337401744,
+      "brier": 0.627839404172934,
+      "ece": 0.01674416377111675,
+      "accuracy": 0.46814743280218896,
+      "raw_rps": 0.2179276079452554,
+      "raw_logloss": 1.0515222891863636,
+      "dir_rps": 0.216446160131399,
+      "dir_logloss": 1.0437261040460688
+    },
+    {
+      "rank": 6,
+      "model": "climatology",
+      "rps": 0.228116864333687,
+      "logloss": 1.0752192485155432,
+      "brier": 0.650553026884057,
+      "ece": 0.01466635092134066,
+      "accuracy": 0.4358602929341703,
+      "raw_rps": 0.22837371497140804,
+      "raw_logloss": 1.07560831242554,
+      "dir_rps": 0.22828653782333883,
+      "dir_logloss": 1.0752412107193026
+    }
+  ],
+  "winner_by_rps": "ratings_logit",
+  "winner_rps": 0.20867772866673376,
+  "goal_metrics": [
+    {
+      "model": "dixon_coles",
+      "n": 62130,
+      "poisson_deviance": 1.207914600361858,
+      "mae_home_goals": 0.9759429634884583,
+      "mae_away_goals": 0.869462077553635,
+      "mae_goals": 0.9227025205210466,
+      "mean_lambda_home": 1.4379949738214388,
+      "mean_lambda_away": 1.1467120922644616,
+      "mean_actual_home": 1.4915177852889103,
+      "mean_actual_away": 1.194736842105263
+    },
+    {
+      "model": "neural",
+      "n": 62130,
+      "poisson_deviance": 1.1229367236968735,
+      "mae_home_goals": 0.9494777828459768,
+      "mae_away_goals": 0.8462226310118603,
+      "mae_goals": 0.8978502069289186,
+      "mean_lambda_home": 1.4912805453688747,
+      "mean_lambda_away": 1.1803728803582147,
+      "mean_actual_home": 1.4915177852889103,
+      "mean_actual_away": 1.194736842105263
+    },
+    {
+      "model": "golo",
+      "n": 62130,
+      "poisson_deviance": 1.1439446368111597,
+      "mae_home_goals": 0.9706591922501999,
+      "mae_away_goals": 0.8506223428453097,
+      "mae_goals": 0.9106407675477548,
+      "mean_lambda_home": 1.5663666216935583,
+      "mean_lambda_away": 1.1626423269685848,
+      "mean_actual_home": 1.4915177852889103,
+      "mean_actual_away": 1.194736842105263
+    }
+  ],
+  "dm_significant_pairs_calibrated_fdr_05": 13,
+  "dm_n_pairs": 15,
+  "conformal_summary": [
+    {
+      "method": "APS",
+      "target_coverage": 0.9,
+      "empirical_coverage": 0.9022712886371195,
+      "avg_set_size": 2.5165867370476467
+    },
+    {
+      "method": "APS",
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9512590256096645,
+      "avg_set_size": 2.718197131116762
+    },
+    {
+      "method": "LAC",
+      "target_coverage": 0.9,
+      "empirical_coverage": 0.9013432467518534,
+      "avg_set_size": 2.485103050200092
+    },
+    {
+      "method": "LAC",
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9505616530947246,
+      "avg_set_size": 2.702452605491004
+    }
+  ],
+  "timings_seconds": {
+    "climatology": 0.2,
+    "dixon_coles": 35.5,
+    "ratings_logit": 10.0,
+    "gbdt": 89.6,
+    "neural": 36.4
+  },
+  "runtime_seconds": 214.1,
+  "sha256": {
+    "arena_predictions.parquet": "02916eec438f9b192c8ec6008c18bcf3f5615a7a0d48cdd222f8041ffe7320bc",
+    "arena_leaderboard.parquet": "4cd6928f1d1786c17d9e2369f78f7971ac48c3dae06e813c1d637bab330d7ce8",
+    "arena_league_metrics.parquet": "ae24abc880e8ebe1250587246811789e07bea085ebb00889b301b828cd9a5df7",
+    "arena_season_metrics.parquet": "a079537b1dee6b92b540b4bc2d8fc5b64572d4909fa9f3eafde98702a4ce2eb5",
+    "dm_tests.parquet": "5ebe1dc9febfcd556e73a533a0069a08612157c3ab2a4b34f5793305dd2ccdba",
+    "conformal_sets.parquet": "c0f26c662dfcdd98e4acb8bda6a99644189403f768523c9dd259642e69fa78a7",
+    "goal_metrics.parquet": "b062067a0afa1d97cec12f081ebe7ea33be534967bde67d2c48d982d8daea514"
+  }
+}
