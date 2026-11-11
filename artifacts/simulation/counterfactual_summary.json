@@ -1,0 +1,316 @@
+{
+  "generated_at": "2026-12-25T03:47:41Z",
+  "n_sims": 10000,
+  "seed": 20261225,
+  "seed_policy": "Common random numbers: each league's baseline replay uses the same seed and fixture set as the live 2026/27 season twin, and every scenario re-ranks the same sampled scorelines with only the stated structural change.",
+  "leagues": [
+    {
+      "league_code": "AUT",
+      "as_of_date": "2026-12-13",
+      "teams": 12,
+      "remaining_fixtures": 86,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "SK Rapid",
+        "title_prob_before": 0.6422,
+        "title_prob_after": 0.754,
+        "delta_title_prob": 0.11180000000000001
+      },
+      "neutral_venue": {
+        "gamma": 0.28411629112890585,
+        "mean_abs_delta_title_prob": 0.0029833333333333357,
+        "largest_title_prob_drop": -0.0126
+      },
+      "promotion_shock": {
+        "replaced_club": "A. Lustenau",
+        "relegation_prob_before": 0.9968,
+        "promoted_xi_relegation_prob_after": 0.9878,
+        "delta_relegation_prob": -0.009000000000000008,
+        "max_abs_spillover_title_prob": 0.005600000000000049,
+        "promoted_xi_attack": -0.19999999999999998,
+        "promoted_xi_defence_weakness": 0.20000000000000004
+      },
+      "seconds": 0.5
+    },
+    {
+      "league_code": "DNK",
+      "as_of_date": "2026-12-07",
+      "teams": 12,
+      "remaining_fixtures": 72,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "Midtjylland",
+        "title_prob_before": 0.9097,
+        "title_prob_after": 0.9542,
+        "delta_title_prob": 0.044500000000000095
+      },
+      "neutral_venue": {
+        "gamma": 0.2996235480161373,
+        "mean_abs_delta_title_prob": 0.003133333333333327,
+        "largest_title_prob_drop": -0.018799999999999928
+      },
+      "promotion_shock": {
+        "replaced_club": "Lyngby",
+        "relegation_prob_before": 0.9657,
+        "promoted_xi_relegation_prob_after": 0.9834,
+        "delta_relegation_prob": 0.01770000000000005,
+        "max_abs_spillover_title_prob": 0.002700000000000001,
+        "promoted_xi_attack": -0.20000000000000004,
+        "promoted_xi_defence_weakness": 0.2
+      },
+      "seconds": 0.4
+    },
+    {
+      "league_code": "JPN",
+      "as_of_date": "2026-12-19",
+      "teams": 20,
+      "remaining_fixtures": 181,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "FC Tokyo",
+        "title_prob_before": 0.8444,
+        "title_prob_after": 0.9057,
+        "delta_title_prob": 0.06129999999999991
+      },
+      "neutral_venue": {
+        "gamma": 0.24471960732039175,
+        "mean_abs_delta_title_prob": 0.0007599999999999972,
+        "largest_title_prob_drop": -0.006699999999999998
+      },
+      "promotion_shock": {
+        "replaced_club": "Avispa Fukuoka",
+        "relegation_prob_before": 0.9862,
+        "promoted_xi_relegation_prob_after": 0.9731,
+        "delta_relegation_prob": -0.0131,
+        "max_abs_spillover_title_prob": 0.005199999999999996,
+        "promoted_xi_attack": -0.2,
+        "promoted_xi_defence_weakness": 0.2
+      },
+      "seconds": 1.1
+    },
+    {
+      "league_code": "MEX",
+      "as_of_date": "2026-12-14",
+      "teams": 18,
+      "remaining_fixtures": 174,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "Cruz Azul",
+        "title_prob_before": 0.8347,
+        "title_prob_after": 0.9069,
+        "delta_title_prob": 0.07220000000000004
+      },
+      "neutral_venue": {
+        "gamma": 0.40378217874244043,
+        "mean_abs_delta_title_prob": 0.007011111111111113,
+        "largest_title_prob_drop": -0.06220000000000003
+      },
+      "promotion_shock": {
+        "replaced_club": "Atlante",
+        "relegation_prob_before": 0.8777,
+        "promoted_xi_relegation_prob_after": 0.7662,
+        "delta_relegation_prob": -0.11150000000000004,
+        "max_abs_spillover_title_prob": 0.013900000000000023,
+        "promoted_xi_attack": -0.2,
+        "promoted_xi_defence_weakness": 0.2
+      },
+      "seconds": 0.9
+    },
+    {
+      "league_code": "POL",
+      "as_of_date": "2026-12-17",
+      "teams": 18,
+      "remaining_fixtures": 144,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "Lech Poznan",
+        "title_prob_before": 0.7827,
+        "title_prob_after": 0.8573,
+        "delta_title_prob": 0.0746
+      },
+      "neutral_venue": {
+        "gamma": 0.3356246173741645,
+        "mean_abs_delta_title_prob": 0.0025555555555555605,
+        "largest_title_prob_drop": -0.022999999999999993
+      },
+      "promotion_shock": {
+        "replaced_club": "Radomiak Radom",
+        "relegation_prob_before": 0.8418,
+        "promoted_xi_relegation_prob_after": 0.874,
+        "delta_relegation_prob": 0.032200000000000006,
+        "max_abs_spillover_title_prob": 0.007300000000000001,
+        "promoted_xi_attack": -0.2,
+        "promoted_xi_defence_weakness": 0.2
+      },
+      "seconds": 0.7
+    },
+    {
+      "league_code": "ROU",
+      "as_of_date": "2026-12-21",
+      "teams": 16,
+      "remaining_fixtures": 134,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "Univ. Craiova",
+        "title_prob_before": 0.9455,
+        "title_prob_after": 0.9718,
+        "delta_title_prob": 0.02629999999999999
+      },
+      "neutral_venue": {
+        "gamma": 0.34495805078654174,
+        "mean_abs_delta_title_prob": 0.0004999999999999981,
+        "largest_title_prob_drop": -0.0032999999999999696
+      },
+      "promotion_shock": {
+        "replaced_club": "FC Voluntari",
+        "relegation_prob_before": 0.9994,
+        "promoted_xi_relegation_prob_after": 0.9965,
+        "delta_relegation_prob": -0.0028999999999999027,
+        "max_abs_spillover_title_prob": 0.0014999999999999979,
+        "promoted_xi_attack": -0.20000000000000004,
+        "promoted_xi_defence_weakness": 0.2
+      },
+      "seconds": 0.7
+    },
+    {
+      "league_code": "RUS",
+      "as_of_date": "2026-08-02",
+      "teams": 16,
+      "remaining_fixtures": 224,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "Zenit",
+        "title_prob_before": 0.7885,
+        "title_prob_after": 0.8749,
+        "delta_title_prob": 0.08640000000000003
+      },
+      "neutral_venue": {
+        "gamma": 0.31749323676125313,
+        "mean_abs_delta_title_prob": 0.004449999999999997,
+        "largest_title_prob_drop": -0.035599999999999965
+      },
+      "promotion_shock": {
+        "replaced_club": "Rodina Moscow",
+        "relegation_prob_before": 0.9958,
+        "promoted_xi_relegation_prob_after": 0.4313,
+        "delta_relegation_prob": -0.5645,
+        "max_abs_spillover_title_prob": 0.0030999999999999917,
+        "promoted_xi_attack": -0.2,
+        "promoted_xi_defence_weakness": 0.2
+      },
+      "seconds": 1.1
+    },
+    {
+      "league_code": "SWZ",
+      "as_of_date": "2026-12-20",
+      "teams": 12,
+      "remaining_fixtures": 105,
+      "n_sims": 10000,
+      "xg_boost": {
+        "focal_team": "Young Boys",
+        "title_prob_before": 0.4963,
+        "title_prob_after": 0.6092,
+        "delta_title_prob": 0.11289999999999994
+      },
+      "neutral_venue": {
+        "gamma": 0.2641683115869427,
+        "mean_abs_delta_title_prob": 0.004883333333333335,
+        "largest_title_prob_drop": -0.029299999999999993
+      },
+      "promotion_shock": {
+        "replaced_club": "Vaduz",
+        "relegation_prob_before": 0.9978,
+        "promoted_xi_relegation_prob_after": 0.9995,
+        "delta_relegation_prob": 0.0017000000000000348,
+        "max_abs_spillover_title_prob": 0.0013000000000000025,
+        "promoted_xi_attack": -0.19999999999999998,
+        "promoted_xi_defence_weakness": 0.2
+      },
+      "seconds": 0.6
+    }
+  ],
+  "aggregate": [
+    {
+      "scenario": "neutral_venue",
+      "objective": "title",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.003214516129032258,
+      "max_abs_delta": 0.06220000000000003,
+      "mean_delta": 1.9025999413939173e-18
+    },
+    {
+      "scenario": "neutral_venue",
+      "objective": "top_k",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.004951612903225804,
+      "max_abs_delta": 0.05840000000000001,
+      "mean_delta": -2.7979410902851727e-20
+    },
+    {
+      "scenario": "neutral_venue",
+      "objective": "relegation",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.0036483870967741923,
+      "max_abs_delta": 0.034400000000000014,
+      "mean_delta": 2.972812408427996e-20
+    },
+    {
+      "scenario": "promotion_shock",
+      "objective": "title",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.0006919354838709691,
+      "max_abs_delta": 0.013900000000000023,
+      "mean_delta": 6.435264507655897e-19
+    },
+    {
+      "scenario": "promotion_shock",
+      "objective": "top_k",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.0029403225806451617,
+      "max_abs_delta": 0.033199999999999896,
+      "mean_delta": 1.2870529015311795e-18
+    },
+    {
+      "scenario": "promotion_shock",
+      "objective": "relegation",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.012803225806451613,
+      "max_abs_delta": 0.5645,
+      "mean_delta": 1.269565769716897e-18
+    },
+    {
+      "scenario": "xg_boost_0_2",
+      "objective": "title",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.009517741935483872,
+      "max_abs_delta": 0.11289999999999994,
+      "mean_delta": 0.0
+    },
+    {
+      "scenario": "xg_boost_0_2",
+      "objective": "top_k",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.0026822580645161293,
+      "max_abs_delta": 0.025500000000000023,
+      "mean_delta": 7.834235052798483e-19
+    },
+    {
+      "scenario": "xg_boost_0_2",
+      "objective": "relegation",
+      "n_league_team_rows": 124,
+      "mean_abs_delta": 0.001487096774193549,
+      "max_abs_delta": 0.010200000000000015,
+      "mean_delta": -7.099775516598626e-19
+    }
+  ],
+  "scenario_definitions": {
+    "xg_boost_0_2": "Title favourite of each live league gets +0.2 expected goals in every remaining fixture it plays; opponents' lambdas unchanged.",
+    "neutral_venue": "Home-field advantage removed from all remaining fixtures via home lambda -> home lambda * exp(-gamma) from the league's time-decayed Dixon-Coles fit.",
+    "promotion_shock": "Club with highest baseline relegation probability replaced by a synthetic promoted-calibre squad (attack = league mean - 0.20, defence weakness = league mean + 0.20) inheriting its points and goal record."
+  },
+  "caveats": "All scenarios are model-conditional simulations on the constructed remaining-fixture template; they are illustrative structural what-ifs, not causal field experiments, and share Monte Carlo noise of 10,000 draws per league.",
+  "runtime_seconds": 6.0,
+  "sha256": {
+    "counterfactual_effects.parquet": "92813fb47170613216cb5d80e7cea7473517c31dc4037f2419dc7792bda1bc9d"
+  }
+}
