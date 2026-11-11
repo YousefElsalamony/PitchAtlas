@@ -1,0 +1,171 @@
+{
+  "generated_at": "2026-12-25T03:31:10Z",
+  "status": "ok",
+  "error": null,
+  "n_train_rows": 267902,
+  "n_explain_rows": 1500,
+  "explain_season": "season_start_year == 2024 (out-of-training)",
+  "shap_global_parquet": "artifacts/models/shap_global.parquet",
+  "top15_features": [
+    {
+      "feature": "elo_diff_prior",
+      "mean_abs_shap": 0.09632812118438012,
+      "mean_abs_shap_home": 0.16297420865853274,
+      "mean_abs_shap_draw": 0.032811453662617875,
+      "mean_abs_shap_away": 0.09319870123198977
+    },
+    {
+      "feature": "elo_diff_hfa",
+      "mean_abs_shap": 0.06983543427347473,
+      "mean_abs_shap_home": 0.04370069062938432,
+      "mean_abs_shap_draw": 0.009821926375730086,
+      "mean_abs_shap_away": 0.15598368581530975
+    },
+    {
+      "feature": "golo_lambda_diff",
+      "mean_abs_shap": 0.027059253878322403,
+      "mean_abs_shap_home": 0.046157556952650045,
+      "mean_abs_shap_draw": 0.008537659433222903,
+      "mean_abs_shap_away": 0.026482545249094262
+    },
+    {
+      "feature": "season_gd_diff",
+      "mean_abs_shap": 0.01870688806304613,
+      "mean_abs_shap_home": 0.029708123636403044,
+      "mean_abs_shap_draw": 0.005538543798757975,
+      "mean_abs_shap_away": 0.020873996753977355
+    },
+    {
+      "feature": "home_winrate",
+      "mean_abs_shap": 0.016172657279039042,
+      "mean_abs_shap_home": 0.02269932680757293,
+      "mean_abs_shap_draw": 0.00935192095502436,
+      "mean_abs_shap_away": 0.016466724074519837
+    },
+    {
+      "feature": "away_winrate",
+      "mean_abs_shap": 0.01596075649294941,
+      "mean_abs_shap_home": 0.014507238291593564,
+      "mean_abs_shap_draw": 0.006160540658103573,
+      "mean_abs_shap_away": 0.027214490529151095
+    },
+    {
+      "feature": "matches_played_diff",
+      "mean_abs_shap": 0.015803676650609867,
+      "mean_abs_shap_home": 0.02708013222857556,
+      "mean_abs_shap_draw": 0.005523418558695844,
+      "mean_abs_shap_away": 0.014807479164558194
+    },
+    {
+      "feature": "golo_lambda_away",
+      "mean_abs_shap": 0.014663200396977702,
+      "mean_abs_shap_home": 0.003203276934200941,
+      "mean_abs_shap_draw": 0.009600249442069062,
+      "mean_abs_shap_away": 0.031186074814663102
+    },
+    {
+      "feature": "away_matches_played",
+      "mean_abs_shap": 0.013062276522786577,
+      "mean_abs_shap_home": 0.016329952796637074,
+      "mean_abs_shap_draw": 0.005517239924719257,
+      "mean_abs_shap_away": 0.017339636847003403
+    },
+    {
+      "feature": "league_home_win_prior",
+      "mean_abs_shap": 0.011941310521727946,
+      "mean_abs_shap_home": 0.009752462174865398,
+      "mean_abs_shap_draw": 0.0031694159959151365,
+      "mean_abs_shap_away": 0.022902053394403307
+    },
+    {
+      "feature": "home_ppg_ewma",
+      "mean_abs_shap": 0.011800462371533057,
+      "mean_abs_shap_home": 0.018246971230574106,
+      "mean_abs_shap_draw": 0.007077461345886887,
+      "mean_abs_shap_away": 0.010076954538138177
+    },
+    {
+      "feature": "league_away_win_prior",
+      "mean_abs_shap": 0.011555140703231869,
+      "mean_abs_shap_home": 0.009891041552488619,
+      "mean_abs_shap_draw": 0.0034885430616213723,
+      "mean_abs_shap_away": 0.021285837495585616
+    },
+    {
+      "feature": "home_season_gd",
+      "mean_abs_shap": 0.009835738223320442,
+      "mean_abs_shap_home": 0.00968727611146822,
+      "mean_abs_shap_draw": 0.003327572433632316,
+      "mean_abs_shap_away": 0.016492366124860793
+    },
+    {
+      "feature": "dynamic_hfa_elo",
+      "mean_abs_shap": 0.008823559340525105,
+      "mean_abs_shap_home": 0.008880231919721654,
+      "mean_abs_shap_draw": 0.0038530720879191536,
+      "mean_abs_shap_away": 0.013737374013934508
+    },
+    {
+      "feature": "away_season_ppg",
+      "mean_abs_shap": 0.00875892207759827,
+      "mean_abs_shap_home": 0.014745317251527315,
+      "mean_abs_shap_draw": 0.00486798089868193,
+      "mean_abs_shap_away": 0.0066634680825855665
+    }
+  ],
+  "mean_abs_shap_all_features": 0.009535515247603335,
+  "feature_importance_top10": [
+    {
+      "feature": "elo_diff_prior",
+      "gain_share": 0.26927788296893135,
+      "split": 819
+    },
+    {
+      "feature": "elo_diff_hfa",
+      "gain_share": 0.21875799765391118,
+      "split": 649
+    },
+    {
+      "feature": "golo_lambda_diff",
+      "gain_share": 0.042182624512267376,
+      "split": 633
+    },
+    {
+      "feature": "glicko_diff",
+      "gain_share": 0.024459432019959298,
+      "split": 509
+    },
+    {
+      "feature": "season_gd_diff",
+      "gain_share": 0.016425429072932773,
+      "split": 646
+    },
+    {
+      "feature": "home_winrate",
+      "gain_share": 0.014405721259697834,
+      "split": 792
+    },
+    {
+      "feature": "away_winrate",
+      "gain_share": 0.014170676274162882,
+      "split": 817
+    },
+    {
+      "feature": "matches_played_diff",
+      "gain_share": 0.013581641841824466,
+      "split": 811
+    },
+    {
+      "feature": "golo_lambda_away",
+      "gain_share": 0.01296907323481097,
+      "split": 631
+    },
+    {
+      "feature": "league_away_win_prior",
+      "gain_share": 0.012944970966884135,
+      "split": 707
+    }
+  ],
+  "gbdt_final_booster_sha256": "746992983bd93b4fd61582f675bfe9b33b49c8fba74745bbf708e04aa795f12c",
+  "runtime_seconds": 67.8
+}
