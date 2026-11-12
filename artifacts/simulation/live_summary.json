@@ -1,0 +1,195 @@
+{
+  "generated_at": "2026-12-25T03:47:15Z",
+  "season_label": "2026/27",
+  "n_sims": 10000,
+  "seed": 20261225,
+  "leagues": [
+    {
+      "league_code": "AUT",
+      "as_of_date": "2026-12-13",
+      "played_matches": 96,
+      "n_remaining": 86,
+      "teams": 12,
+      "title_favourite": "SK Rapid",
+      "title_favourite_prob": 0.6422,
+      "second_favourite": "LASK",
+      "second_favourite_prob": 0.1791,
+      "top4_favourite": "Salzburg",
+      "n_sims": 10000,
+      "seconds": 2.2
+    },
+    {
+      "league_code": "DNK",
+      "as_of_date": "2026-12-07",
+      "played_matches": 102,
+      "n_remaining": 72,
+      "teams": 12,
+      "title_favourite": "Midtjylland",
+      "title_favourite_prob": 0.9097,
+      "second_favourite": "FC Copenhagen",
+      "second_favourite_prob": 0.0391,
+      "top4_favourite": "Midtjylland",
+      "n_sims": 10000,
+      "seconds": 1.8
+    },
+    {
+      "league_code": "JPN",
+      "as_of_date": "2026-12-19",
+      "played_matches": 199,
+      "n_remaining": 181,
+      "teams": 20,
+      "title_favourite": "FC Tokyo",
+      "title_favourite_prob": 0.8444,
+      "second_favourite": "Sanfrecce Hiroshima",
+      "second_favourite_prob": 0.1021,
+      "top4_favourite": "FC Tokyo",
+      "n_sims": 10000,
+      "seconds": 7.3
+    },
+    {
+      "league_code": "MEX",
+      "as_of_date": "2026-12-14",
+      "played_matches": 167,
+      "n_remaining": 174,
+      "teams": 18,
+      "title_favourite": "Cruz Azul",
+      "title_favourite_prob": 0.8347,
+      "second_favourite": "Toluca",
+      "second_favourite_prob": 0.0948,
+      "top4_favourite": "Cruz Azul",
+      "n_sims": 10000,
+      "seconds": 5.6
+    },
+    {
+      "league_code": "POL",
+      "as_of_date": "2026-12-17",
+      "played_matches": 162,
+      "n_remaining": 144,
+      "teams": 18,
+      "title_favourite": "Lech Poznan",
+      "title_favourite_prob": 0.7827,
+      "second_favourite": "Gornik Zabrze",
+      "second_favourite_prob": 0.184,
+      "top4_favourite": "Lech Poznan",
+      "n_sims": 10000,
+      "seconds": 4.7
+    },
+    {
+      "league_code": "ROU",
+      "as_of_date": "2026-12-21",
+      "played_matches": 159,
+      "n_remaining": 134,
+      "teams": 16,
+      "title_favourite": "Univ. Craiova",
+      "title_favourite_prob": 0.9455,
+      "second_favourite": "FC Rapid Bucuresti",
+      "second_favourite_prob": 0.0345,
+      "top4_favourite": "Univ. Craiova",
+      "n_sims": 10000,
+      "seconds": 4.2
+    },
+    {
+      "league_code": "RUS",
+      "as_of_date": "2026-08-02",
+      "played_matches": 16,
+      "n_remaining": 224,
+      "teams": 16,
+      "title_favourite": "Zenit",
+      "title_favourite_prob": 0.7885,
+      "second_favourite": "Krasnodar",
+      "second_favourite_prob": 0.2014,
+      "top4_favourite": "Zenit",
+      "n_sims": 10000,
+      "seconds": 8.9
+    },
+    {
+      "league_code": "SWZ",
+      "as_of_date": "2026-12-20",
+      "played_matches": 107,
+      "n_remaining": 105,
+      "teams": 12,
+      "title_favourite": "Young Boys",
+      "title_favourite_prob": 0.4963,
+      "second_favourite": "Lugano",
+      "second_favourite_prob": 0.4419,
+      "top4_favourite": "Young Boys",
+      "n_sims": 10000,
+      "seconds": 3.0
+    }
+  ],
+  "fixture_construction": {
+    "AUT": {
+      "template_season": "2025/26",
+      "played_matches": 96,
+      "remaining_fixtures": 86,
+      "teams": 12,
+      "remaining_min_per_team": 6,
+      "remaining_max_per_team": 16,
+      "fallback_double_round_robin": false
+    },
+    "DNK": {
+      "template_season": "2025/26",
+      "played_matches": 102,
+      "remaining_fixtures": 72,
+      "teams": 12,
+      "remaining_min_per_team": 5,
+      "remaining_max_per_team": 15,
+      "fallback_double_round_robin": false
+    },
+    "JPN": {
+      "template_season": "2025",
+      "played_matches": 199,
+      "remaining_fixtures": 181,
+      "teams": 20,
+      "remaining_min_per_team": 18,
+      "remaining_max_per_team": 19,
+      "fallback_double_round_robin": false
+    },
+    "MEX": {
+      "template_season": "2025/26",
+      "played_matches": 167,
+      "remaining_fixtures": 174,
+      "teams": 18,
+      "remaining_min_per_team": 16,
+      "remaining_max_per_team": 25,
+      "fallback_double_round_robin": false
+    },
+    "POL": {
+      "template_season": "2025/26",
+      "played_matches": 162,
+      "remaining_fixtures": 144,
+      "teams": 18,
+      "remaining_min_per_team": 16,
+      "remaining_max_per_team": 16,
+      "fallback_double_round_robin": false
+    },
+    "ROU": {
+      "template_season": "2025/26",
+      "played_matches": 159,
+      "remaining_fixtures": 134,
+      "teams": 16,
+      "remaining_min_per_team": 10,
+      "remaining_max_per_team": 21,
+      "fallback_double_round_robin": false
+    },
+    "RUS": {
+      "template_season": "2025/26",
+      "played_matches": 16,
+      "remaining_fixtures": 224,
+      "teams": 16,
+      "remaining_min_per_team": 28,
+      "remaining_max_per_team": 28,
+      "fallback_double_round_robin": false
+    },
+    "SWZ": {
+      "template_season": "2025/26",
+      "played_matches": 107,
+      "remaining_fixtures": 105,
+      "teams": 12,
+      "remaining_min_per_team": 4,
+      "remaining_max_per_team": 20,
+      "fallback_double_round_robin": false
+    }
+  },
+  "fixture_construction_note": "Remaining fixtures are constructed (not present in source data): prior-season directed pair-count template with a one-home-fixture floor per ordered pair, minus matches already played in the partial 2026/27 season; residual per-team imbalance reflects split formats and promotions."
+}
