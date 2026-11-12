@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-25T03:47:35Z",
+  "n_sims": 10000,
+  "seed": 20261225,
+  "cases": [
+    {
+      "league_code": "E0",
+      "season_label": "2021/22",
+      "as_of_date": "2022-04-08",
+      "as_of_matchday": 30,
+      "played_matches": 300,
+      "remaining_matches": 80,
+      "teams": 20,
+      "top_k": 4,
+      "n_releg": 3,
+      "case_type": "historical_at_stake",
+      "seconds": 3.5,
+      "final_table_top4": [
+        {
+          "team": "Man City",
+          "pts": 93.0,
+          "gd": 73.0,
+          "gf": 99.0
+        },
+        {
+          "team": "Liverpool",
+          "pts": 92.0,
+          "gd": 68.0,
+          "gf": 94.0
+        },
+        {
+          "team": "Chelsea",
+          "pts": 74.0,
+          "gd": 43.0,
+          "gf": 76.0
+        },
+        {
+          "team": "Tottenham",
+          "pts": 71.0,
+          "gd": 29.0,
+          "gf": 69.0
+        }
+      ]
+    },
+    {
+      "league_code": "E0",
+      "season_label": "2023/24",
+      "as_of_date": "2024-04-03",
+      "as_of_matchday": 30,
+      "played_matches": 300,
+      "remaining_matches": 80,
+      "teams": 20,
+      "top_k": 4,
+      "n_releg": 3,
+      "case_type": "historical_at_stake",
+      "seconds": 3.7,
+      "final_table_top4": [
+        {
+          "team": "Man City",
+          "pts": 91.0,
+          "gd": 62.0,
+          "gf": 96.0
+        },
+        {
+          "team": "Arsenal",
+          "pts": 89.0,
+          "gd": 62.0,
+          "gf": 91.0
+        },
+        {
+          "team": "Liverpool",
+          "pts": 82.0,
+          "gd": 45.0,
+          "gf": 86.0
+        },
+        {
+          "team": "Aston Villa",
+          "pts": 68.0,
+          "gd": 15.0,
+          "gf": 76.0
+        }
+      ]
+    },
+    {
+      "league_code": "SP1",
+      "season_label": "2024/25",
+      "as_of_date": "2025-04-11",
+      "as_of_matchday": 30,
+      "played_matches": 300,
+      "remaining_matches": 80,
+      "teams": 20,
+      "top_k": 4,
+      "n_releg": 3,
+      "case_type": "historical_at_stake",
+      "seconds": 3.1,
+      "final_table_top4": [
+        {
+          "team": "Barcelona",
+          "pts": 88.0,
+          "gd": 63.0,
+          "gf": 102.0
+        },
+        {
+          "team": "Real Madrid",
+          "pts": 84.0,
+          "gd": 40.0,
+          "gf": 78.0
+        },
+        {
+          "team": "Ath Madrid",
+          "pts": 76.0,
+          "gd": 38.0,
+          "gf": 68.0
+        },
+        {
+          "team": "Ath Bilbao",
+          "pts": 70.0,
+          "gd": 25.0,
+          "gf": 54.0
+        }
+      ]
+    },
+    {
+      "league_code": "D1",
+      "season_label": "2023/24",
+      "as_of_date": "2024-04-07",
+      "as_of_matchday": 28,
+      "played_matches": 252,
+      "remaining_matches": 54,
+      "teams": 18,
+      "top_k": 4,
+      "n_releg": 3,
+      "case_type": "historical_at_stake",
+      "seconds": 1.7,
+      "final_table_top4": [
+        {
+          "team": "Leverkusen",
+          "pts": 90.0,
+          "gd": 65.0,
+          "gf": 89.0
+        },
+        {
+          "team": "Stuttgart",
+          "pts": 73.0,
+          "gd": 39.0,
+          "gf": 78.0
+        },
+        {
+          "team": "Bayern Munich",
+          "pts": 72.0,
+          "gd": 49.0,
+          "gf": 94.0
+        },
+        {
+          "team": "RB Leipzig",
+          "pts": 65.0,
+          "gd": 38.0,
+          "gf": 77.0
+        }
+      ]
+    },
+    {
+      "league_code": "E0",
+      "season_label": "2024/25",
+      "as_of_date": "2025-04-05",
+      "as_of_matchday": 30,
+      "played_matches": 300,
+      "remaining_matches": 80,
+      "teams": 20,
+      "top_k": 4,
+      "n_releg": 3,
+      "case_type": "backtest_season",
+      "seconds": 3.9,
+      "final_table_top4": [
+        {
+          "team": "Liverpool",
+          "pts": 84.0,
+          "gd": 45.0,
+          "gf": 86.0
+        },
+        {
+          "team": "Arsenal",
+          "pts": 74.0,
+          "gd": 35.0,
+          "gf": 69.0
+        },
+        {
+          "team": "Man City",
+          "pts": 71.0,
+          "gd": 28.0,
+          "gf": 72.0
+        },
+        {
+          "team": "Chelsea",
+          "pts": 69.0,
+          "gd": 21.0,
+          "gf": 64.0
+        }
+      ]
+    },
+    {
+      "league_code": "E0",
+      "season_label": "2025/26",
+      "as_of_date": "2026-03-15",
+      "as_of_matchday": 30,
+      "played_matches": 300,
+      "remaining_matches": 80,
+      "teams": 20,
+      "top_k": 4,
+      "n_releg": 3,
+      "case_type": "backtest_season",
+      "seconds": 3.7,
+      "final_table_top4": [
+        {
+          "team": "Arsenal",
+          "pts": 85.0,
+          "gd": 44.0,
+          "gf": 71.0
+        },
+        {
+          "team": "Man City",
+          "pts": 78.0,
+          "gd": 42.0,
+          "gf": 77.0
+        },
+        {
+          "team": "Man United",
+          "pts": 71.0,
+          "gd": 19.0,
+          "gf": 69.0
+        },
+        {
+          "team": "Aston Villa",
+          "pts": 65.0,
+          "gd": 7.0,
+          "gf": 56.0
+        }
+      ]
+    }
+  ],
+  "backvalidation_overall": [
+    {
+      "case_type": "backtest_season",
+      "n_cases": 2,
+      "n_objective_rows": 8,
+      "mean_brier": 0.026794570875,
+      "mean_brier_uniform_base_rate": 0.13062500000000002,
+      "mean_brier_skill_vs_base": 0.7948740985645933
+    },
+    {
+      "case_type": "historical_at_stake",
+      "n_cases": 4,
+      "n_objective_rows": 16,
+      "mean_brier": 0.015531568486111112,
+      "mean_brier_uniform_base_rate": 0.13326967592592595,
+      "mean_brier_skill_vs_base": 0.8834575954492162
+    }
+  ],
+  "backvalidation_by_objective": [
+    {
+      "case_type": "backtest_season",
+      "objective": "relegation",
+      "n_cases": 2,
+      "mean_brier": 0.008845997000000001,
+      "mean_brier_uniform_base_rate": 0.1275,
+      "mean_brier_skill_vs_base": 0.930619631372549
+    },
+    {
+      "case_type": "backtest_season",
+      "objective": "title",
+      "n_cases": 2,
+      "mean_brier": 4.269800000000005e-05,
+      "mean_brier_uniform_base_rate": 0.04749999999999999,
+      "mean_brier_skill_vs_base": 0.999101094736842
+    },
+    {
+      "case_type": "backtest_season",
+      "objective": "top_k",
+      "n_cases": 2,
+      "mean_brier": 0.050718641499999995,
+      "mean_brier_uniform_base_rate": 0.16000000000000006,
+      "mean_brier_skill_vs_base": 0.6830084906250001
+    },
+    {
+      "case_type": "backtest_season",
+      "objective": "top_k_alt",
+      "n_cases": 2,
+      "mean_brier": 0.047570947,
+      "mean_brier_uniform_base_rate": 0.1875,
+      "mean_brier_skill_vs_base": 0.7462882826666666
+    },
+    {
+      "case_type": "historical_at_stake",
+      "objective": "relegation",
+      "n_cases": 4,
+      "mean_brier": 0.02392996408333333,
+      "mean_brier_uniform_base_rate": 0.13034722222222223,
+      "mean_brier_skill_vs_base": 0.8164137012253596
+    },
+    {
+      "case_type": "historical_at_stake",
+      "objective": "title",
+      "n_cases": 4,
+      "mean_brier": 0.0165224615,
+      "mean_brier_uniform_base_rate": 0.04874228395061728,
+      "mean_brier_skill_vs_base": 0.6610240604084217
+    },
+    {
+      "case_type": "historical_at_stake",
+      "objective": "top_k",
+      "n_cases": 4,
+      "mean_brier": 0.016906895333333335,
+      "mean_brier_uniform_base_rate": 0.16320987654320993,
+      "mean_brier_skill_vs_base": 0.8964100966717096
+    },
+    {
+      "case_type": "historical_at_stake",
+      "objective": "top_k_alt",
+      "n_cases": 4,
+      "mean_brier": 0.0047669530277777775,
+      "mean_brier_uniform_base_rate": 0.19077932098765432,
+      "mean_brier_skill_vs_base": 0.9750132613791709
+    }
+  ],
+  "definition": "As-of state = first as_of_matchday * floor(n_teams/2) matches in chronological order. Actual season-end standings use points, goal difference, goals scored, then club name. Objectives: title, top_k, top_k_alt, relegation (bottom n_releg: 3 for 18-20 club leagues, 2 for <=17 clubs). Brier skill compares against the uniform base-rate forecast of each objective."
+}
