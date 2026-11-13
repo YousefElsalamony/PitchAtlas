@@ -1,0 +1,321 @@
+{
+  "generated_at": "2026-12-25T03:34:41Z",
+  "study": "Home Advantage over 31 years",
+  "n_matches": 294720,
+  "n_seasons": 32,
+  "n_leagues": 38,
+  "season_range": [
+    1995,
+    2026
+  ],
+  "first_season": {
+    "season": "1995/96",
+    "home_win_pct": 0.470277875483644,
+    "home_goal_advantage": 0.4903271192402392,
+    "home_pts_share": 0.6194227416542907
+  },
+  "last_season": {
+    "season": "2026",
+    "home_win_pct": 0.45032310177705975,
+    "home_goal_advantage": 0.3711631663974152,
+    "home_pts_share": 0.5905802450908018
+  },
+  "peak_home_goal_advantage": {
+    "season": "1996/97",
+    "value": 0.4970894607843137
+  },
+  "trough_home_goal_advantage": {
+    "season": "2020",
+    "value": 0.20075690899489526
+  },
+  "first10_mean_home_goal_advantage": 0.4450470847921165,
+  "last10_mean_home_goal_advantage": 0.30221292367824,
+  "season_trends": [
+    {
+      "outcome": "home_goal_advantage",
+      "level": "season",
+      "term": "const",
+      "coef": 0.46223422445941387,
+      "std_err": 0.014633248362026185,
+      "t": 31.587943635189614,
+      "p_value": 5.4058258756647724e-219,
+      "ci_low": 0.4335535846930128,
+      "ci_high": 0.49091486422581493,
+      "n_obs": 32
+    },
+    {
+      "outcome": "home_goal_advantage",
+      "level": "season",
+      "term": "trend_per_season",
+      "coef": -0.006190674311143661,
+      "std_err": 0.0009573312530761475,
+      "t": -6.466595853056567,
+      "p_value": 1.0023525555395035e-10,
+      "ci_low": -0.00806700908844751,
+      "ci_high": -0.004314339533839813,
+      "n_obs": 32
+    },
+    {
+      "outcome": "home_pts_share",
+      "level": "season",
+      "term": "const",
+      "coef": 0.6196870725131789,
+      "std_err": 0.0025202902888392283,
+      "t": 245.87924464788085,
+      "p_value": 0.0,
+      "ci_low": 0.614747394316468,
+      "ci_high": 0.6246267507098898,
+      "n_obs": 32
+    },
+    {
+      "outcome": "home_pts_share",
+      "level": "season",
+      "term": "trend_per_season",
+      "coef": -0.0016773107992965278,
+      "std_err": 0.00022076776438420821,
+      "t": -7.597625513738762,
+      "p_value": 3.0161363595277464e-14,
+      "ci_low": -0.0021100076664370003,
+      "ci_high": -0.0012446139321560554,
+      "n_obs": 32
+    },
+    {
+      "outcome": "home_win_pct",
+      "level": "season",
+      "term": "const",
+      "coef": 0.47115631315478285,
+      "std_err": 0.002282913562672727,
+      "t": 206.38377241194158,
+      "p_value": 0.0,
+      "ci_low": 0.4666818847921263,
+      "ci_high": 0.4756307415174394,
+      "n_obs": 32
+    },
+    {
+      "outcome": "home_win_pct",
+      "level": "season",
+      "term": "trend_per_season",
+      "coef": -0.0012647522439390014,
+      "std_err": 0.000182434861947322,
+      "t": -6.932623679701076,
+      "p_value": 4.131060955398924e-12,
+      "ci_low": -0.0016223180028802893,
+      "ci_high": -0.0009071864849977136,
+      "n_obs": 32
+    },
+    {
+      "outcome": "draw_pct",
+      "level": "season",
+      "term": "const",
+      "coef": 0.2751684259020085,
+      "std_err": 0.0012876577088160948,
+      "t": 213.696873026144,
+      "p_value": 0.0,
+      "ci_low": 0.2726446631683136,
+      "ci_high": 0.27769218863570344,
+      "n_obs": 32
+    },
+    {
+      "outcome": "draw_pct",
+      "level": "season",
+      "term": "trend_per_season",
+      "coef": -0.0004937187690812084,
+      "std_err": 8.301760525551724e-05,
+      "t": -5.947157444033794,
+      "p_value": 2.7283895428511252e-09,
+      "ci_low": -0.0006564302854647853,
+      "ci_high": -0.0003310072526976315,
+      "n_obs": 32
+    },
+    {
+      "outcome": "avg_goals",
+      "level": "season",
+      "term": "const",
+      "coef": 2.5850291875202203,
+      "std_err": 0.028265442762907694,
+      "t": 91.45546415825173,
+      "p_value": 0.0,
+      "ci_low": 2.529629937697843,
+      "ci_high": 2.6404284373425977,
+      "n_obs": 32
+    },
+    {
+      "outcome": "avg_goals",
+      "level": "season",
+      "term": "trend_per_season",
+      "coef": 0.0034782678108628076,
+      "std_err": 0.0014445981979719343,
+      "t": 2.4077752663307583,
+      "p_value": 0.016050057572013256,
+      "ci_low": 0.0006469073707063536,
+      "ci_high": 0.006309628251019262,
+      "n_obs": 32
+    }
+  ],
+  "match_level_trends": [
+    {
+      "outcome": "home_gd",
+      "model": "match_level_league_FE_cluster_league_season",
+      "term": "trend",
+      "coef": -0.006899281841421323,
+      "std_err": 0.0005527394469767042,
+      "t": -12.481978406205737,
+      "p_value": 9.363086879729581e-36,
+      "ci_low": -0.00798263125033025,
+      "ci_high": -0.005815932432512396,
+      "n_obs": 294720
+    },
+    {
+      "outcome": "home_gd",
+      "model": "match_level_league_FE_cluster_league_season",
+      "term": "post_covid",
+      "coef": -0.005966591570521737,
+      "std_err": 0.01037930478711717,
+      "t": -0.5748546451711767,
+      "p_value": 0.5653896060143293,
+      "ci_low": -0.026309655137835564,
+      "ci_high": 0.014376471996792088,
+      "n_obs": 294720
+    },
+    {
+      "outcome": "home_win",
+      "model": "match_level_league_FE_cluster_league_season",
+      "term": "trend",
+      "coef": -0.0012377428173759265,
+      "std_err": 0.00016140952180459836,
+      "t": -7.668338295892682,
+      "p_value": 1.742388411292314e-14,
+      "ci_low": -0.0015540996668747717,
+      "ci_high": -0.0009213859678770812,
+      "n_obs": 294720
+    },
+    {
+      "outcome": "home_win",
+      "model": "match_level_league_FE_cluster_league_season",
+      "term": "post_covid",
+      "coef": -0.006528122679125878,
+      "std_err": 0.0030185021308315207,
+      "t": -2.162702690333217,
+      "p_value": 0.030564054051774762,
+      "ci_low": -0.012444278142813068,
+      "ci_high": -0.0006119672154386874,
+      "n_obs": 294720
+    },
+    {
+      "outcome": "goals_total",
+      "model": "match_level_league_FE_cluster_league_season",
+      "term": "trend",
+      "coef": 0.0023709218449761253,
+      "std_err": 0.0008228912762341974,
+      "t": 2.8812091140717766,
+      "p_value": 0.003961527133500028,
+      "ci_low": 0.0007580845803648976,
+      "ci_high": 0.003983759109587353,
+      "n_obs": 294720
+    },
+    {
+      "outcome": "goals_total",
+      "model": "match_level_league_FE_cluster_league_season",
+      "term": "post_covid",
+      "coef": 0.019544070662163557,
+      "std_err": 0.017049504809952126,
+      "t": 1.1463130970675057,
+      "p_value": 0.25166562568920303,
+      "ci_low": -0.013872344719585032,
+      "ci_high": 0.052960486043912146,
+      "n_obs": 294720
+    }
+  ],
+  "season_home_goal_advantage_trend": {
+    "coef": -0.006190674311143661,
+    "std_err": 0.0009573312530761475,
+    "p_value": 1.0023525555395035e-10,
+    "ci_low": -0.00806700908844751,
+    "ci_high": -0.004314339533839813
+  },
+  "season_home_pts_share_trend": {
+    "coef": -0.0016773107992965278,
+    "std_err": 0.00022076776438420821,
+    "p_value": 3.0161363595277464e-14,
+    "ci_low": -0.0021100076664370003,
+    "ci_high": -0.0012446139321560554
+  },
+  "match_fe_trend_home_gd": {
+    "coef": -0.006899281841421323,
+    "std_err": 0.0005527394469767042,
+    "p_value": 9.363086879729581e-36,
+    "ci_low": -0.00798263125033025,
+    "ci_high": -0.005815932432512396
+  },
+  "match_fe_post_covid_home_gd": {
+    "coef": -0.005966591570521737,
+    "std_err": 0.01037930478711717,
+    "p_value": 0.5653896060143293,
+    "ci_low": -0.026309655137835564,
+    "ci_high": 0.014376471996792088
+  },
+  "league_slope_meta": {
+    "k": 38,
+    "pooled": -0.05662512317595437,
+    "se": 0.009106596154163952,
+    "ci_low": -0.07447372365986668,
+    "ci_high": -0.038776522692042056,
+    "z": -6.21803385341325,
+    "p_value": 5.034229633715373e-10,
+    "Q": 187.82522030907097,
+    "Q_df": 37,
+    "Q_p_value": 4.462206605411423e-22,
+    "I2_percent": 80.30083503210294,
+    "tau2": 0.0021588522438229342,
+    "fixed_pooled": -0.06254675566273948,
+    "random_weight_pct": [
+      1.0873762652539674,
+      3.3214608403328505,
+      1.0376610280775613,
+      3.4192256704504707,
+      2.103279913757865,
+      3.079693269009071,
+      3.273068622452075,
+      1.2507841759767742,
+      3.2465145603559282,
+      3.2252067567134253,
+      1.9821896831041534,
+      3.230790666053423,
+      3.2036667629871634,
+      3.514003378315057,
+      3.0243197756726627,
+      3.5775994229014105,
+      3.212395630619204,
+      2.341375316449272,
+      3.416939539082203,
+      3.1170015619578533,
+      1.3561875988885677,
+      1.3692679164039259,
+      3.4786096113224625,
+      3.4036550827424192,
+      1.2376795506161553,
+      1.4400511796340587,
+      3.3366835631191503,
+      3.092065303147361,
+      3.1944267689115615,
+      3.490806816195992,
+      1.3567723452601146,
+      2.8161075096757915,
+      3.068267663396734,
+      2.269730505481453,
+      1.5488922048787093,
+      3.035316094888976,
+      2.223735474029936,
+      2.6171919718842647
+    ],
+    "n_used": 38
+  },
+  "n_leagues_negative_slope": 30,
+  "n_leagues_trend_sig_fdr_05": 18,
+  "caveats": "Observational league data; trend regressions condition on league fixed effects only and cannot separate rule, schedule, travel, crowd or tactical mechanisms. 2025/26 is the last complete season in the local data; 2026/27 partial live rows are excluded.",
+  "runtime_seconds": 5.8,
+  "sha256": {
+    "season.parquet": "8f9d540f4bc63f6b4048995a3f2cc05f260967ce36babf9c700184e7c6839dba",
+    "league_trends.parquet": "b307eee414ee1d0d0fb24fa22e7c83178a4f58a6fbf39ea2839b73d38d853f78"
+  }
+}
