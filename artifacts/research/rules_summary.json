@@ -1,0 +1,219 @@
+{
+  "generated_at": "2026-12-25T03:34:54Z",
+  "study": "VAR adoption and five-substitutions shock",
+  "var_adoption_years": {
+    "D1": "2017/18",
+    "I1": "2017/18",
+    "SP1": "2018/19",
+    "F1": "2018/19",
+    "E0": "2019/20"
+  },
+  "var_controls": [
+    "B1",
+    "N1",
+    "P1",
+    "T1",
+    "G1",
+    "SC0"
+  ],
+  "var_sample_seasons": [
+    2012,
+    2025
+  ],
+  "var_sample_matches": 48608,
+  "var_results": {
+    "yellow_total": {
+      "coef": -0.053260393569593,
+      "std_err": 0.21568179696095688,
+      "p_value": 0.8049549081213612,
+      "ci_low": -0.47598894773394895,
+      "ci_high": 0.36946816059476295,
+      "n_obs": 41576,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "home_card_diff": {
+      "coef": -0.046993692947868315,
+      "std_err": 0.06475583509455497,
+      "p_value": 0.46801907121470065,
+      "ci_low": -0.17391279752201094,
+      "ci_high": 0.07992541162627431,
+      "n_obs": 41576,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "fouls_total": {
+      "coef": -1.1185863647148488,
+      "std_err": 1.5416009568685505,
+      "p_value": 0.46808373852431173,
+      "ci_low": -4.140068718709693,
+      "ci_high": 1.9028959892799955,
+      "n_obs": 40619,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "home_fouls_diff": {
+      "coef": -0.14843626766206552,
+      "std_err": 0.03805698866478729,
+      "p_value": 9.604651057542219e-05,
+      "ci_low": -0.22302659480509768,
+      "ci_high": -0.07384594051903336,
+      "n_obs": 40619,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "goals_total": {
+      "coef": -0.0006848078878247676,
+      "std_err": 0.06747510211682321,
+      "p_value": 0.9919023722276188,
+      "ci_low": -0.13293357788996063,
+      "ci_high": 0.1315639621143111,
+      "n_obs": 48608,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "home_gd": {
+      "coef": -0.05338641877827898,
+      "std_err": 0.038578917208043975,
+      "p_value": 0.16641245357164003,
+      "ci_low": -0.1289997070685977,
+      "ci_high": 0.022226869512039747,
+      "n_obs": 48608,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "home_win": {
+      "coef": -0.011564514525479255,
+      "std_err": 0.011042430825122107,
+      "p_value": 0.2949705589764843,
+      "ci_low": -0.0332072812444935,
+      "ci_high": 0.010078252193534986,
+      "n_obs": 48608,
+      "estimable": true,
+      "reason": "ok"
+    }
+  },
+  "var_event_note": "Event-time dummies relative to adoption season - 1 (reference); coefficients are in outcome units relative to control leagues and the omitted pre-year.",
+  "five_subs_start": "2020/21",
+  "five_subs_sample_seasons": [
+    2015,
+    2025
+  ],
+  "five_subs_sample_matches": 132934,
+  "five_subs_rich_leagues": [
+    "B1",
+    "D1",
+    "D2",
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "F1",
+    "F2",
+    "G1",
+    "I1",
+    "I2",
+    "N1",
+    "P1",
+    "SC0",
+    "SC1",
+    "SC2",
+    "SC3",
+    "SP1",
+    "SP2",
+    "T1"
+  ],
+  "five_subs_results": {
+    "goals_total": {
+      "coef": -0.012029379792955298,
+      "std_err": 0.04362682950777293,
+      "p_value": 0.7827527387713706,
+      "ci_low": -0.09753639438785952,
+      "ci_high": 0.07347763480194894,
+      "n_obs": 132934,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "home_gd": {
+      "coef": -0.01831702625467667,
+      "std_err": 0.024392359466142505,
+      "p_value": 0.4526930138894516,
+      "ci_low": -0.06612517230627063,
+      "ci_high": 0.0294911197969173,
+      "n_obs": 132934,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "home_win": {
+      "coef": -0.002176809198153617,
+      "std_err": 0.008091689599095231,
+      "p_value": 0.7879159218778033,
+      "ci_low": -0.018036229386457617,
+      "ci_high": 0.013682610990150383,
+      "n_obs": 132934,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "yellow_total": {
+      "coef": -0.6267434697413045,
+      "std_err": 0.080422094799421,
+      "p_value": 6.5345946433051784e-15,
+      "ci_low": -0.7843678791094356,
+      "ci_high": -0.4691190603731733,
+      "n_obs": 77285,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "fouls_total": {
+      "coef": null,
+      "std_err": null,
+      "p_value": null,
+      "ci_low": null,
+      "ci_high": null,
+      "n_obs": 70090,
+      "estimable": false,
+      "reason": "no non-rich comparator league has observed fouls_total in both pre- and post-2020/21 periods"
+    },
+    "home_card_diff": {
+      "coef": -0.0006171304021990514,
+      "std_err": 0.016151001372737357,
+      "p_value": 0.9695202162912199,
+      "ci_low": -0.03227251140702125,
+      "ci_high": 0.031038250602623142,
+      "n_obs": 77285,
+      "estimable": true,
+      "reason": "ok"
+    },
+    "home_fouls_diff": {
+      "coef": null,
+      "std_err": null,
+      "p_value": null,
+      "ci_low": null,
+      "ci_high": null,
+      "n_obs": 70090,
+      "estimable": false,
+      "reason": "no non-rich comparator league has observed home_fouls_diff in both pre- and post-2020/21 periods"
+    }
+  },
+  "five_subs_n_estimable_outcomes": 5,
+  "five_subs_not_estimable": [
+    {
+      "outcome": "fouls_total",
+      "reason": "no non-rich comparator league has observed fouls_total in both pre- and post-2020/21 periods",
+      "n_obs": 70090
+    },
+    {
+      "outcome": "home_fouls_diff",
+      "reason": "no non-rich comparator league has observed home_fouls_diff in both pre- and post-2020/21 periods",
+      "n_obs": 70090
+    }
+  ],
+  "five_subs_event_note": "Rich-league event-time dummies relative to 2019/20 (reference); non-rich leagues enter through league and season fixed effects. Event studies are estimated only for outcomes with at least one non-rich comparator league observed in both pre- and post-2020/21 periods.",
+  "caveats": "VAR adoption is staggered and non-random across leagues; comparison leagues may have adopted VAR later or used different disciplinary reporting standards, and cards/fouls are only recorded for a subset of leagues in the source data. The five-substitutions change was adopted universally in 2020/21 and coincided with COVID-19 fixture congestion, so the rich-vs-other contrast is an associational DiD, not a clean causal effect. For cards, EC (National League) is the only non-rich league with recorded cards in both periods, so that contrast is fragile; fouls are not recorded by non-rich leagues after 2020/21 and are therefore not estimable as a DiD. Standard errors cluster on league and with few clusters p-values are approximate.",
+  "runtime_seconds": 11.7,
+  "sha256": {
+    "var_adoption_did.parquet": "f0441e39da1ff99ea87e701ffe243fe6ef649d37f580981018e400184348a7b0",
+    "five_subs_did.parquet": "433ba12e59edead42c9129102bea82300c123742c042d1ae2dd96633d2ffaa3a",
+    "five_subs_event_study.parquet": "d968bfe3c82b2c4610d0b79fee85b171653adced26e9fa1807edc0d66b9a8bf8"
+  }
+}

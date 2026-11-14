@@ -1,0 +1,262 @@
+{
+  "generated_at": "2026-12-25T03:34:55Z",
+  "study": "British referee lab: home disciplinary bias",
+  "leagues": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "EC",
+    "SC0",
+    "SC1",
+    "SC2",
+    "SC3"
+  ],
+  "min_matches": 20,
+  "n_matches": 72949,
+  "n_referees_total": 980,
+  "n_referees_analysed": 558,
+  "grand_mean_card_diff": -0.37788043701764246,
+  "grand_mean_home_win": 0.4363048156931555,
+  "grand_mean_home_gd": 0.2956860272244993,
+  "variance_components": {
+    "sigma2_between_referee": 0.022663674270123217,
+    "sigma2_within_referee": 3.236881103799231,
+    "icc": 0.0069530182320572485,
+    "ms_between": 4.9195625269099335,
+    "ms_within": 3.236881103799231,
+    "n0": 74.2457468747213
+  },
+  "sd_referee_eb_card_diff": 0.09037708614683776,
+  "p95_minus_p05_eb_card_diff": 0.29571393317705075,
+  "eb_card_diff_quantiles": {
+    "p05": -0.5294326191078155,
+    "p25": -0.4352972397146915,
+    "p50": -0.38521829569441657,
+    "p75": -0.3321076130297538,
+    "p95": -0.23371868593076472
+  },
+  "home_win_on_eb_card_bias_wls": {
+    "slope": -0.08070252788204807,
+    "std_err": 0.017792179094689754,
+    "p_value": 5.737389777628163e-06,
+    "interpretation": "association between a referee's shrunk card-point bias (home minus away) and that referee's mean home win rate, weighted by matches"
+  },
+  "england_vs_scotland": {
+    "n_england": 441,
+    "n_scotland": 117,
+    "mean_eb_england": -0.38660487201362626,
+    "mean_eb_scotland": -0.3667485589435536,
+    "welch_t": -2.019451129406117,
+    "p_value": 0.04499553325512431
+  },
+  "top10_most_home_biased": [
+    {
+      "referee": "A Taylor",
+      "primary_league": "E0",
+      "referee_country": "England",
+      "n_matches": 590,
+      "mean_card_diff": 0.05084745762711865,
+      "eb_card_diff": -0.03270888332119787,
+      "shrinkage_reliability": 0.8051063576874317,
+      "mean_home_win": 0.40847457627118644
+    },
+    {
+      "referee": "B Madden",
+      "primary_league": "SC0",
+      "referee_country": "Scotland",
+      "n_matches": 239,
+      "mean_card_diff": 0.07112970711297072,
+      "eb_card_diff": -0.0968245976405071,
+      "shrinkage_reliability": 0.6259454113699904,
+      "mean_home_win": 0.4225941422594142
+    },
+    {
+      "referee": "E Swallow",
+      "primary_league": "EC",
+      "referee_country": "England",
+      "n_matches": 97,
+      "mean_card_diff": 0.29896907216494845,
+      "eb_card_diff": -0.1041178805992472,
+      "shrinkage_reliability": 0.40446591554599687,
+      "mean_home_win": 0.4020618556701031
+    },
+    {
+      "referee": "A Jackson",
+      "primary_league": "EC",
+      "referee_country": "England",
+      "n_matches": 100,
+      "mean_card_diff": 0.25,
+      "eb_card_diff": -0.11930447728260235,
+      "shrinkage_reliability": 0.4118235646315805,
+      "mean_home_win": 0.46
+    },
+    {
+      "referee": "G Beaton",
+      "primary_league": "SC3",
+      "referee_country": "Scotland",
+      "n_matches": 78,
+      "mean_card_diff": 0.2948717948717949,
+      "eb_card_diff": -0.14024754196066697,
+      "shrinkage_reliability": 0.3532249820852753,
+      "mean_home_win": 0.4358974358974359
+    },
+    {
+      "referee": "M Woods",
+      "primary_league": "EC",
+      "referee_country": "England",
+      "n_matches": 165,
+      "mean_card_diff": 0.006060606060606061,
+      "eb_card_diff": -0.172079087662392,
+      "shrinkage_reliability": 0.5360233115616854,
+      "mean_home_win": 0.4666666666666667
+    },
+    {
+      "referee": "G Ross",
+      "primary_league": "SC3",
+      "referee_country": "Scotland",
+      "n_matches": 75,
+      "mean_card_diff": 0.18666666666666668,
+      "eb_card_diff": -0.18349718566743245,
+      "shrinkage_reliability": 0.34431715277899605,
+      "mean_home_win": 0.38666666666666666
+    },
+    {
+      "referee": "P Stuart",
+      "primary_league": "SC2",
+      "referee_country": "Scotland",
+      "n_matches": 162,
+      "mean_card_diff": -0.012345679012345678,
+      "eb_card_diff": -0.18361445015666908,
+      "shrinkage_reliability": 0.5314569479550242,
+      "mean_home_win": 0.4876543209876543
+    },
+    {
+      "referee": "W Collum",
+      "primary_league": "SC0",
+      "referee_country": "Scotland",
+      "n_matches": 399,
+      "mean_card_diff": -0.12030075187969924,
+      "eb_card_diff": -0.18819782500578083,
+      "shrinkage_reliability": 0.7364036178174522,
+      "mean_home_win": 0.40601503759398494
+    },
+    {
+      "referee": "G Aitken",
+      "primary_league": "SC0",
+      "referee_country": "Scotland",
+      "n_matches": 149,
+      "mean_card_diff": -0.006711409395973154,
+      "eb_card_diff": -0.18836729878786201,
+      "shrinkage_reliability": 0.5105844618666572,
+      "mean_home_win": 0.4228187919463087
+    }
+  ],
+  "top10_least_home_biased": [
+    {
+      "referee": "P Dowd",
+      "primary_league": "E0",
+      "referee_country": "England",
+      "n_matches": 424,
+      "mean_card_diff": -0.7617924528301887,
+      "eb_card_diff": -0.6650580171190038,
+      "shrinkage_reliability": 0.7480296741782168,
+      "mean_home_win": 0.45990566037735847
+    },
+    {
+      "referee": "M Fletcher",
+      "primary_league": "E2",
+      "referee_country": "England",
+      "n_matches": 144,
+      "mean_card_diff": -0.9236111111111112,
+      "eb_card_diff": -0.6518660391942681,
+      "shrinkage_reliability": 0.502052780213889,
+      "mean_home_win": 0.4305555555555556
+    },
+    {
+      "referee": "S Tanner",
+      "primary_league": "E1",
+      "referee_country": "England",
+      "n_matches": 247,
+      "mean_card_diff": -0.805668016194332,
+      "eb_card_diff": -0.6489359819686604,
+      "shrinkage_reliability": 0.6336218210745749,
+      "mean_home_win": 0.44129554655870445
+    },
+    {
+      "referee": "J Singh",
+      "primary_league": "E3",
+      "referee_country": "England",
+      "n_matches": 151,
+      "mean_card_diff": -0.8874172185430463,
+      "eb_card_diff": -0.6397394556794025,
+      "shrinkage_reliability": 0.5139158313121789,
+      "mean_home_win": 0.48344370860927155
+    },
+    {
+      "referee": "M Cooper",
+      "primary_league": "E2",
+      "referee_country": "England",
+      "n_matches": 52,
+      "mean_card_diff": -1.3269230769230769,
+      "eb_card_diff": -0.6311891370089765,
+      "shrinkage_reliability": 0.2669097144218668,
+      "mean_home_win": 0.5384615384615384
+    },
+    {
+      "referee": "P Danson",
+      "primary_league": "E2",
+      "referee_country": "England",
+      "n_matches": 86,
+      "mean_card_diff": -1.0232558139534884,
+      "eb_card_diff": -0.6204365607679377,
+      "shrinkage_reliability": 0.3758372761320995,
+      "mean_home_win": 0.38372093023255816
+    },
+    {
+      "referee": "P Rejer",
+      "primary_league": "E3",
+      "referee_country": "England",
+      "n_matches": 65,
+      "mean_card_diff": -1.1384615384615384,
+      "eb_card_diff": -0.61576511019799,
+      "shrinkage_reliability": 0.3127670050291081,
+      "mean_home_win": 0.46153846153846156
+    },
+    {
+      "referee": "D McDermid",
+      "primary_league": "E3",
+      "referee_country": "England",
+      "n_matches": 128,
+      "mean_card_diff": -0.875,
+      "eb_card_diff": -0.6128362466869691,
+      "shrinkage_reliability": 0.47263440661993233,
+      "mean_home_win": 0.4609375
+    },
+    {
+      "referee": "P Miller",
+      "primary_league": "E3",
+      "referee_country": "England",
+      "n_matches": 186,
+      "mean_card_diff": -0.7795698924731183,
+      "eb_card_diff": -0.6050980206683699,
+      "shrinkage_reliability": 0.5656548374989964,
+      "mean_home_win": 0.42473118279569894
+    },
+    {
+      "referee": "A Bates",
+      "primary_league": "E1",
+      "referee_country": "England",
+      "n_matches": 305,
+      "mean_card_diff": -0.7081967213114754,
+      "eb_card_diff": -0.6028501108162142,
+      "shrinkage_reliability": 0.6810735180057,
+      "mean_home_win": 0.4131147540983607
+    }
+  ],
+  "caveats": "Referee identifiers exist only for British leagues plus a few other top flights in the source data. Card differentials partly reflect team styles and match context; empirical-Bayes shrinkage corrects small-sample noise but not confounding by which clubs a referee handles.",
+  "runtime_seconds": 0.9,
+  "sha256": {
+    "referee_lab_referees.parquet": "544fb1dc620facc824411614d5e81db35fe766fdb27656b727541c7855d665cd"
+  }
+}
