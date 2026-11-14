@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-12-25T03:34:57Z",
+  "study": "Promotion shock across six national pyramids",
+  "pyramids": [
+    "england",
+    "scotland",
+    "germany",
+    "italy",
+    "spain",
+    "france"
+  ],
+  "bounce_window_seasons": 4,
+  "n_promotion_events": 819,
+  "n_events_with_data": 819,
+  "n_by_pyramid": {
+    "england": 339,
+    "scotland": 141,
+    "italy": 93,
+    "spain": 88,
+    "france": 82,
+    "germany": 76
+  },
+  "event_study": [
+    {
+      "event_time": -1,
+      "n_events": 819,
+      "n_team_seasons": 819,
+      "mean_ppg": 1.8653256044595645,
+      "mean_gd_pg": 0.6740237783283376,
+      "mean_ppg_vs_league": 0.5050915046351544,
+      "mean_gd_vs_league": 0.6741633676605937,
+      "sd_ppg_vs_league": 0.1867220729790193,
+      "share_same_league": 0.0,
+      "se_ppg_vs_league": 0.0065245972595063114
+    },
+    {
+      "event_time": 0,
+      "n_events": 819,
+      "n_team_seasons": 819,
+      "mean_ppg": 1.1631538676666744,
+      "mean_gd_pg": -0.31685636451637783,
+      "mean_ppg_vs_league": -0.20575823068084612,
+      "mean_gd_vs_league": -0.31684198243739625,
+      "sd_ppg_vs_league": 0.3205089782434522,
+      "share_same_league": 1.0,
+      "se_ppg_vs_league": 0.011199490064194871
+    },
+    {
+      "event_time": 1,
+      "n_events": 788,
+      "n_team_seasons": 788,
+      "mean_ppg": 1.2975263870817155,
+      "mean_gd_pg": -0.10436584939015904,
+      "mean_ppg_vs_league": -0.06867359368561735,
+      "mean_gd_vs_league": -0.10432468647098968,
+      "sd_ppg_vs_league": 0.3376649224451794,
+      "share_same_league": 0.6814720812182741,
+      "se_ppg_vs_league": 0.012028814804307666
+    },
+    {
+      "event_time": 2,
+      "n_events": 752,
+      "n_team_seasons": 752,
+      "mean_ppg": 1.2962240486417322,
+      "mean_gd_pg": -0.10242762909773016,
+      "mean_ppg_vs_league": -0.06977538840449979,
+      "mean_gd_vs_league": -0.1024207170740892,
+      "sd_ppg_vs_league": 0.32707840769163643,
+      "share_same_league": 0.6156914893617021,
+      "se_ppg_vs_league": 0.01192732228927136
+    },
+    {
+      "event_time": 3,
+      "n_events": 709,
+      "n_team_seasons": 709,
+      "mean_ppg": 1.2975703125743414,
+      "mean_gd_pg": -0.09831472800078069,
+      "mean_ppg_vs_league": -0.06900465957664387,
+      "mean_gd_vs_league": -0.09826925364248089,
+      "sd_ppg_vs_league": 0.33435382707928135,
+      "share_same_league": 0.5571227080394923,
+      "se_ppg_vs_league": 0.012556921550238586
+    }
+  ],
+  "pre_to_first_paired": {
+    "n_pairs": 819,
+    "mean_ppg_pre": 1.8653256044595645,
+    "mean_ppg_first": 1.1631538676666744,
+    "mean_ppg_drop": -0.7021717367928904,
+    "se_ppg_drop": 0.01135991607975332,
+    "t_ppg_drop": -61.8113489451181,
+    "p_ppg_drop": 1.7768585585332e-310,
+    "mean_ppg_vs_league_pre": 0.5050915046351544,
+    "mean_ppg_vs_league_first": -0.20575823068084612,
+    "mean_rel_drop": -0.7108497353160004,
+    "t_rel_drop": -62.33598884357989,
+    "p_rel_drop": 5.91903824757e-313
+  },
+  "survival": {
+    "n_events_observed_at_plus1": 788,
+    "share_still_in_promoted_league_year1": 0.6814720812182741,
+    "share_left_promoted_league_year1": 0.31852791878172587,
+    "share_of_leavers_dropping_down_a_tier": 0.8645418326693227,
+    "n_events_observed_late_window": 789,
+    "share_relegated_within_3_seasons": 0.4866920152091255,
+    "share_promoted_again_within_3_seasons_tier_gt1": 0.195906432748538
+  },
+  "event_regression": [
+    {
+      "model": "event_0_to_3_ref_event0",
+      "term": "event_1",
+      "coef": 0.1370846369952292,
+      "std_err": 0.017351066965512668,
+      "t": 7.900645952649563,
+      "p_value": 2.774617330755425e-15,
+      "ci_low": 0.10307717064948167,
+      "ci_high": 0.1710921033409767,
+      "n_obs": 3068
+    },
+    {
+      "model": "event_0_to_3_ref_event0",
+      "term": "event_2",
+      "coef": 0.1359828422763456,
+      "std_err": 0.017067013567701333,
+      "t": 7.967582713690924,
+      "p_value": 1.6180815777676729e-15,
+      "ci_low": 0.10253211035999454,
+      "ci_high": 0.16943357419269667,
+      "n_obs": 3068
+    },
+    {
+      "model": "event_0_to_3_ref_event0",
+      "term": "event_3",
+      "coef": 0.13675357110420233,
+      "std_err": 0.015304030673027744,
+      "t": 8.935787834326593,
+      "p_value": 4.0428709572782387e-19,
+      "ci_low": 0.10675822216677167,
+      "ci_high": 0.166748920041633,
+      "n_obs": 3068
+    },
+    {
+      "model": "event_m1_to_3_ref_event_m1",
+      "term": "event_0",
+      "coef": -0.7108497353159886,
+      "std_err": 0.01267581911594869,
+      "t": -56.07919526254512,
+      "p_value": 0.0,
+      "ci_low": -0.7356938842577924,
+      "ci_high": -0.6860055863741849,
+      "n_obs": 3887
+    },
+    {
+      "model": "event_m1_to_3_ref_event_m1",
+      "term": "event_1",
+      "coef": -0.5737650983207753,
+      "std_err": 0.012129290433422401,
+      "t": -47.304094288958474,
+      "p_value": 0.0,
+      "ci_low": -0.5975380707283094,
+      "ci_high": -0.5499921259132411,
+      "n_obs": 3887
+    },
+    {
+      "model": "event_m1_to_3_ref_event_m1",
+      "term": "event_2",
+      "coef": -0.574866893039649,
+      "std_err": 0.014535780054633986,
+      "t": -39.54840337972658,
+      "p_value": 0.0,
+      "ci_low": -0.6033564984339272,
+      "ci_high": -0.5463772876453707,
+      "n_obs": 3887
+    },
+    {
+      "model": "event_m1_to_3_ref_event_m1",
+      "term": "event_3",
+      "coef": -0.5740961642117967,
+      "std_err": 0.012797468167988262,
+      "t": -44.86013613597787,
+      "p_value": 0.0,
+      "ci_low": -0.5991787409143514,
+      "ci_high": -0.5490135875092419,
+      "n_obs": 3887
+    }
+  ],
+  "by_target_league": [
+    {
+      "promoted_league_code": "D1",
+      "promoted_tier": 1,
+      "n_promotions": 76,
+      "mean_ppg": 1.0940402476780184,
+      "mean_ppg_vs_league": -0.28085225318197454,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "E0",
+      "promoted_tier": 1,
+      "n_promotions": 90,
+      "mean_ppg": 0.9932748538011695,
+      "mean_ppg_vs_league": -0.3807602339181287,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "E1",
+      "promoted_tier": 2,
+      "n_promotions": 90,
+      "mean_ppg": 1.259661835748792,
+      "mean_ppg_vs_league": -0.10380434782608698,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "E2",
+      "promoted_tier": 3,
+      "n_promotions": 119,
+      "mean_ppg": 1.299072467861825,
+      "mean_ppg_vs_league": -0.06718840989081054,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "E3",
+      "promoted_tier": 4,
+      "n_promotions": 40,
+      "mean_ppg": 1.3629504504504504,
+      "mean_ppg_vs_league": -0.0023008742438090425,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "F1",
+      "promoted_tier": 1,
+      "n_promotions": 82,
+      "mean_ppg": 1.10890389531936,
+      "mean_ppg_vs_league": -0.2537366950774034,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "I1",
+      "promoted_tier": 1,
+      "n_promotions": 93,
+      "mean_ppg": 1.034471853257432,
+      "mean_ppg_vs_league": -0.3279699353803019,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "SC0",
+      "promoted_tier": 1,
+      "n_promotions": 36,
+      "mean_ppg": 1.1623294346978557,
+      "mean_ppg_vs_league": -0.21664832179426854,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "SC1",
+      "promoted_tier": 2,
+      "n_promotions": 52,
+      "mean_ppg": 1.1891984440061363,
+      "mean_ppg_vs_league": -0.177134404057481,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "SC2",
+      "promoted_tier": 3,
+      "n_promotions": 53,
+      "mean_ppg": 1.3355817836949913,
+      "mean_ppg_vs_league": -0.04510445878370408,
+      "share_same_league": 1.0
+    },
+    {
+      "promoted_league_code": "SP1",
+      "promoted_tier": 1,
+      "n_promotions": 88,
+      "mean_ppg": 1.0909090909090908,
+      "mean_ppg_vs_league": -0.2814144736842106,
+      "share_same_league": 1.0
+    }
+  ],
+  "caveats": "Event-time comparisons against a different tier at -1 partly reflect tier difficulty rather than a pure causal shock; later event times condition on staying in the data and in the division (survivorship). Promoted clubs are not randomly assigned and squad investment is unobserved.",
+  "runtime_seconds": 2.3,
+  "sha256": {
+    "promotion_event_records.parquet": "5e7dc2b8e2b38cbd079e106af80a36080da766aeda5b1a35dc39c4fde2cd14fd",
+    "promotion_event_study.parquet": "b532ee782b68d6b5909ffd7d34e94d890f84845dbf2bb9b97a0011d83b9165fb"
+  }
+}
