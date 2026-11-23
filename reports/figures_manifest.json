@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-25T03:52:39Z",
+  "n_figures": 10,
+  "dpi": 300,
+  "figures_dir": "reports/figures",
+  "figures": [
+    {
+      "file": "fig01_data_reconciliation.png",
+      "path": "reports/figures/fig01_data_reconciliation.png",
+      "title": "Data reconciliation: 38 leagues, 296,196 clean matches",
+      "dpi": 300,
+      "bytes": 442863,
+      "sha256": "b94bc1a73091887c227991fde970ef5bb6ccf3266128f63063d5fdb7f9071f5b"
+    },
+    {
+      "file": "fig02_global_ratings.png",
+      "path": "reports/figures/fig02_global_ratings.png",
+      "title": "Global club strength: top-20 Elo and Elo vs Glicko-2",
+      "dpi": 300,
+      "bytes": 740356,
+      "sha256": "06f81a4032c4139fa32fb414c3b7a218d1b021cf95b9aa6b4e267a4e8bd69c4b"
+    },
+    {
+      "file": "fig03_home_advantage.png",
+      "path": "reports/figures/fig03_home_advantage.png",
+      "title": "Home advantage: 31-year decline and league levels",
+      "dpi": 300,
+      "bytes": 401346,
+      "sha256": "1bd74346c9c8796faed561a2782c2085c7e68109cbb7b0ec04e3ed47caeac09f"
+    },
+    {
+      "file": "fig04_dixon_coles.png",
+      "path": "reports/figures/fig04_dixon_coles.png",
+      "title": "Dixon-Coles club strength structure and league gamma",
+      "dpi": 300,
+      "bytes": 397237,
+      "sha256": "a49bb47f57998994e9485870f375674754726979cd54a41ea4e26bb0be1843e7"
+    },
+    {
+      "file": "fig05_arena_leaderboard.png",
+      "path": "reports/figures/fig05_arena_leaderboard.png",
+      "title": "Model arena leaderboard and season RPS",
+      "dpi": 300,
+      "bytes": 595452,
+      "sha256": "689394e97533cb7c2a043312be3bd4dd53943f71e8d107d3cc4d6019bb439659"
+    },
+    {
+      "file": "fig06_calibration_reliability.png",
+      "path": "reports/figures/fig06_calibration_reliability.png",
+      "title": "Reliability curves and calibration variant ECE",
+      "dpi": 300,
+      "bytes": 442710,
+      "sha256": "734af0cde97d27dc12495b21a02a584c08b499bdfd06011ff448243707860ccf"
+    },
+    {
+      "file": "fig07_conformal_coverage.png",
+      "path": "reports/figures/fig07_conformal_coverage.png",
+      "title": "Conformal coverage deviation and set size",
+      "dpi": 300,
+      "bytes": 289446,
+      "sha256": "d8612af8fedb7d79e7c2f6048d096539954d159fdfaab8446fac766d17ee2728"
+    },
+    {
+      "file": "fig08_live_at_stake.png",
+      "path": "reports/figures/fig08_live_at_stake.png",
+      "title": "Live 2026/27 title probabilities and At-Stake leverage",
+      "dpi": 300,
+      "bytes": 459701,
+      "sha256": "7bf3730032614609329d816d4bdb06998584dd21fe3e9a59d9ea1c9d72e8b21c"
+    },
+    {
+      "file": "fig09_backvalidation_counterfactuals.png",
+      "path": "reports/figures/fig09_backvalidation_counterfactuals.png",
+      "title": "Back-validation Brier skill and counterfactual effects",
+      "dpi": 300,
+      "bytes": 297873,
+      "sha256": "bdc4d13da6e68413413775127dabddb23513162bf0a0357f0f08266e31089b81"
+    },
+    {
+      "file": "fig10_research_synthesis.png",
+      "path": "reports/figures/fig10_research_synthesis.png",
+      "title": "Research synthesis: COVID-19, referees, promotion, rules",
+      "dpi": 300,
+      "bytes": 574728,
+      "sha256": "1ccf1de586cd8a838232ef88afb99c845400107ce116bc4437f8f98132504f52"
+    }
+  ],
+  "runtime_seconds": 14.8
+}
