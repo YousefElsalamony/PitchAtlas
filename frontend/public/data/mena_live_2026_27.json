@@ -1,0 +1,632 @@
+{
+  "EGY": {
+    "league_code": "EGY",
+    "name": "Egyptian Premier League",
+    "country": "Egypt",
+    "continent": "Africa",
+    "as_of_date": "2026-12-27",
+    "n_matches": 136,
+    "home_win_pct": 0.375,
+    "draw_pct": 0.3235294117647059,
+    "away_win_pct": 0.3014705882352941,
+    "avg_home_goals": 1.1838235294117647,
+    "avg_away_goals": 1.088235294117647,
+    "hfa_goals": 0.09558823529411764,
+    "leader": "Pyramids FC",
+    "table": [
+      {
+        "team": "Pyramids FC",
+        "played": 13,
+        "w": 12,
+        "d": 1,
+        "l": 0,
+        "gf": 26,
+        "ga": 4,
+        "gd": 22,
+        "pts": 37
+      },
+      {
+        "team": "Al Ahly",
+        "played": 12,
+        "w": 8,
+        "d": 3,
+        "l": 1,
+        "gf": 23,
+        "ga": 12,
+        "gd": 11,
+        "pts": 27
+      },
+      {
+        "team": "Zamalek",
+        "played": 13,
+        "w": 8,
+        "d": 2,
+        "l": 3,
+        "gf": 15,
+        "ga": 8,
+        "gd": 7,
+        "pts": 26
+      },
+      {
+        "team": "Al Ittehad",
+        "played": 12,
+        "w": 6,
+        "d": 4,
+        "l": 2,
+        "gf": 16,
+        "ga": 9,
+        "gd": 7,
+        "pts": 22
+      },
+      {
+        "team": "Ceramica Cleopatra",
+        "played": 12,
+        "w": 6,
+        "d": 3,
+        "l": 3,
+        "gf": 18,
+        "ga": 12,
+        "gd": 6,
+        "pts": 21
+      },
+      {
+        "team": "Modern Sport",
+        "played": 12,
+        "w": 6,
+        "d": 3,
+        "l": 3,
+        "gf": 16,
+        "ga": 11,
+        "gd": 5,
+        "pts": 21
+      },
+      {
+        "team": "ENPPI",
+        "played": 13,
+        "w": 6,
+        "d": 2,
+        "l": 5,
+        "gf": 18,
+        "ga": 19,
+        "gd": -1,
+        "pts": 20
+      },
+      {
+        "team": "ZED FC",
+        "played": 12,
+        "w": 5,
+        "d": 3,
+        "l": 4,
+        "gf": 16,
+        "ga": 14,
+        "gd": 2,
+        "pts": 18
+      },
+      {
+        "team": "Al Masry",
+        "played": 12,
+        "w": 4,
+        "d": 5,
+        "l": 3,
+        "gf": 18,
+        "ga": 15,
+        "gd": 3,
+        "pts": 17
+      },
+      {
+        "team": "Al Mokawloon Al Arab",
+        "played": 12,
+        "w": 4,
+        "d": 4,
+        "l": 4,
+        "gf": 15,
+        "ga": 13,
+        "gd": 2,
+        "pts": 16
+      },
+      {
+        "team": "National Bank of Egypt",
+        "played": 13,
+        "w": 4,
+        "d": 4,
+        "l": 5,
+        "gf": 15,
+        "ga": 15,
+        "gd": 0,
+        "pts": 16
+      },
+      {
+        "team": "Smouha",
+        "played": 12,
+        "w": 4,
+        "d": 4,
+        "l": 4,
+        "gf": 7,
+        "ga": 7,
+        "gd": 0,
+        "pts": 16
+      },
+      {
+        "team": "Ghazl El-Mehalla",
+        "played": 12,
+        "w": 3,
+        "d": 3,
+        "l": 6,
+        "gf": 10,
+        "ga": 16,
+        "gd": -6,
+        "pts": 12
+      },
+      {
+        "team": "Wadi Degla",
+        "played": 12,
+        "w": 1,
+        "d": 8,
+        "l": 3,
+        "gf": 11,
+        "ga": 13,
+        "gd": -2,
+        "pts": 11
+      },
+      {
+        "team": "El Qanah FC",
+        "played": 12,
+        "w": 1,
+        "d": 7,
+        "l": 4,
+        "gf": 13,
+        "ga": 18,
+        "gd": -5,
+        "pts": 10
+      },
+      {
+        "team": "El Geish",
+        "played": 12,
+        "w": 2,
+        "d": 4,
+        "l": 6,
+        "gf": 7,
+        "ga": 15,
+        "gd": -8,
+        "pts": 10
+      },
+      {
+        "team": "Abo Qir Semad",
+        "played": 12,
+        "w": 2,
+        "d": 4,
+        "l": 6,
+        "gf": 5,
+        "ga": 13,
+        "gd": -8,
+        "pts": 10
+      },
+      {
+        "team": "Petrojet",
+        "played": 12,
+        "w": 2,
+        "d": 3,
+        "l": 7,
+        "gf": 13,
+        "ga": 23,
+        "gd": -10,
+        "pts": 9
+      },
+      {
+        "team": "Petrol Asyut",
+        "played": 12,
+        "w": 1,
+        "d": 3,
+        "l": 8,
+        "gf": 6,
+        "ga": 18,
+        "gd": -12,
+        "pts": 6
+      },
+      {
+        "team": "El Gounah",
+        "played": 12,
+        "w": 0,
+        "d": 4,
+        "l": 8,
+        "gf": 9,
+        "ga": 22,
+        "gd": -13,
+        "pts": 4
+      }
+    ],
+    "recent": [
+      {
+        "date": "2026-12-27",
+        "home": "ENPPI",
+        "away": "National Bank",
+        "hg": 1,
+        "ag": 0
+      },
+      {
+        "date": "2026-12-27",
+        "home": "ENPPI",
+        "away": "National Bank Of Egypt",
+        "hg": 1,
+        "ag": 0
+      },
+      {
+        "date": "2026-12-24",
+        "home": "Petrojet",
+        "away": "Modern Sport FC",
+        "hg": 0,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-24",
+        "home": "Al Ittehad",
+        "away": "Zed FC",
+        "hg": 2,
+        "ag": 0
+      },
+      {
+        "date": "2026-12-24",
+        "home": "Al-Ittihad Alexandria",
+        "away": "ZED FC",
+        "hg": 2,
+        "ag": 0
+      },
+      {
+        "date": "2026-12-24",
+        "home": "Ceramica Cleopatra",
+        "away": "Al Ahly",
+        "hg": 2,
+        "ag": 2
+      }
+    ],
+    "historical_matches": 8372,
+    "historical_start": "1948-10-22",
+    "historical_seasons": 42,
+    "historical_elo_top": [
+      {
+        "team": "Ahly",
+        "elo": 2017.9,
+        "matches": 864
+      },
+      {
+        "team": "Pyramids",
+        "elo": 1916.0,
+        "matches": 266
+      },
+      {
+        "team": "Zamalek",
+        "elo": 1826.9,
+        "matches": 879
+      },
+      {
+        "team": "El Gouna FC",
+        "elo": 1756.4,
+        "matches": 53
+      },
+      {
+        "team": "Ceramica Cl",
+        "elo": 1742.6,
+        "matches": 185
+      },
+      {
+        "team": "Masry",
+        "elo": 1735.2,
+        "matches": 808
+      },
+      {
+        "team": "Future",
+        "elo": 1725.1,
+        "matches": 75
+      },
+      {
+        "team": "H Hodoud",
+        "elo": 1669.5,
+        "matches": 144
+      }
+    ]
+  },
+  "SAU": {
+    "league_code": "SAU",
+    "name": "Saudi Pro League",
+    "country": "Saudi Arabia",
+    "continent": "Asia",
+    "as_of_date": "2026-12-27",
+    "n_matches": 164,
+    "home_win_pct": 0.4329268292682927,
+    "draw_pct": 0.23170731707317074,
+    "away_win_pct": 0.3353658536585366,
+    "avg_home_goals": 1.5853658536585367,
+    "avg_away_goals": 1.6402439024390243,
+    "hfa_goals": -0.054878048780487805,
+    "leader": "Al Hilal",
+    "table": [
+      {
+        "team": "Al Hilal",
+        "played": 16,
+        "w": 14,
+        "d": 1,
+        "l": 1,
+        "gf": 45,
+        "ga": 12,
+        "gd": 33,
+        "pts": 43
+      },
+      {
+        "team": "Al Nassr",
+        "played": 16,
+        "w": 13,
+        "d": 1,
+        "l": 2,
+        "gf": 37,
+        "ga": 17,
+        "gd": 20,
+        "pts": 40
+      },
+      {
+        "team": "Al Qadsiah",
+        "played": 16,
+        "w": 12,
+        "d": 1,
+        "l": 3,
+        "gf": 42,
+        "ga": 15,
+        "gd": 27,
+        "pts": 37
+      },
+      {
+        "team": "Al Ahli",
+        "played": 16,
+        "w": 11,
+        "d": 1,
+        "l": 4,
+        "gf": 40,
+        "ga": 24,
+        "gd": 16,
+        "pts": 34
+      },
+      {
+        "team": "Al Ittihad",
+        "played": 16,
+        "w": 9,
+        "d": 6,
+        "l": 1,
+        "gf": 31,
+        "ga": 18,
+        "gd": 13,
+        "pts": 33
+      },
+      {
+        "team": "Al Shabab",
+        "played": 16,
+        "w": 6,
+        "d": 6,
+        "l": 4,
+        "gf": 31,
+        "ga": 23,
+        "gd": 8,
+        "pts": 24
+      },
+      {
+        "team": "NEOM SC",
+        "played": 16,
+        "w": 7,
+        "d": 2,
+        "l": 7,
+        "gf": 21,
+        "ga": 18,
+        "gd": 3,
+        "pts": 23
+      },
+      {
+        "team": "Al Kholood",
+        "played": 16,
+        "w": 6,
+        "d": 5,
+        "l": 5,
+        "gf": 27,
+        "ga": 32,
+        "gd": -5,
+        "pts": 23
+      },
+      {
+        "team": "Al Ettifaq",
+        "played": 16,
+        "w": 6,
+        "d": 4,
+        "l": 6,
+        "gf": 22,
+        "ga": 25,
+        "gd": -3,
+        "pts": 22
+      },
+      {
+        "team": "Al Diriyah",
+        "played": 16,
+        "w": 5,
+        "d": 5,
+        "l": 6,
+        "gf": 18,
+        "ga": 20,
+        "gd": -2,
+        "pts": 20
+      },
+      {
+        "team": "Al Khaleej",
+        "played": 16,
+        "w": 3,
+        "d": 7,
+        "l": 6,
+        "gf": 19,
+        "ga": 31,
+        "gd": -12,
+        "pts": 16
+      },
+      {
+        "team": "Al Fayha",
+        "played": 16,
+        "w": 3,
+        "d": 6,
+        "l": 7,
+        "gf": 22,
+        "ga": 28,
+        "gd": -6,
+        "pts": 15
+      },
+      {
+        "team": "Al Faisaly",
+        "played": 16,
+        "w": 3,
+        "d": 5,
+        "l": 8,
+        "gf": 19,
+        "ga": 31,
+        "gd": -12,
+        "pts": 14
+      },
+      {
+        "team": "Al Hazem",
+        "played": 16,
+        "w": 3,
+        "d": 4,
+        "l": 9,
+        "gf": 22,
+        "ga": 31,
+        "gd": -9,
+        "pts": 13
+      },
+      {
+        "team": "Al Riyadh",
+        "played": 16,
+        "w": 3,
+        "d": 4,
+        "l": 9,
+        "gf": 13,
+        "ga": 38,
+        "gd": -25,
+        "pts": 13
+      },
+      {
+        "team": "Al Taawoun",
+        "played": 16,
+        "w": 2,
+        "d": 6,
+        "l": 8,
+        "gf": 11,
+        "ga": 24,
+        "gd": -13,
+        "pts": 12
+      },
+      {
+        "team": "Al Fateh",
+        "played": 16,
+        "w": 2,
+        "d": 3,
+        "l": 11,
+        "gf": 14,
+        "ga": 32,
+        "gd": -18,
+        "pts": 9
+      },
+      {
+        "team": "Abha",
+        "played": 16,
+        "w": 0,
+        "d": 5,
+        "l": 11,
+        "gf": 9,
+        "ga": 24,
+        "gd": -15,
+        "pts": 5
+      }
+    ],
+    "recent": [
+      {
+        "date": "2026-12-21",
+        "home": "Al Ittihad",
+        "away": "Al Shabab",
+        "hg": 4,
+        "ag": 4
+      },
+      {
+        "date": "2026-12-21",
+        "home": "Al Riyadh",
+        "away": "Al Hilal",
+        "hg": 0,
+        "ag": 4
+      },
+      {
+        "date": "2026-12-18",
+        "home": "Al Taawoun",
+        "away": "Al Faisaly",
+        "hg": 2,
+        "ag": 0
+      },
+      {
+        "date": "2026-12-18",
+        "home": "Al Khaleej",
+        "away": "Al Diriyah",
+        "hg": 1,
+        "ag": 5
+      },
+      {
+        "date": "2026-12-17",
+        "home": "Al Riyadh",
+        "away": "Al Ittihad",
+        "hg": 0,
+        "ag": 2
+      },
+      {
+        "date": "2026-12-17",
+        "home": "Al Hilal",
+        "away": "Abha",
+        "hg": 1,
+        "ag": 0
+      }
+    ],
+    "historical_matches": 10012,
+    "historical_start": "1976-10-28",
+    "historical_seasons": 50,
+    "historical_elo_top": [
+      {
+        "team": "Hilal",
+        "elo": 1954.3,
+        "matches": 763
+      },
+      {
+        "team": "Al-Hilal",
+        "elo": 1897.8,
+        "matches": 224
+      },
+      {
+        "team": "Nasr",
+        "elo": 1885.5,
+        "matches": 721
+      },
+      {
+        "team": "Ittihad",
+        "elo": 1882.7,
+        "matches": 736
+      },
+      {
+        "team": "Al-Ittihad",
+        "elo": 1855.7,
+        "matches": 224
+      },
+      {
+        "team": "Al-Shabab",
+        "elo": 1838.1,
+        "matches": 205
+      },
+      {
+        "team": "Ahly",
+        "elo": 1798.3,
+        "matches": 602
+      },
+      {
+        "team": "Ahli",
+        "elo": 1786.5,
+        "matches": 95
+      }
+    ]
+  }
+}
