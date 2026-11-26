@@ -1,0 +1,283 @@
+{
+  "as_of": "2026-12-27",
+  "source": "Google Sports Data & Official Confederation Records",
+  "tournaments": {
+    "fifa_world_cup_2026": {
+      "year": 2026,
+      "host": "Canada / Mexico / United States",
+      "winner": "Spain",
+      "runner_up": "Argentina",
+      "score": "1-0 (a.e.t.)",
+      "third_place": "England",
+      "venue": "MetLife Stadium, East Rutherford",
+      "date": "2026-07-19",
+      "winning_goal": "Ferran Torres 106'"
+    },
+    "ucl_2025_26": {
+      "season": "2025-26",
+      "winner": "Paris Saint-Germain",
+      "titles": 2,
+      "runner_up": "Arsenal",
+      "score": "1-1 (a.e.t., 4-3 p)",
+      "venue": "Puskás Aréna, Budapest",
+      "date": "2026-05-30",
+      "motm": "Vitinha"
+    },
+    "ucl_2024_25": {
+      "season": "2024-25",
+      "winner": "Paris Saint-Germain",
+      "runner_up": "Inter Milan",
+      "score": "5-0",
+      "venue": "Allianz Arena, Munich",
+      "date": "2025-05-31"
+    },
+    "caf_champions_league_2025_26": {
+      "season": "2025-26",
+      "winner": "Mamelodi Sundowns",
+      "titles": 2,
+      "runner_up": "AS FAR",
+      "score": "2-1 (agg: 1-0, 1-1)",
+      "date": "2026-05-24"
+    },
+    "caf_champions_league_2024_25": {
+      "season": "2024-25",
+      "winner": "Pyramids FC",
+      "titles": 1,
+      "runner_up": "Mamelodi Sundowns",
+      "score": "3-2 (agg: 1-1, 2-1)",
+      "date": "2025-06-01"
+    },
+    "afc_champions_league_elite_2025_26": {
+      "season": "2025-26",
+      "winner": "Al-Ahli Saudi FC",
+      "titles": 2,
+      "runner_up": "Machida Zelvia",
+      "score": "1-0 (a.e.t.)",
+      "venue": "King Abdullah Sports City, Jeddah",
+      "date": "2026-04-25"
+    },
+    "copa_libertadores_2026": {
+      "season": "2026",
+      "winner": "Palmeiras",
+      "titles": 4,
+      "runner_up": "Estudiantes (LP)",
+      "score": "1-0",
+      "venue": "Estadio Centenario, Montevideo",
+      "date": "2026-11-28"
+    },
+    "copa_libertadores_2025": {
+      "season": "2025",
+      "winner": "Flamengo",
+      "titles": 4,
+      "runner_up": "Palmeiras",
+      "score": "1-0",
+      "venue": "Estadio Monumental, Lima",
+      "date": "2025-11-29"
+    },
+    "afcon_2025": {
+      "season": "2025 (Jan 2026)",
+      "winner": "Senegal",
+      "titles": 2,
+      "runner_up": "Morocco",
+      "score": "1-0 (a.e.t.)",
+      "venue": "Prince Moulay Abdellah Stadium, Rabat",
+      "date": "2026-01-18"
+    },
+    "egyptian_premier_league_2025_26": {
+      "season": "2025-26",
+      "winner": "Zamalek SC",
+      "titles": 15,
+      "top_scorer": "Ahmed Yasser Rayyan (13)"
+    },
+    "saudi_pro_league_2025_26": {
+      "season": "2025-26",
+      "winner": "Al-Nassr FC",
+      "points": 86,
+      "runner_up": "Al Hilal Saudi Club",
+      "runner_up_points": 84
+    }
+  },
+  "fifa_rankings_dec_2026": {
+    "Spain": {
+      "rank": 1,
+      "points": 2004.48,
+      "wc_titles": 2,
+      "wc_best": "Champions (2010, 2026)"
+    },
+    "Argentina": {
+      "rank": 2,
+      "points": 1966.13,
+      "wc_titles": 3,
+      "wc_best": "Champions (1978, 1986, 2022)"
+    },
+    "France": {
+      "rank": 3,
+      "points": 1950.82,
+      "wc_titles": 2,
+      "wc_best": "Champions (1998, 2018)"
+    },
+    "England": {
+      "rank": 4,
+      "points": 1938.9,
+      "wc_titles": 1,
+      "wc_best": "Champions (1966)"
+    },
+    "Portugal": {
+      "rank": 5,
+      "points": 1801.28,
+      "wc_titles": 0
+    },
+    "Brazil": {
+      "rank": 6,
+      "points": 1800.91,
+      "wc_titles": 5,
+      "wc_best": "Champions (1958, 1962, 1970, 1994, 2002)"
+    },
+    "Morocco": {
+      "rank": 7,
+      "points": 1791.35,
+      "wc_titles": 0
+    },
+    "Belgium": {
+      "rank": 8,
+      "points": 1790.37,
+      "wc_titles": 0
+    },
+    "Germany": {
+      "rank": 11,
+      "points": 1730.22,
+      "wc_titles": 4,
+      "wc_best": "Champions (1954, 1974, 1990, 2014)"
+    },
+    "Switzerland": {
+      "rank": 12,
+      "points": 1726.15,
+      "wc_titles": 0
+    },
+    "Mexico": {
+      "rank": 13,
+      "points": 1723.64,
+      "wc_titles": 0
+    },
+    "Italy": {
+      "rank": 14,
+      "points": 1717.2,
+      "wc_titles": 4,
+      "wc_best": "Champions (1934, 1938, 1982, 2006)"
+    },
+    "Croatia": {
+      "rank": 15,
+      "points": 1714.0,
+      "wc_titles": 0
+    },
+    "United States": {
+      "rank": 16,
+      "points": 1714.0,
+      "wc_titles": 0
+    },
+    "USA": {
+      "rank": 16,
+      "points": 1714.0,
+      "wc_titles": 0
+    },
+    "Japan": {
+      "rank": 17,
+      "points": 1685.0,
+      "wc_titles": 0
+    },
+    "Senegal": {
+      "rank": 18,
+      "points": 1655.0,
+      "wc_titles": 0
+    },
+    "Norway": {
+      "rank": 19,
+      "points": 1651.0,
+      "wc_titles": 0
+    },
+    "Uruguay": {
+      "rank": 20,
+      "points": 1644.0,
+      "wc_titles": 2,
+      "wc_best": "Champions (1930, 1950)"
+    },
+    "Denmark": {
+      "rank": 21,
+      "points": 1622.0,
+      "wc_titles": 0
+    },
+    "Iran": {
+      "rank": 23,
+      "points": 1598.0,
+      "wc_titles": 0
+    },
+    "Ecuador": {
+      "rank": 24,
+      "points": 1593.0,
+      "wc_titles": 0
+    },
+    "Canada": {
+      "rank": 25,
+      "points": 1586.0,
+      "wc_titles": 0
+    },
+    "Egypt": {
+      "rank": 26,
+      "points": 1580.49,
+      "wc_titles": 0
+    },
+    "Australia": {
+      "rank": 27,
+      "points": 1576.9,
+      "wc_titles": 0
+    },
+    "Ivory Coast": {
+      "rank": 28,
+      "points": 1566.0,
+      "wc_titles": 0
+    },
+    "Côte d'Ivoire": {
+      "rank": 28,
+      "points": 1566.0,
+      "wc_titles": 0
+    },
+    "Nigeria": {
+      "rank": 29,
+      "points": 1564.0,
+      "wc_titles": 0
+    },
+    "Saudi Arabia": {
+      "rank": 54,
+      "points": 1443.94,
+      "wc_titles": 0
+    },
+    "Costa Rica": {
+      "rank": 55,
+      "points": 1440.0,
+      "wc_titles": 0
+    },
+    "Qatar": {
+      "rank": 61,
+      "points": 1409.34,
+      "wc_titles": 0
+    },
+    "Iraq": {
+      "rank": 62,
+      "points": 1400.66,
+      "wc_titles": 0
+    },
+    "Tunisia": {
+      "rank": 64,
+      "points": 1392.58,
+      "wc_titles": 0
+    },
+    "Palestine": {
+      "rank": 92,
+      "points": 1251.0,
+      "wc_titles": 0,
+      "iso2": "ps",
+      "code": "PLE",
+      "confederation": "AFC"
+    }
+  }
+}
