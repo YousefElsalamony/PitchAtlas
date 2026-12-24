@@ -1,0 +1,1375 @@
+{
+  "generated_at": "2026-12-25T03:53:36Z",
+  "project": {
+    "name": "PitchAtlas",
+    "version": "1.0.0"
+  },
+  "version": "1.0.0",
+  "fingerprints": {
+    "data_fingerprint": "400e99fcc79e2429ab625fb8c486f42dadbdcb091d2fd3020abccc7ab4f0d2f9",
+    "config_hash": "82a89e69def8e9b791082f18f7ca3f23cd48e2b0a53c64e70df5e083c8c7611d",
+    "n_data_files": 47,
+    "computed_at": "2026-12-25T03:05:07Z",
+    "code_hash": "3c5cdc07ccf3940a85dc4a424f8e5ccea83f85373262df6cc880220094b27030",
+    "code_hash_computed_at": "2026-12-25T03:53:32Z"
+  },
+  "phases": {
+    "ingest": {
+      "signature": "1f171c7bfc172df9604dc7b60eb59a2d19565f328caf1de80398f0b45ffad91d",
+      "completed_at": "2026-12-25T03:08:08Z",
+      "summary": {
+        "silver_rows": 296196,
+        "quarantined": 4,
+        "seconds": 181.83
+      }
+    },
+    "ratings": {
+      "signature": "4206c039683771b0269b1944efee75c39edd5d102bb188b77129f59bf9246f05",
+      "completed_at": "2026-12-25T03:20:10Z",
+      "summary": {
+        "n_clubs": 1290,
+        "seconds": 37.8
+      }
+    },
+    "arena": {
+      "signature": "3ed9fcb0e0bcd73671ddf55b93daa2e4d003101384e37c0d8b421ca1d79aaca1",
+      "completed_at": "2026-12-25T03:29:01Z",
+      "summary": {
+        "n_oos_matches": 62130,
+        "winner": "ratings_logit",
+        "winner_rps": 0.20867772866673376,
+        "seconds": 214.3
+      }
+    },
+    "counterfactual": {
+      "signature": "f326d4293015013b8a25e5e9543b6dbfb32681d63e1a67207cb1d551b52f5bdf",
+      "completed_at": "2026-12-25T03:47:41Z",
+      "summary": {
+        "n_leagues": 8,
+        "n_sims": 10000,
+        "seconds": 6.0
+      }
+    },
+    "simulation": {
+      "signature": "7c2297ef92ee50271e057727552da3d06c58fec6db4f613b0d5a257b2a3ed37e",
+      "completed_at": "2026-12-25T03:47:41Z",
+      "summary": {
+        "n_sims": 10000,
+        "live_leagues": 8,
+        "historical_cases": 6,
+        "seconds": 64.2
+      }
+    },
+    "features": {
+      "signature": "5cf9d5f70573a093c2fb6a4985e51485939cc7bb2954e8d4a6c556a5e3441523",
+      "completed_at": "2026-12-25T03:24:34Z",
+      "summary": {
+        "rows": 296196,
+        "n_features": 59,
+        "seconds": 73.7
+      }
+    },
+    "research": {
+      "signature": "376bc6a5ca28a6b2ef7be0e61d30b1ddba2fb18d0bf187f0b0efe850407b0e91",
+      "completed_at": "2026-12-25T03:34:58Z",
+      "summary": {
+        "studies": 5,
+        "seconds": 22.2
+      }
+    },
+    "explainability": {
+      "signature": "361423e614e400cfe9c8db3483b1a70b20148f807cef4e274d9ffbbac5b278d5",
+      "completed_at": "2026-12-25T03:31:10Z",
+      "summary": {
+        "status": "ok",
+        "n_explain": 1500,
+        "seconds": 67.8
+      }
+    }
+  },
+  "counts": {
+    "n_artifacts": 122,
+    "n_parquet": 96,
+    "n_json": 24,
+    "n_figures": 10,
+    "n_live_leagues": 8,
+    "n_historical_cases": 6,
+    "n_research_studies": 5,
+    "n_required_artifacts": 68,
+    "n_missing_required": 0,
+    "arena_winner": "ratings_logit",
+    "arena_n_oos_matches": 62130,
+    "n_features": 59,
+    "n_silver_rows": 296196
+  },
+  "checks": {
+    "pure_football_terminology_zero_hits": true,
+    "leakage_guard_all_passed": true,
+    "required_artifacts_present": true,
+    "figures_present": true,
+    "report_present": true,
+    "phase_records_complete": true,
+    "simulation_has_six_historical_cases": true,
+    "live_twin_has_eight_leagues": true,
+    "research_has_five_studies": true,
+    "explainability_ok": true
+  },
+  "checks_all_passed": true,
+  "missing_required_artifacts": [],
+  "terminology_scan": {
+    "n_files_scanned": 243,
+    "n_hits": 0,
+    "hits": []
+  },
+  "artifacts": {
+    "audit/forensic_remediation_report.json": {
+      "path": "artifacts/audit/forensic_remediation_report.json",
+      "artifact": "audit/forensic_remediation_report.json",
+      "kind": "json",
+      "bytes": 5076,
+      "sha256": "23c5f2ad5b14b3c0056f09509796d11816526cfc880b07a7de50029fdd85e858"
+    },
+    "audit/quarantined_matches.json": {
+      "path": "artifacts/audit/quarantined_matches.json",
+      "artifact": "audit/quarantined_matches.json",
+      "kind": "json",
+      "bytes": 1239,
+      "sha256": "bdaa04532168dc9e76ab4c06799007cd9a509f6f7690af97faca85f2910ac836"
+    },
+    "audit/quarantined_matches.parquet": {
+      "path": "artifacts/audit/quarantined_matches.parquet",
+      "artifact": "audit/quarantined_matches.parquet",
+      "kind": "parquet",
+      "bytes": 17574,
+      "sha256": "50b3bf88a2f5e26d790c6d5281f16a9a8b27239ab0247d43b4479198c7a7c9a8",
+      "rows": 4,
+      "columns": 34
+    },
+    "bronze/ingest_audit.json": {
+      "path": "artifacts/bronze/ingest_audit.json",
+      "artifact": "bronze/ingest_audit.json",
+      "kind": "json",
+      "bytes": 15341,
+      "sha256": "553b17fd70deafcc768858351f221eb8fd8ad4e801da90009512478f6f4551a4"
+    },
+    "bronze/ingest_audit.parquet": {
+      "path": "artifacts/bronze/ingest_audit.parquet",
+      "artifact": "bronze/ingest_audit.parquet",
+      "kind": "parquet",
+      "bytes": 20408,
+      "sha256": "d71b48813a671278b3e0523336959fe498478800ea56a475f38b2f05ad2c62ea",
+      "rows": 688,
+      "columns": 14
+    },
+    "features/feature_manifest.json": {
+      "path": "artifacts/features/feature_manifest.json",
+      "artifact": "features/feature_manifest.json",
+      "kind": "json",
+      "bytes": 3967,
+      "sha256": "f215585d9bfb6d6503a19041196b3484969eaccc1bf0035af8e0a2ba3fac0422"
+    },
+    "features/features.parquet": {
+      "path": "artifacts/features/features.parquet",
+      "artifact": "features/features.parquet",
+      "kind": "parquet",
+      "bytes": 104264521,
+      "sha256": "d6868ee7e934eb205fa344dd4d587674bc2b7d1a48a56e0edb78e59b292558c6",
+      "rows": 296196,
+      "columns": 73
+    },
+    "features/leakage_guard_report.json": {
+      "path": "artifacts/features/leakage_guard_report.json",
+      "artifact": "features/leakage_guard_report.json",
+      "kind": "json",
+      "bytes": 2801,
+      "sha256": "6a89ff9e2b871ccb9081c34529f060136a71db2a554c5b56d92c6cc6f0f72938"
+    },
+    "features/targets.parquet": {
+      "path": "artifacts/features/targets.parquet",
+      "artifact": "features/targets.parquet",
+      "kind": "parquet",
+      "bytes": 4338214,
+      "sha256": "5422410fea6eb8258aa41dff553a5ce637b43b354b9935c90548f290c29d4196",
+      "rows": 296196,
+      "columns": 28
+    },
+    "gold/dc_league_params.parquet": {
+      "path": "artifacts/gold/dc_league_params.parquet",
+      "artifact": "gold/dc_league_params.parquet",
+      "kind": "parquet",
+      "bytes": 36238,
+      "sha256": "56b2ed1bb78db83d3548b8182577ff0a32290ff4c7b0378ffd578c118df3833c",
+      "rows": 952,
+      "columns": 11
+    },
+    "gold/dc_matrices/leagues.json": {
+      "path": "artifacts/gold/dc_matrices/leagues.json",
+      "artifact": "gold/dc_matrices/leagues.json",
+      "kind": "json",
+      "bytes": 813293,
+      "sha256": "651d3b86cff3764e8f584daf4a654c00771b414fcac4e251efe70491e36e81b8"
+    },
+    "gold/glicko_history.parquet": {
+      "path": "artifacts/gold/glicko_history.parquet",
+      "artifact": "gold/glicko_history.parquet",
+      "kind": "parquet",
+      "bytes": 29641135,
+      "sha256": "8452407b91c66ea1e735d2bfafbfcdac32428a3d3fb648b8e097c4c000589fb6",
+      "rows": 592392,
+      "columns": 11
+    },
+    "gold/league_hfa_history.parquet": {
+      "path": "artifacts/gold/league_hfa_history.parquet",
+      "artifact": "gold/league_hfa_history.parquet",
+      "kind": "parquet",
+      "bytes": 86694,
+      "sha256": "739c92fa553589bf593776433502f229f44a456ee7defc2f55bb472161bfc226",
+      "rows": 903,
+      "columns": 18
+    },
+    "gold/league_hfa_latest.parquet": {
+      "path": "artifacts/gold/league_hfa_latest.parquet",
+      "artifact": "gold/league_hfa_latest.parquet",
+      "kind": "parquet",
+      "bytes": 16279,
+      "sha256": "ff2aa044e11843fb676d4d60e740f41a71d76c3f565a6d9b5b06821e45e60afe",
+      "rows": 38,
+      "columns": 18
+    },
+    "gold/league_season_ratings.parquet": {
+      "path": "artifacts/gold/league_season_ratings.parquet",
+      "artifact": "gold/league_season_ratings.parquet",
+      "kind": "parquet",
+      "bytes": 203147,
+      "sha256": "cde6a82064d05fc7df8a69f4d13b9acd331dba8177bf1c33c5038fc254826354",
+      "rows": 903,
+      "columns": 34
+    },
+    "gold/match_rating_diagnostics.parquet": {
+      "path": "artifacts/gold/match_rating_diagnostics.parquet",
+      "artifact": "gold/match_rating_diagnostics.parquet",
+      "kind": "parquet",
+      "bytes": 58130451,
+      "sha256": "2d49f62b95a0154305ebb48f392983cf02fa454268879f348fc89e123353ba79",
+      "rows": 296196,
+      "columns": 34
+    },
+    "gold/matches_enriched.parquet": {
+      "path": "artifacts/gold/matches_enriched.parquet",
+      "artifact": "gold/matches_enriched.parquet",
+      "kind": "parquet",
+      "bytes": 144829278,
+      "sha256": "615dca81ceb74a8287cc33e95a6f7f5f99b8fdc9ee58dcea6082a904562773e1",
+      "rows": 296196,
+      "columns": 92
+    },
+    "gold/pi_history.parquet": {
+      "path": "artifacts/gold/pi_history.parquet",
+      "artifact": "gold/pi_history.parquet",
+      "kind": "parquet",
+      "bytes": 34765194,
+      "sha256": "2ebed6414c65dde1a7fe54893a663f9399cd64213f5c0e9921a98443629ebbb1",
+      "rows": 592392,
+      "columns": 13
+    },
+    "gold/ratings_history.parquet": {
+      "path": "artifacts/gold/ratings_history.parquet",
+      "artifact": "gold/ratings_history.parquet",
+      "kind": "parquet",
+      "bytes": 56868026,
+      "sha256": "d31188fcd4c020845e3df5dd6f12a7ae0de71dd8990bffd5b224e354849b5b89",
+      "rows": 592392,
+      "columns": 23
+    },
+    "gold/ratings_summary.json": {
+      "path": "artifacts/gold/ratings_summary.json",
+      "artifact": "gold/ratings_summary.json",
+      "kind": "json",
+      "bytes": 12845,
+      "sha256": "d9f2bf859cdd7a3edb183b8b25b427c619c014307cd47299ccfe671f12acf4c0"
+    },
+    "gold/team_ratings_latest.parquet": {
+      "path": "artifacts/gold/team_ratings_latest.parquet",
+      "artifact": "gold/team_ratings_latest.parquet",
+      "kind": "parquet",
+      "bytes": 222581,
+      "sha256": "afa709f830b850d6f5c33f61c7b9b0edf7688cdf01d89e2fbcfac723c171c4d5",
+      "rows": 1290,
+      "columns": 25
+    },
+    "models/arena_leaderboard.parquet": {
+      "path": "artifacts/models/arena_leaderboard.parquet",
+      "artifact": "models/arena_leaderboard.parquet",
+      "kind": "parquet",
+      "bytes": 20260,
+      "sha256": "4cd6928f1d1786c17d9e2369f78f7971ac48c3dae06e813c1d637bab330d7ce8",
+      "rows": 6,
+      "columns": 32
+    },
+    "models/arena_league_metrics.parquet": {
+      "path": "artifacts/models/arena_league_metrics.parquet",
+      "artifact": "models/arena_league_metrics.parquet",
+      "kind": "parquet",
+      "bytes": 35066,
+      "sha256": "ae24abc880e8ebe1250587246811789e07bea085ebb00889b301b828cd9a5df7",
+      "rows": 228,
+      "columns": 16
+    },
+    "models/arena_predictions.parquet": {
+      "path": "artifacts/models/arena_predictions.parquet",
+      "artifact": "models/arena_predictions.parquet",
+      "kind": "parquet",
+      "bytes": 28367078,
+      "sha256": "02916eec438f9b192c8ec6008c18bcf3f5615a7a0d48cdd222f8041ffe7320bc",
+      "rows": 372780,
+      "columns": 18
+    },
+    "models/arena_reliability.parquet": {
+      "path": "artifacts/models/arena_reliability.parquet",
+      "artifact": "models/arena_reliability.parquet",
+      "kind": "parquet",
+      "bytes": 6085,
+      "sha256": "8e2cfb91f8dd0bcd17dd1fac401da6cc2518f3d59b13a09292f82262f14de49f",
+      "rows": 72,
+      "columns": 6
+    },
+    "models/arena_season_metrics.parquet": {
+      "path": "artifacts/models/arena_season_metrics.parquet",
+      "artifact": "models/arena_season_metrics.parquet",
+      "kind": "parquet",
+      "bytes": 11827,
+      "sha256": "a079537b1dee6b92b540b4bc2d8fc5b64572d4909fa9f3eafde98702a4ce2eb5",
+      "rows": 60,
+      "columns": 12
+    },
+    "models/arena_summary.json": {
+      "path": "artifacts/models/arena_summary.json",
+      "artifact": "models/arena_summary.json",
+      "kind": "json",
+      "bytes": 5960,
+      "sha256": "b4324e053bb9bdc97879812ffddb35c40d4e022cd057fb488461cd4b28314a13"
+    },
+    "models/calibration_params.json": {
+      "path": "artifacts/models/calibration_params.json",
+      "artifact": "models/calibration_params.json",
+      "kind": "json",
+      "bytes": 27518,
+      "sha256": "4aefb0377c6e8508629240a62502389abeb147570c2927569c954a58889b3c91"
+    },
+    "models/calibration_report.json": {
+      "path": "artifacts/models/calibration_report.json",
+      "artifact": "models/calibration_report.json",
+      "kind": "json",
+      "bytes": 38283,
+      "sha256": "f60f1c02174f1621a6836590837b1e1ff91a3932cca368560c24b076734ebf4c"
+    },
+    "models/calibration_variants.parquet": {
+      "path": "artifacts/models/calibration_variants.parquet",
+      "artifact": "models/calibration_variants.parquet",
+      "kind": "parquet",
+      "bytes": 8603,
+      "sha256": "238fea064f1778e1318e6e04b6d17ed6622b7b216dc402fe01e8137b0f62638a",
+      "rows": 18,
+      "columns": 12
+    },
+    "models/conformal_report.json": {
+      "path": "artifacts/models/conformal_report.json",
+      "artifact": "models/conformal_report.json",
+      "kind": "json",
+      "bytes": 8859,
+      "sha256": "ec4f466aaad4b3adf55d60bcc99c9d1ce1e955b15780975fec94c632cd7e1f64"
+    },
+    "models/conformal_sets.parquet": {
+      "path": "artifacts/models/conformal_sets.parquet",
+      "artifact": "models/conformal_sets.parquet",
+      "kind": "parquet",
+      "bytes": 7175,
+      "sha256": "c0f26c662dfcdd98e4acb8bda6a99644189403f768523c9dd259642e69fa78a7",
+      "rows": 24,
+      "columns": 10
+    },
+    "models/dm_tests.parquet": {
+      "path": "artifacts/models/dm_tests.parquet",
+      "artifact": "models/dm_tests.parquet",
+      "kind": "parquet",
+      "bytes": 12332,
+      "sha256": "5ebe1dc9febfcd556e73a533a0069a08612157c3ab2a4b34f5793305dd2ccdba",
+      "rows": 30,
+      "columns": 17
+    },
+    "models/feature_importance.parquet": {
+      "path": "artifacts/models/feature_importance.parquet",
+      "artifact": "models/feature_importance.parquet",
+      "kind": "parquet",
+      "bytes": 4727,
+      "sha256": "983765a4dbb7f3849266f6331edd66ad0003a07e49794d09f9d5a95314a29943",
+      "rows": 59,
+      "columns": 4
+    },
+    "models/gbdt_final.txt": {
+      "path": "artifacts/models/gbdt_final.txt",
+      "artifact": "models/gbdt_final.txt",
+      "kind": "txt",
+      "bytes": 3729716,
+      "sha256": "746992983bd93b4fd61582f675bfe9b33b49c8fba74745bbf708e04aa795f12c"
+    },
+    "models/gbdt_final_meta.json": {
+      "path": "artifacts/models/gbdt_final_meta.json",
+      "artifact": "models/gbdt_final_meta.json",
+      "kind": "json",
+      "bytes": 1542,
+      "sha256": "a45be1349d6185a7d44e5d2efc60a7512a70d07a6af2d3df746827e7a2e6479a"
+    },
+    "models/goal_metrics.parquet": {
+      "path": "artifacts/models/goal_metrics.parquet",
+      "artifact": "models/goal_metrics.parquet",
+      "kind": "parquet",
+      "bytes": 6771,
+      "sha256": "b062067a0afa1d97cec12f081ebe7ea33be534967bde67d2c48d982d8daea514",
+      "rows": 3,
+      "columns": 10
+    },
+    "models/permutation_importance.parquet": {
+      "path": "artifacts/models/permutation_importance.parquet",
+      "artifact": "models/permutation_importance.parquet",
+      "kind": "parquet",
+      "bytes": 2978,
+      "sha256": "a337d3eaabd96a514d643164efa605ae47855cebff7c2f9842b54fd0e98085d2",
+      "rows": 59,
+      "columns": 2
+    },
+    "models/shap_global.parquet": {
+      "path": "artifacts/models/shap_global.parquet",
+      "artifact": "models/shap_global.parquet",
+      "kind": "parquet",
+      "bytes": 9788,
+      "sha256": "f2ac1f54fbf02417fa28b89c696edea9866d6f561b3be0b96390496fd3b585d2",
+      "rows": 59,
+      "columns": 8
+    },
+    "models/shap_report.json": {
+      "path": "artifacts/models/shap_report.json",
+      "artifact": "models/shap_report.json",
+      "kind": "json",
+      "bytes": 5412,
+      "sha256": "a5d19c47397a97bb7d309ace35af73702042b63806798a03f377b31767b9d86b"
+    },
+    "models/shap_sample.parquet": {
+      "path": "artifacts/models/shap_sample.parquet",
+      "artifact": "models/shap_sample.parquet",
+      "kind": "parquet",
+      "bytes": 888329,
+      "sha256": "fef84a116591b54c5db9f7f2f7fa5ce92ecd6d8e88cb298e4e84bc50faddb119",
+      "rows": 23600,
+      "columns": 6
+    },
+    "pitchatlas.duckdb": {
+      "path": "artifacts/pitchatlas.duckdb",
+      "artifact": "pitchatlas.duckdb",
+      "kind": "duckdb",
+      "bytes": 274432,
+      "sha256": "3b0ce709912a8b4cc3a0f73b368d6cd3cee736ac880c7ee705817f2346b5f2be"
+    },
+    "research/covid_forest.parquet": {
+      "path": "artifacts/research/covid_forest.parquet",
+      "artifact": "research/covid_forest.parquet",
+      "kind": "parquet",
+      "bytes": 24629,
+      "sha256": "ac1d7f8de28b0b957d11382bd8ea5c5758472beac5d202da2a0febffd9f6b6ce",
+      "rows": 38,
+      "columns": 28
+    },
+    "research/covid_summary.json": {
+      "path": "artifacts/research/covid_summary.json",
+      "artifact": "research/covid_summary.json",
+      "kind": "json",
+      "bytes": 11544,
+      "sha256": "92f35bc8fd13812a9fcc334779b0924fd681b74236a7b08c951e2560a534704a"
+    },
+    "research/five_subs_did.parquet": {
+      "path": "artifacts/research/five_subs_did.parquet",
+      "artifact": "research/five_subs_did.parquet",
+      "kind": "parquet",
+      "bytes": 11922,
+      "sha256": "433ba12e59edead42c9129102bea82300c123742c042d1ae2dd96633d2ffaa3a",
+      "rows": 7,
+      "columns": 19
+    },
+    "research/five_subs_event_study.parquet": {
+      "path": "artifacts/research/five_subs_event_study.parquet",
+      "artifact": "research/five_subs_event_study.parquet",
+      "kind": "parquet",
+      "bytes": 8263,
+      "sha256": "d968bfe3c82b2c4610d0b79fee85b171653adced26e9fa1807edc0d66b9a8bf8",
+      "rows": 30,
+      "columns": 11
+    },
+    "research/home_advantage_league_trends.parquet": {
+      "path": "artifacts/research/home_advantage_league_trends.parquet",
+      "artifact": "research/home_advantage_league_trends.parquet",
+      "kind": "parquet",
+      "bytes": 13189,
+      "sha256": "b307eee414ee1d0d0fb24fa22e7c83178a4f58a6fbf39ea2839b73d38d853f78",
+      "rows": 38,
+      "columns": 16
+    },
+    "research/home_advantage_season.parquet": {
+      "path": "artifacts/research/home_advantage_season.parquet",
+      "artifact": "research/home_advantage_season.parquet",
+      "kind": "parquet",
+      "bytes": 10558,
+      "sha256": "8f9d540f4bc63f6b4048995a3f2cc05f260967ce36babf9c700184e7c6839dba",
+      "rows": 32,
+      "columns": 12
+    },
+    "research/home_advantage_summary.json": {
+      "path": "artifacts/research/home_advantage_summary.json",
+      "artifact": "research/home_advantage_summary.json",
+      "kind": "json",
+      "bytes": 9768,
+      "sha256": "20e0f10e2b0423222a9bd094fc3deb04107e839b7fdfe3b452c00b25f58f0aa0"
+    },
+    "research/home_advantage_trends.parquet": {
+      "path": "artifacts/research/home_advantage_trends.parquet",
+      "artifact": "research/home_advantage_trends.parquet",
+      "kind": "parquet",
+      "bytes": 7600,
+      "sha256": "bb5ea7b000ac1281fd4c34ee93ed6e5e63423e416f7b35c8bfce20f941e1d588",
+      "rows": 16,
+      "columns": 11
+    },
+    "research/promotion_by_target_league.parquet": {
+      "path": "artifacts/research/promotion_by_target_league.parquet",
+      "artifact": "research/promotion_by_target_league.parquet",
+      "kind": "parquet",
+      "bytes": 4626,
+      "sha256": "08f323d7847b10b65fba791ac76a2e19a1171ad69c1f8d2df6307ea243a01e35",
+      "rows": 11,
+      "columns": 6
+    },
+    "research/promotion_event_coefficients.parquet": {
+      "path": "artifacts/research/promotion_event_coefficients.parquet",
+      "artifact": "research/promotion_event_coefficients.parquet",
+      "kind": "parquet",
+      "bytes": 6416,
+      "sha256": "80ae6563d8b4ffdbd62c15e0c61157a4f1494d68f024ee71f1beac9c94c075ba",
+      "rows": 7,
+      "columns": 10
+    },
+    "research/promotion_event_records.parquet": {
+      "path": "artifacts/research/promotion_event_records.parquet",
+      "artifact": "research/promotion_event_records.parquet",
+      "kind": "parquet",
+      "bytes": 100084,
+      "sha256": "5e7dc2b8e2b38cbd079e106af80a36080da766aeda5b1a35dc39c4fde2cd14fd",
+      "rows": 3887,
+      "columns": 23
+    },
+    "research/promotion_event_study.parquet": {
+      "path": "artifacts/research/promotion_event_study.parquet",
+      "artifact": "research/promotion_event_study.parquet",
+      "kind": "parquet",
+      "bytes": 7031,
+      "sha256": "b532ee782b68d6b5909ffd7d34e94d890f84845dbf2bb9b97a0011d83b9165fb",
+      "rows": 5,
+      "columns": 10
+    },
+    "research/promotion_event_study_by_tier.parquet": {
+      "path": "artifacts/research/promotion_event_study_by_tier.parquet",
+      "artifact": "research/promotion_event_study_by_tier.parquet",
+      "kind": "parquet",
+      "bytes": 4848,
+      "sha256": "bc5c80f1d16da6f98a3ee8ea1de1c5d3c796540ff1bee6bcb3f74966f403b85d",
+      "rows": 20,
+      "columns": 6
+    },
+    "research/promotion_summary.json": {
+      "path": "artifacts/research/promotion_summary.json",
+      "artifact": "research/promotion_summary.json",
+      "kind": "json",
+      "bytes": 8876,
+      "sha256": "ea48d8b3b469ebf8b5d7bb84c19ab89189301a47040cb796fccc3539ea17a275"
+    },
+    "research/referee_lab_referees.parquet": {
+      "path": "artifacts/research/referee_lab_referees.parquet",
+      "artifact": "research/referee_lab_referees.parquet",
+      "kind": "parquet",
+      "bytes": 91237,
+      "sha256": "544fb1dc620facc824411614d5e81db35fe766fdb27656b727541c7855d665cd",
+      "rows": 558,
+      "columns": 25
+    },
+    "research/referee_lab_summary.json": {
+      "path": "artifacts/research/referee_lab_summary.json",
+      "artifact": "research/referee_lab_summary.json",
+      "kind": "json",
+      "bytes": 8558,
+      "sha256": "3aee1c0b48545d5c7551dbd50bb14bd57602644eabf4401520fc933c656aedb8"
+    },
+    "research/research_summary.json": {
+      "path": "artifacts/research/research_summary.json",
+      "artifact": "research/research_summary.json",
+      "kind": "json",
+      "bytes": 23842,
+      "sha256": "6521fbc1401eac54a46d4a4592bab498be56d3eeec2a2031b0c3b56b21e14e9f"
+    },
+    "research/rules_summary.json": {
+      "path": "artifacts/research/rules_summary.json",
+      "artifact": "research/rules_summary.json",
+      "kind": "json",
+      "bytes": 7070,
+      "sha256": "b53170ebaa2bc97249e362353cebca1a179a6b7024c03c84417cc2ca0193a273"
+    },
+    "research/var_adoption_did.parquet": {
+      "path": "artifacts/research/var_adoption_did.parquet",
+      "artifact": "research/var_adoption_did.parquet",
+      "kind": "parquet",
+      "bytes": 10784,
+      "sha256": "f0441e39da1ff99ea87e701ffe243fe6ef649d37f580981018e400184348a7b0",
+      "rows": 7,
+      "columns": 17
+    },
+    "research/var_event_study.parquet": {
+      "path": "artifacts/research/var_event_study.parquet",
+      "artifact": "research/var_event_study.parquet",
+      "kind": "parquet",
+      "bytes": 8959,
+      "sha256": "713c61f2459a9edd2aa3ee0061b5572c57e3ac26115cc235e1085b3b90db32bf",
+      "rows": 42,
+      "columns": 11
+    },
+    "silver/data_quality_report.json": {
+      "path": "artifacts/silver/data_quality_report.json",
+      "artifact": "silver/data_quality_report.json",
+      "kind": "json",
+      "bytes": 5076,
+      "sha256": "23c5f2ad5b14b3c0056f09509796d11816526cfc880b07a7de50029fdd85e858"
+    },
+    "silver/matches/league_code=ARG/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=ARG/part-000.parquet",
+      "artifact": "silver/matches/league_code=ARG/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 106922,
+      "sha256": "44322f99a26ee355a122e711e33fc410ef963ca846af00b156e950ec465521c2",
+      "rows": 6490,
+      "columns": 33
+    },
+    "silver/matches/league_code=AUT/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=AUT/part-000.parquet",
+      "artifact": "silver/matches/league_code=AUT/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 53982,
+      "sha256": "cbc52fd3695001d868cb19d1db6de8c528d559357b1b7715271d5dfab5c1b9ba",
+      "rows": 2734,
+      "columns": 33
+    },
+    "silver/matches/league_code=B1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=B1/part-000.parquet",
+      "artifact": "silver/matches/league_code=B1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 156399,
+      "sha256": "37f6fabd028aa77676517900c16fecc5d2d476efe08bdfa4a17093747e73a900",
+      "rows": 8705,
+      "columns": 33
+    },
+    "silver/matches/league_code=BRA/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=BRA/part-000.parquet",
+      "artifact": "silver/matches/league_code=BRA/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 90805,
+      "sha256": "c988c73b512e8b72d6cdd205f1c3e12b5280c6390631d8c4f1228db75b1bb4f5",
+      "rows": 5699,
+      "columns": 33
+    },
+    "silver/matches/league_code=CHN/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=CHN/part-000.parquet",
+      "artifact": "silver/matches/league_code=CHN/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 57452,
+      "sha256": "0d4fe4ce4db60ced977fe857d81d15db9565949339055fbb9785500858bdcef8",
+      "rows": 3048,
+      "columns": 33
+    },
+    "silver/matches/league_code=D1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=D1/part-000.parquet",
+      "artifact": "silver/matches/league_code=D1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 200875,
+      "sha256": "9a8b6bb540b6c6ef6ca6cc204ac35fc2f49a7b1c3c1ba397906c728ab3331d64",
+      "rows": 9486,
+      "columns": 33
+    },
+    "silver/matches/league_code=D2/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=D2/part-000.parquet",
+      "artifact": "silver/matches/league_code=D2/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 185192,
+      "sha256": "e649c8d1888a2588184811038d3b1b195c94f584303099bd4ecb1f5b926a84d9",
+      "rows": 9486,
+      "columns": 33
+    },
+    "silver/matches/league_code=DNK/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=DNK/part-000.parquet",
+      "artifact": "silver/matches/league_code=DNK/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 61150,
+      "sha256": "dec359520ce1f721c8f6857bbd5decfca7bfda2efe2713b1fc7f5aa5dd3df82a",
+      "rows": 3054,
+      "columns": 33
+    },
+    "silver/matches/league_code=E0/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=E0/part-000.parquet",
+      "artifact": "silver/matches/league_code=E0/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 250391,
+      "sha256": "f2adde57d428174648f7f3224bbe19715b39bc0f6ca071c5f82c64003b6ed2a7",
+      "rows": 11780,
+      "columns": 33
+    },
+    "silver/matches/league_code=E1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=E1/part-000.parquet",
+      "artifact": "silver/matches/league_code=E1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 347556,
+      "sha256": "ac3dfe71b0c746c6f8e5db9ce9fc4ec77de7f187de0b5414cf1e81bfadc75322",
+      "rows": 17112,
+      "columns": 33
+    },
+    "silver/matches/league_code=E2/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=E2/part-000.parquet",
+      "artifact": "silver/matches/league_code=E2/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 336053,
+      "sha256": "72c2d57c6b19df8d38ffdceda73751a60af2ef03120974e7e2515c69e499f78c",
+      "rows": 16960,
+      "columns": 33
+    },
+    "silver/matches/league_code=E3/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=E3/part-000.parquet",
+      "artifact": "silver/matches/league_code=E3/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 336935,
+      "sha256": "c2ba5670e2f193ac62656633460be92d0ed1021086a2cafdcab0fb7ea18fe4df",
+      "rows": 17000,
+      "columns": 33
+    },
+    "silver/matches/league_code=EC/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=EC/part-000.parquet",
+      "artifact": "silver/matches/league_code=EC/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 217309,
+      "sha256": "71f643a09903751778690fced2d5be83425ca47cadfa476d20d61e8f0ccfef72",
+      "rows": 11234,
+      "columns": 33
+    },
+    "silver/matches/league_code=F1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=F1/part-000.parquet",
+      "artifact": "silver/matches/league_code=F1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 211218,
+      "sha256": "399e8a883e5d4d1802142cfcfff7e4c98f48abf31c84186e026e575dc91f6e30",
+      "rows": 11087,
+      "columns": 33
+    },
+    "silver/matches/league_code=F2/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=F2/part-000.parquet",
+      "artifact": "silver/matches/league_code=F2/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 181147,
+      "sha256": "0149447ea77122ae5ce350767f9a22c968c517544143ebbcba628e1f57efdbd0",
+      "rows": 11315,
+      "columns": 33
+    },
+    "silver/matches/league_code=FIN/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=FIN/part-000.parquet",
+      "artifact": "silver/matches/league_code=FIN/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 53960,
+      "sha256": "1a48a251b610ea17e5b879925713d6cdaeafc5b4468494b8cd0a9cd02f8ec8f5",
+      "rows": 2723,
+      "columns": 33
+    },
+    "silver/matches/league_code=G1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=G1/part-000.parquet",
+      "artifact": "silver/matches/league_code=G1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 137425,
+      "sha256": "42ed946e848782b81d082b403657f1841f2cca9f3c2305004f40c786bafa7400",
+      "rows": 7831,
+      "columns": 33
+    },
+    "silver/matches/league_code=I1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=I1/part-000.parquet",
+      "artifact": "silver/matches/league_code=I1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 217780,
+      "sha256": "0a0b83cc1528419792e8930df695f371b0a10b43aaef32e608dd1df1b83f48a0",
+      "rows": 11114,
+      "columns": 33
+    },
+    "silver/matches/league_code=I2/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=I2/part-000.parquet",
+      "artifact": "silver/matches/league_code=I2/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 198215,
+      "sha256": "76673606b4fb5bc85d9047129010d13001741ccd5ba4591a79ad2a951094ce20",
+      "rows": 12302,
+      "columns": 33
+    },
+    "silver/matches/league_code=IRL/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=IRL/part-000.parquet",
+      "artifact": "silver/matches/league_code=IRL/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 53028,
+      "sha256": "ad3b05af7380fd0efd418908cf18b68dda53c1fdc7e1a8b4269d87e7083d7375",
+      "rows": 2744,
+      "columns": 33
+    },
+    "silver/matches/league_code=JPN/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=JPN/part-000.parquet",
+      "artifact": "silver/matches/league_code=JPN/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 73824,
+      "sha256": "87e584b0be871a04e0574b46493740a67f77648fa14c08ead88acb25ad82866c",
+      "rows": 4722,
+      "columns": 33
+    },
+    "silver/matches/league_code=MEX/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=MEX/part-000.parquet",
+      "artifact": "silver/matches/league_code=MEX/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 82635,
+      "sha256": "fc8b3c75705794b2969deda494fb58d144153d1bd93c7e20309413e3711fcdcd",
+      "rows": 4822,
+      "columns": 33
+    },
+    "silver/matches/league_code=N1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=N1/part-000.parquet",
+      "artifact": "silver/matches/league_code=N1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 166723,
+      "sha256": "485a5b1e05316bc07f5dde504f4f2c5d65ed1494e6ad02e4cf696e35efb3b7db",
+      "rows": 9412,
+      "columns": 33
+    },
+    "silver/matches/league_code=NOR/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=NOR/part-000.parquet",
+      "artifact": "silver/matches/league_code=NOR/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 62667,
+      "sha256": "f338639754bc648fc7d98a41215a68d70bd763e3564924dcf061372d35d46e19",
+      "rows": 3622,
+      "columns": 33
+    },
+    "silver/matches/league_code=P1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=P1/part-000.parquet",
+      "artifact": "silver/matches/league_code=P1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 168516,
+      "sha256": "13b3df0d5c6e754c757217219ff7354518723c358b4cc3d3af2476ab631dda50",
+      "rows": 8958,
+      "columns": 33
+    },
+    "silver/matches/league_code=POL/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=POL/part-000.parquet",
+      "artifact": "silver/matches/league_code=POL/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 77110,
+      "sha256": "1fc3145d21f14e2dc52810006abde349c5e34df3a543056d9b76530d04be932d",
+      "rows": 4244,
+      "columns": 33
+    },
+    "silver/matches/league_code=ROU/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=ROU/part-000.parquet",
+      "artifact": "silver/matches/league_code=ROU/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 84099,
+      "sha256": "34538c96c91d83c3d4557bbe3cf35d1e38e1c49e084e1485bc88650324e240fa",
+      "rows": 4341,
+      "columns": 33
+    },
+    "silver/matches/league_code=RUS/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=RUS/part-000.parquet",
+      "artifact": "silver/matches/league_code=RUS/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 64738,
+      "sha256": "9e5f807878bcf8369d87b54695ade12950f00d31da0a8a2a280d8ec751ef9648",
+      "rows": 3416,
+      "columns": 33
+    },
+    "silver/matches/league_code=SC0/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SC0/part-000.parquet",
+      "artifact": "silver/matches/league_code=SC0/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 158817,
+      "sha256": "2b4bb5c9d2fb58ef2ed2e8f535e33b3f9a9bed7e5cb7fc241ef8fb3b3abb6953",
+      "rows": 6779,
+      "columns": 33
+    },
+    "silver/matches/league_code=SC1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SC1/part-000.parquet",
+      "artifact": "silver/matches/league_code=SC1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 107966,
+      "sha256": "7f60c2e6d98a151443cce7c1c914d0a75ba0439577d2a4df17e965f1b1273eb5",
+      "rows": 5492,
+      "columns": 33
+    },
+    "silver/matches/league_code=SC2/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SC2/part-000.parquet",
+      "artifact": "silver/matches/league_code=SC2/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 102202,
+      "sha256": "39d7568e52cc931b1b440e4402afedd26690f00439a7bbd8135c67497fff716d",
+      "rows": 5109,
+      "columns": 33
+    },
+    "silver/matches/league_code=SC3/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SC3/part-000.parquet",
+      "artifact": "silver/matches/league_code=SC3/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 100999,
+      "sha256": "54c41651db68529049829d145e23c3ebb4933f504f2853583664280af0ce45ea",
+      "rows": 5107,
+      "columns": 33
+    },
+    "silver/matches/league_code=SP1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SP1/part-000.parquet",
+      "artifact": "silver/matches/league_code=SP1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 234641,
+      "sha256": "2a2724789589db9ffc6312a2cc1f26e2533b9c588746e8429f6755f9ee04b60f",
+      "rows": 11944,
+      "columns": 33
+    },
+    "silver/matches/league_code=SP2/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SP2/part-000.parquet",
+      "artifact": "silver/matches/league_code=SP2/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 228079,
+      "sha256": "a51f983e59db0333a8ca6b029809da51ba9c913d31a66674f5e84c37488461ae",
+      "rows": 13778,
+      "columns": 33
+    },
+    "silver/matches/league_code=SWE/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SWE/part-000.parquet",
+      "artifact": "silver/matches/league_code=SWE/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 66459,
+      "sha256": "27fecd7b06444444e7c48560c6928911935b79c70b394e83e817c336a7768639",
+      "rows": 3624,
+      "columns": 33
+    },
+    "silver/matches/league_code=SWZ/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=SWZ/part-000.parquet",
+      "artifact": "silver/matches/league_code=SWZ/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 54808,
+      "sha256": "95da4a44a79541745b72fc470694ab2521e39985ba028e09b8c4755364a85268",
+      "rows": 2782,
+      "columns": 33
+    },
+    "silver/matches/league_code=T1/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=T1/part-000.parquet",
+      "artifact": "silver/matches/league_code=T1/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 177232,
+      "sha256": "01bfbaa1f1ccbcb8fc4728f96b84dc32199ac53eda96a7a1aa6b9812e1c0dcf2",
+      "rows": 9786,
+      "columns": 33
+    },
+    "silver/matches/league_code=USA/part-000.parquet": {
+      "path": "artifacts/silver/matches/league_code=USA/part-000.parquet",
+      "artifact": "silver/matches/league_code=USA/part-000.parquet",
+      "kind": "parquet",
+      "bytes": 95731,
+      "sha256": "1a4f604939861a69400aa996f85779b55ff0bb8c3a85b91bf7f607186ba5abf7",
+      "rows": 6354,
+      "columns": 33
+    },
+    "silver/matches.parquet": {
+      "path": "artifacts/silver/matches.parquet",
+      "artifact": "silver/matches.parquet",
+      "kind": "parquet",
+      "bytes": 4402343,
+      "sha256": "7a8d335521eda32c8a17077b3a7a4678dfb2210b2fe0e961f2041eed685316a7",
+      "rows": 296196,
+      "columns": 33
+    },
+    "silver/reconciliation.parquet": {
+      "path": "artifacts/silver/reconciliation.parquet",
+      "artifact": "silver/reconciliation.parquet",
+      "kind": "parquet",
+      "bytes": 15984,
+      "sha256": "6530eb07d1041ed16c413e11f103f865726f9ebe4ed51f428879bda965b097ea",
+      "rows": 38,
+      "columns": 22
+    },
+    "silver/team_season_lineage.parquet": {
+      "path": "artifacts/silver/team_season_lineage.parquet",
+      "artifact": "silver/team_season_lineage.parquet",
+      "kind": "parquet",
+      "bytes": 93148,
+      "sha256": "ffab28bc70952c1e947f6278c74cb870eb1a969f7b563573d4898cb5295079ad",
+      "rows": 16109,
+      "columns": 17
+    },
+    "silver/teams.parquet": {
+      "path": "artifacts/silver/teams.parquet",
+      "artifact": "silver/teams.parquet",
+      "kind": "parquet",
+      "bytes": 56201,
+      "sha256": "14a20b4b3a197ab9bea1ef2d3c8df04a6e1dd76802aaa8f53db1f220c3efb037",
+      "rows": 1290,
+      "columns": 12
+    },
+    "simulation/backvalidation.parquet": {
+      "path": "artifacts/simulation/backvalidation.parquet",
+      "artifact": "simulation/backvalidation.parquet",
+      "kind": "parquet",
+      "bytes": 8936,
+      "sha256": "c7aec420014706bbce7ea8bb286690ea427df1ebc557884a39c8bce789cbfa93",
+      "rows": 24,
+      "columns": 13
+    },
+    "simulation/backvalidation_by_objective.parquet": {
+      "path": "artifacts/simulation/backvalidation_by_objective.parquet",
+      "artifact": "simulation/backvalidation_by_objective.parquet",
+      "kind": "parquet",
+      "bytes": 4594,
+      "sha256": "a4c82248fc63d8aa96ad08c92956a67a61e76e51a5398d103a83f74bfed6efe9",
+      "rows": 8,
+      "columns": 6
+    },
+    "simulation/backvalidation_overall.parquet": {
+      "path": "artifacts/simulation/backvalidation_overall.parquet",
+      "artifact": "simulation/backvalidation_overall.parquet",
+      "kind": "parquet",
+      "bytes": 4507,
+      "sha256": "33e6b5dbb5970b6a7a17285be060b2675ef9ef4f2070dc2fb14307970139e496",
+      "rows": 2,
+      "columns": 6
+    },
+    "simulation/counterfactual_aggregate.parquet": {
+      "path": "artifacts/simulation/counterfactual_aggregate.parquet",
+      "artifact": "simulation/counterfactual_aggregate.parquet",
+      "kind": "parquet",
+      "bytes": 4485,
+      "sha256": "9667504eac97ddbe676114ec1a525c38f2852c3afc685faf0846631a13c53b81",
+      "rows": 9,
+      "columns": 6
+    },
+    "simulation/counterfactual_effects.parquet": {
+      "path": "artifacts/simulation/counterfactual_effects.parquet",
+      "artifact": "simulation/counterfactual_effects.parquet",
+      "kind": "parquet",
+      "bytes": 21467,
+      "sha256": "92813fb47170613216cb5d80e7cea7473517c31dc4037f2419dc7792bda1bc9d",
+      "rows": 1116,
+      "columns": 13
+    },
+    "simulation/counterfactual_summary.json": {
+      "path": "artifacts/simulation/counterfactual_summary.json",
+      "artifact": "simulation/counterfactual_summary.json",
+      "kind": "json",
+      "bytes": 11147,
+      "sha256": "c628f583e22258305e3149aedc55380e458fc3f5bb7b592bfc0313ddf5a174c6"
+    },
+    "simulation/historical_at_stake.parquet": {
+      "path": "artifacts/simulation/historical_at_stake.parquet",
+      "artifact": "simulation/historical_at_stake.parquet",
+      "kind": "parquet",
+      "bytes": 49137,
+      "sha256": "77a2370d64b0b1c0964709b86fa5f81af472bc8f2486e81afb40d702ec798f26",
+      "rows": 2352,
+      "columns": 17
+    },
+    "simulation/historical_position_distributions.parquet": {
+      "path": "artifacts/simulation/historical_position_distributions.parquet",
+      "artifact": "simulation/historical_position_distributions.parquet",
+      "kind": "parquet",
+      "bytes": 11644,
+      "sha256": "15bfcd69e12ac72dd78873b2d86395147b488626d95139f29387587744d5e1ca",
+      "rows": 2324,
+      "columns": 6
+    },
+    "simulation/historical_season_simulations.parquet": {
+      "path": "artifacts/simulation/historical_season_simulations.parquet",
+      "artifact": "simulation/historical_season_simulations.parquet",
+      "kind": "parquet",
+      "bytes": 20902,
+      "sha256": "8f87dd26442aa7432457a593c44fe57fc9bbb81b0d6d4b85ec706761df8baf65",
+      "rows": 118,
+      "columns": 23
+    },
+    "simulation/historical_summary.json": {
+      "path": "artifacts/simulation/historical_summary.json",
+      "artifact": "simulation/historical_summary.json",
+      "kind": "json",
+      "bytes": 8332,
+      "sha256": "3b7d788143468e2c15a327e360caa01e8664cf10479175a68d2fb81742cabc59"
+    },
+    "simulation/live_at_stake.parquet": {
+      "path": "artifacts/simulation/live_at_stake.parquet",
+      "artifact": "simulation/live_at_stake.parquet",
+      "kind": "parquet",
+      "bytes": 174058,
+      "sha256": "ae542b57ed2d369f6cb71aa052077eaecd30c0cc2d6a49a465c426a1e08be46c",
+      "rows": 8960,
+      "columns": 17
+    },
+    "simulation/live_dc_params.parquet": {
+      "path": "artifacts/simulation/live_dc_params.parquet",
+      "artifact": "simulation/live_dc_params.parquet",
+      "kind": "parquet",
+      "bytes": 13250,
+      "sha256": "b37a6c598fff0dc763a07a7f31f8ba1191657b4f7390b0ce62d228a83b177b8e",
+      "rows": 152,
+      "columns": 13
+    },
+    "simulation/live_position_distributions.parquet": {
+      "path": "artifacts/simulation/live_position_distributions.parquet",
+      "artifact": "simulation/live_position_distributions.parquet",
+      "kind": "parquet",
+      "bytes": 12926,
+      "sha256": "43116929feffbad0813bef2c823158f46117ca40dad47d45318633bd07348439",
+      "rows": 1992,
+      "columns": 5
+    },
+    "simulation/live_remaining_fixtures.parquet": {
+      "path": "artifacts/simulation/live_remaining_fixtures.parquet",
+      "artifact": "simulation/live_remaining_fixtures.parquet",
+      "kind": "parquet",
+      "bytes": 30374,
+      "sha256": "385f1233a1fe5756f8e7194453f5c841c210c2a54fb6600c84bfac80052297c3",
+      "rows": 1120,
+      "columns": 7
+    },
+    "simulation/live_season_simulations.parquet": {
+      "path": "artifacts/simulation/live_season_simulations.parquet",
+      "artifact": "simulation/live_season_simulations.parquet",
+      "kind": "parquet",
+      "bytes": 22480,
+      "sha256": "88151456a3f7912d1686b6e8a7ac46f4bae109c69a4848c553eb6fb0d1e0bebb",
+      "rows": 124,
+      "columns": 22
+    },
+    "simulation/live_summary.json": {
+      "path": "artifacts/simulation/live_summary.json",
+      "artifact": "simulation/live_summary.json",
+      "kind": "json",
+      "bytes": 5768,
+      "sha256": "8189f11a449747cb36679851d39f0cdedb0dd287250dfffd51b2ea766f3d0115"
+    },
+    "simulation/simulation_summary.json": {
+      "path": "artifacts/simulation/simulation_summary.json",
+      "artifact": "simulation/simulation_summary.json",
+      "kind": "json",
+      "bytes": 23823,
+      "sha256": "fa55899ec43d16e78fc8202c22cc7d3f68a7c75db0ecba49d9f5afbfdb216c0d"
+    }
+  },
+  "figures": [
+    {
+      "file": "fig01_data_reconciliation.png",
+      "path": "reports/figures/fig01_data_reconciliation.png",
+      "title": "Data reconciliation: 38 leagues, 296,196 clean matches",
+      "dpi": 300,
+      "bytes": 442863,
+      "sha256": "b94bc1a73091887c227991fde970ef5bb6ccf3266128f63063d5fdb7f9071f5b",
+      "exists": true
+    },
+    {
+      "file": "fig02_global_ratings.png",
+      "path": "reports/figures/fig02_global_ratings.png",
+      "title": "Global club strength: top-20 Elo and Elo vs Glicko-2",
+      "dpi": 300,
+      "bytes": 740356,
+      "sha256": "06f81a4032c4139fa32fb414c3b7a218d1b021cf95b9aa6b4e267a4e8bd69c4b",
+      "exists": true
+    },
+    {
+      "file": "fig03_home_advantage.png",
+      "path": "reports/figures/fig03_home_advantage.png",
+      "title": "Home advantage: 31-year decline and league levels",
+      "dpi": 300,
+      "bytes": 401346,
+      "sha256": "1bd74346c9c8796faed561a2782c2085c7e68109cbb7b0ec04e3ed47caeac09f",
+      "exists": true
+    },
+    {
+      "file": "fig04_dixon_coles.png",
+      "path": "reports/figures/fig04_dixon_coles.png",
+      "title": "Dixon-Coles club strength structure and league gamma",
+      "dpi": 300,
+      "bytes": 397237,
+      "sha256": "a49bb47f57998994e9485870f375674754726979cd54a41ea4e26bb0be1843e7",
+      "exists": true
+    },
+    {
+      "file": "fig05_arena_leaderboard.png",
+      "path": "reports/figures/fig05_arena_leaderboard.png",
+      "title": "Model arena leaderboard and season RPS",
+      "dpi": 300,
+      "bytes": 595452,
+      "sha256": "689394e97533cb7c2a043312be3bd4dd53943f71e8d107d3cc4d6019bb439659",
+      "exists": true
+    },
+    {
+      "file": "fig06_calibration_reliability.png",
+      "path": "reports/figures/fig06_calibration_reliability.png",
+      "title": "Reliability curves and calibration variant ECE",
+      "dpi": 300,
+      "bytes": 442710,
+      "sha256": "734af0cde97d27dc12495b21a02a584c08b499bdfd06011ff448243707860ccf",
+      "exists": true
+    },
+    {
+      "file": "fig07_conformal_coverage.png",
+      "path": "reports/figures/fig07_conformal_coverage.png",
+      "title": "Conformal coverage deviation and set size",
+      "dpi": 300,
+      "bytes": 289446,
+      "sha256": "d8612af8fedb7d79e7c2f6048d096539954d159fdfaab8446fac766d17ee2728",
+      "exists": true
+    },
+    {
+      "file": "fig08_live_at_stake.png",
+      "path": "reports/figures/fig08_live_at_stake.png",
+      "title": "Live 2026/27 title probabilities and At-Stake leverage",
+      "dpi": 300,
+      "bytes": 459701,
+      "sha256": "7bf3730032614609329d816d4bdb06998584dd21fe3e9a59d9ea1c9d72e8b21c",
+      "exists": true
+    },
+    {
+      "file": "fig09_backvalidation_counterfactuals.png",
+      "path": "reports/figures/fig09_backvalidation_counterfactuals.png",
+      "title": "Back-validation Brier skill and counterfactual effects",
+      "dpi": 300,
+      "bytes": 297873,
+      "sha256": "bdc4d13da6e68413413775127dabddb23513162bf0a0357f0f08266e31089b81",
+      "exists": true
+    },
+    {
+      "file": "fig10_research_synthesis.png",
+      "path": "reports/figures/fig10_research_synthesis.png",
+      "title": "Research synthesis: COVID-19, referees, promotion, rules",
+      "dpi": 300,
+      "bytes": 574728,
+      "sha256": "1ccf1de586cd8a838232ef88afb99c845400107ce116bc4437f8f98132504f52",
+      "exists": true
+    }
+  ],
+  "report": {
+    "path": "reports/PITCHATLAS_RESEARCH_REPORT.md",
+    "bytes": 34127,
+    "sha256": "f7fa18bc837eea0b0622794bf95c7e0b384e7c7c85098aecd79b6cc4ff3c06c3",
+    "n_figures_embedded": 10,
+    "n_lines": 399
+  },
+  "interfaces": {
+    "api": {
+      "module": "app.api:app",
+      "endpoints": [
+        "GET /health",
+        "GET /manifest",
+        "GET /leagues",
+        "GET /ratings/summary",
+        "GET /ratings/top",
+        "GET /ratings/hfa",
+        "GET /features/leakage",
+        "GET /arena/leaderboard",
+        "GET /arena/summary",
+        "GET /arena/dm",
+        "GET /arena/conformal",
+        "GET /arena/goal-metrics",
+        "GET /explain/shap",
+        "GET /simulation/live",
+        "GET /simulation/live/table/{league_code}",
+        "GET /simulation/live/at-stake",
+        "GET /simulation/historical",
+        "GET /simulation/backvalidation",
+        "GET /simulation/counterfactuals",
+        "GET /simulation/counterfactuals/effects",
+        "GET /research/home-advantage",
+        "GET /research/covid",
+        "GET /research/rules",
+        "GET /research/referee",
+        "GET /research/promotion",
+        "GET /research/summary",
+        "GET /report",
+        "GET /report/figures",
+        "GET /report/figures/{filename}"
+      ]
+    },
+    "dashboard": {
+      "script": "app/dashboard.py",
+      "command": "streamlit run app/dashboard.py"
+    },
+    "cli": {
+      "entrypoint": "pitchatlas",
+      "module": "pitchatlas.cli:app"
+    },
+    "duckdb": {
+      "path": "artifacts/pitchatlas.duckdb",
+      "views": [
+        "arena_leaderboard",
+        "arena_league_metrics",
+        "arena_predictions",
+        "arena_reliability",
+        "arena_season_metrics",
+        "backvalidation",
+        "calibration_variants",
+        "conformal_sets",
+        "counterfactual_aggregate",
+        "counterfactual_effects",
+        "dm_tests",
+        "feature_importance",
+        "features",
+        "features_targets",
+        "goal_metrics",
+        "gold_dc_params",
+        "gold_glicko_history",
+        "gold_league_hfa",
+        "gold_league_hfa_latest",
+        "gold_league_season_ratings",
+        "gold_match_rating_diagnostics",
+        "gold_matches",
+        "gold_pi_history",
+        "gold_ratings_history",
+        "gold_team_ratings",
+        "historical_at_stake",
+        "historical_position_distributions",
+        "historical_season_simulations",
+        "live_at_stake",
+        "live_position_distributions",
+        "live_remaining_fixtures",
+        "live_season_simulations",
+        "permutation_importance",
+        "research_covid_forest",
+        "research_five_subs_did",
+        "research_five_subs_event_study",
+        "research_home_advantage_league_trends",
+        "research_home_advantage_season",
+        "research_promotion_event_records",
+        "research_promotion_event_study",
+        "research_referee_lab_referees",
+        "research_var_adoption_did",
+        "research_var_event_study",
+        "shap_global",
+        "silver_lineage",
+        "silver_matches",
+        "silver_quarantined",
+        "silver_reconciliation",
+        "silver_teams"
+      ]
+    }
+  },
+  "reproduce": {
+    "all": "pitchatlas all --force",
+    "tests": "pytest -q",
+    "api": "uvicorn app.api:app --port 8000",
+    "dashboard": "streamlit run app/dashboard.py"
+  }
+}
