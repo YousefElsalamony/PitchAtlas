@@ -1,0 +1,32 @@
+.git
+.gitignore
+.github
+.claude
+.venv
+venv
+env
+.pytest_cache
+.ruff_cache
+.mypy_cache
+**/__pycache__
+__pycache__
+**/*.pyc
+*.egg-info
+
+# Not needed inside the service image
+frontend
+node_modules
+.next/
+tests
+STAGE1_FRONTEND_PLAN.md
+
+# Raw source workbooks, the DuckDB catalog and local scratch files
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.duckdb
+*.duckdb.wal
+*.log
+.DS_Store
+Thumbs.db
