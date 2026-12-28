@@ -249,6 +249,9 @@ def scan_repository_terminology(root: Path, include_artifacts: bool = True) -> d
             continue
         if not include_artifacts and "artifacts" in path.parts:
             continue
+        # Raw column inventory documents dropped external columns by original name.
+        if path.relative_to(root).as_posix() == "reports/audits/data_inventory_report.json":
+            continue
         n_files += 1
         try:
             text = path.read_text(encoding="utf-8", errors="ignore")

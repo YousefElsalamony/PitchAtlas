@@ -2301,7 +2301,7 @@ export default function LeagueTwinDesk({
                 Position-Probability Heatmap Matrix ({leagueCode})
               </h2>
               <p className="text-xs text-text-muted">
-                Exact finish odds <span className="font-mono">P(1st…{maxPos}th)</span> from{" "}
+                Exact finish probabilities <span className="font-mono">P(1st…{maxPos}th)</span> from{" "}
                 <span className="font-mono">{fmtInt(positions.length)}</span> club-position cells.
                 Dashed lines mark Top-{topK} and Relegation (bottom {nReleg}) cutoffs.
               </p>

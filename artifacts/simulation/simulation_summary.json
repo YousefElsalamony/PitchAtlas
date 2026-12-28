@@ -679,8 +679,8 @@
   },
   "runtime_seconds": 64.2,
   "sha256": {
-    "live_season_simulations.parquet": "88151456a3f7912d1686b6e8a7ac46f4bae109c69a4848c553eb6fb0d1e0bebb",
-    "live_at_stake.parquet": "ae542b57ed2d369f6cb71aa052077eaecd30c0cc2d6a49a465c426a1e08be46c",
+    "live_season_simulations.parquet": "bb152bc3bc26f149a5b88c5d2241053352f7ba8b8c2b7a6bd68595a3951b8601",
+    "live_at_stake.parquet": "d3d0ae1d1ca5aa3f32913f6ee8352050b267b73e0fe62347e57fb984ee1eb94a",
     "historical_season_simulations.parquet": "8f87dd26442aa7432457a593c44fe57fc9bbb81b0d6d4b85ec706761df8baf65",
     "backvalidation.parquet": "c7aec420014706bbce7ea8bb286690ea427df1ebc557884a39c8bce789cbfa93",
     "counterfactual_effects.parquet": "92813fb47170613216cb5d80e7cea7473517c31dc4037f2419dc7792bda1bc9d"
