@@ -92,7 +92,7 @@
     "n_parquet": 106,
     "n_json": 29,
     "n_figures": 16,
-    "n_live_leagues": 8,
+    "n_live_leagues": 32,
     "n_historical_cases": 6,
     "n_research_studies": 5,
     "n_required_artifacts": 68,
@@ -117,7 +117,7 @@
   "checks_all_passed": true,
   "missing_required_artifacts": [],
   "terminology_scan": {
-    "n_files_scanned": 243,
+    "n_files_scanned": 365,
     "n_hits": 0,
     "hits": []
   },
@@ -286,10 +286,10 @@
       "path": "artifacts/gold/history/awards_history.parquet",
       "artifact": "gold/history/awards_history.parquet",
       "kind": "parquet",
-      "bytes": 14669,
-      "sha256": "34d55d6a513a999ef28f3ddbd8f181591316e6e8f2ec09a7d15e9f47971b2b48",
-      "rows": 280,
-      "columns": 12
+      "bytes": 35620,
+      "sha256": "d6b5e21c13cb34190dda9a1f4bcda9ea34c3403e7ff81e5a84eb542eb3ebebbe",
+      "rows": 950,
+      "columns": 13
     },
     "gold/history/competitions_registry.parquet": {
       "path": "artifacts/gold/history/competitions_registry.parquet",
@@ -304,17 +304,17 @@
       "path": "artifacts/gold/history/history_summary.json",
       "artifact": "gold/history/history_summary.json",
       "kind": "json",
-      "bytes": 326,
-      "sha256": "5442405b0ae50cc3429909e994ceb0d59f81af2ebc4bf545a2b71d35555426a1"
+      "bytes": 560,
+      "sha256": "6035580decc8384cacd2178789622fd6efe4d748c042360a83a737b1825686b5"
     },
     "gold/history/player_season_roster.parquet": {
       "path": "artifacts/gold/history/player_season_roster.parquet",
       "artifact": "gold/history/player_season_roster.parquet",
       "kind": "parquet",
-      "bytes": 35094,
-      "sha256": "1b23206488c60dfd6f3624353eedad86bc8d344e818844fb6b489a02f8eb27dc",
-      "rows": 988,
-      "columns": 7
+      "bytes": 35727,
+      "sha256": "e768db40635d5d1f8da2034dbe417a7407848108d4b02de43d8e424ca504453b",
+      "rows": 986,
+      "columns": 8
     },
     "gold/history/player_season_roster.parquet.bak": {
       "path": "artifacts/gold/history/player_season_roster.parquet.bak",
@@ -327,9 +327,9 @@
       "path": "artifacts/gold/history/season_editions.parquet",
       "artifact": "gold/history/season_editions.parquet",
       "kind": "parquet",
-      "bytes": 33056,
-      "sha256": "0b1b4135d318b380bb6a9d4c21293fa37b5d8188104a5b2d4d4433319e23fa7b",
-      "rows": 1203,
+      "bytes": 45927,
+      "sha256": "bf1e47ff09f183297f4892950e96857f4e6ec9f7333760ecdb2f14242e871242",
+      "rows": 2215,
       "columns": 9
     },
     "gold/history/season_editions.parquet.bak": {
@@ -343,19 +343,19 @@
       "path": "artifacts/gold/history/season_standings_day1.parquet",
       "artifact": "gold/history/season_standings_day1.parquet",
       "kind": "parquet",
-      "bytes": 152304,
-      "sha256": "6fa180572c0db00bb4dc2a8b0f7ea967714af2ff5500ee28909850b7e8673e87",
-      "rows": 16141,
-      "columns": 14
+      "bytes": 299070,
+      "sha256": "9162e08b47ed0ccfd5fbeb320c64e2ea6f961891aac12b8e825a32a57ac3bf0c",
+      "rows": 30403,
+      "columns": 15
     },
     "gold/history/season_top_scorers.parquet": {
       "path": "artifacts/gold/history/season_top_scorers.parquet",
       "artifact": "gold/history/season_top_scorers.parquet",
       "kind": "parquet",
-      "bytes": 40488,
-      "sha256": "069b7180be8cafc63205542446bd50b5e90274134bf206a5307511fde7a11711",
-      "rows": 806,
-      "columns": 17
+      "bytes": 105042,
+      "sha256": "33c61d16d1c962ee1b5f57da8b47bfdb817305931323933ca01a06c16e8033cc",
+      "rows": 2656,
+      "columns": 18
     },
     "gold/history/season_top_scorers.parquet.bak": {
       "path": "artifacts/gold/history/season_top_scorers.parquet.bak",
@@ -1259,60 +1259,60 @@
       "path": "artifacts/simulation/live_at_stake.parquet",
       "artifact": "simulation/live_at_stake.parquet",
       "kind": "parquet",
-      "bytes": 174058,
-      "sha256": "ae542b57ed2d369f6cb71aa052077eaecd30c0cc2d6a49a465c426a1e08be46c",
-      "rows": 8960,
+      "bytes": 584053,
+      "sha256": "d3d0ae1d1ca5aa3f32913f6ee8352050b267b73e0fe62347e57fb984ee1eb94a",
+      "rows": 43360,
       "columns": 17
     },
     "simulation/live_dc_params.parquet": {
       "path": "artifacts/simulation/live_dc_params.parquet",
       "artifact": "simulation/live_dc_params.parquet",
       "kind": "parquet",
-      "bytes": 13250,
-      "sha256": "b37a6c598fff0dc763a07a7f31f8ba1191657b4f7390b0ce62d228a83b177b8e",
-      "rows": 152,
+      "bytes": 23245,
+      "sha256": "c1055f5145bdd42c52fc453d9e60c9b72968c136879ab6147aa86898238b5da9",
+      "rows": 588,
       "columns": 13
     },
     "simulation/live_position_distributions.parquet": {
       "path": "artifacts/simulation/live_position_distributions.parquet",
       "artifact": "simulation/live_position_distributions.parquet",
       "kind": "parquet",
-      "bytes": 12926,
-      "sha256": "43116929feffbad0813bef2c823158f46117ca40dad47d45318633bd07348439",
-      "rows": 1992,
+      "bytes": 35184,
+      "sha256": "ebf6448757d768204c840613d9af5e08ec75e7ac2216207762d80bfd2018c1df",
+      "rows": 10336,
       "columns": 5
     },
     "simulation/live_remaining_fixtures.parquet": {
       "path": "artifacts/simulation/live_remaining_fixtures.parquet",
       "artifact": "simulation/live_remaining_fixtures.parquet",
       "kind": "parquet",
-      "bytes": 30374,
-      "sha256": "385f1233a1fe5756f8e7194453f5c841c210c2a54fb6600c84bfac80052297c3",
-      "rows": 1120,
+      "bytes": 153303,
+      "sha256": "657b976365741d31fcde09cb672e5eb75ef8998764a5fc850515f81551ef9aac",
+      "rows": 5420,
       "columns": 7
     },
     "simulation/live_season_simulations.parquet": {
       "path": "artifacts/simulation/live_season_simulations.parquet",
       "artifact": "simulation/live_season_simulations.parquet",
       "kind": "parquet",
-      "bytes": 22480,
-      "sha256": "88151456a3f7912d1686b6e8a7ac46f4bae109c69a4848c553eb6fb0d1e0bebb",
-      "rows": 124,
+      "bytes": 43105,
+      "sha256": "bb152bc3bc26f149a5b88c5d2241053352f7ba8b8c2b7a6bd68595a3951b8601",
+      "rows": 560,
       "columns": 22
     },
     "simulation/live_summary.json": {
       "path": "artifacts/simulation/live_summary.json",
       "artifact": "simulation/live_summary.json",
       "kind": "json",
-      "bytes": 5574,
-      "sha256": "2275bfb38e50d9cf63e49eb332a8b5b0f441b9091b6e0edbf5ca7f3d0698ff00"
+      "bytes": 14868,
+      "sha256": "8d0b27ae481183d925c6f3cb6a541535c5c02a3ec23f9c7c7a3e7f417cf1edd9"
     },
     "simulation/simulation_summary.json": {
       "path": "artifacts/simulation/simulation_summary.json",
       "artifact": "simulation/simulation_summary.json",
       "kind": "json",
-      "bytes": 23136,
-      "sha256": "10c61068ccf528826ac865bfd6540cacf4f69bf69d4213a5ce52c0e53a9555f9"
+      "bytes": 23825,
+      "sha256": "cc3cf54b8e5345b32b683c8240c51598cb2e8c98038edf4076959ee4f906cd3c"
     }
   },
   "figures": [

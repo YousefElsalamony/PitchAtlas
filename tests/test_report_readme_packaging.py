@@ -241,18 +241,20 @@ def test_readme_data_ratings_simulation_and_quickstart_match_artifacts(cfg):
 
     live = _artifact_json(cfg, "simulation/live_summary.json")
     assert live["seed"] >= 20261225 and live["n_sims"] == 10000
-    assert "seed `20261225`" in text
+    assert f"seed `{live['seed']}`" in text
     by_code = {lg["league_code"]: lg for lg in live["leagues"]}
     assert {"AUT", "DNK", "JPN", "MEX", "POL", "ROU", "RUS", "SWZ"} <= set(by_code)
-    if len(live["leagues"]) == 8:
-        for lg in live["leagues"]:
-            row_start = f"| {lg['league_code']} | {lg['as_of_date']} | {lg['played_matches']} | {lg['n_remaining']} | {lg['teams']} | {lg['title_favourite']} | {lg['title_favourite_prob']:.3f} | {lg['second_favourite']} | {lg['second_favourite_prob']:.3f} |"
-            assert row_start in text, row_start
-    else:
-        for lg in live["leagues"]:
-            assert lg["teams"] >= 10 and lg["n_remaining"] >= 0
-            assert lg["title_favourite"] and 0.0 <= lg["title_favourite_prob"] <= 1.0
-    assert "124 teams" in text and "1,120" in text
+    for lg in live["leagues"]:
+        row_start = (
+            f"| {lg['league_code']} | {lg['as_of_date']} | {lg['played_matches']} "
+            f"| {lg['n_remaining']} | {lg['teams']} | {lg['title_favourite']} "
+            f"| {lg['title_favourite_prob']:.3f} | {lg['second_favourite']} "
+            f"| {lg['second_favourite_prob']:.3f} |"
+        )
+        assert row_start in text, row_start
+    total_teams = sum(int(lg["teams"]) for lg in live["leagues"])
+    total_remaining = sum(int(lg["n_remaining"]) for lg in live["leagues"])
+    assert f"{total_teams} teams" in text and f"{total_remaining:,}" in text
 
     hist = _artifact_json(cfg, "simulation/historical_summary.json")
     overall = {r["case_type"]: r for r in hist["backvalidation_overall"]}

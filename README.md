@@ -35,7 +35,7 @@ PitchAtlas turns raw historical football results into a reproducible medallion l
 | Ratings | Global Elo leader **Bayern Munich (2004.6)**; 38 league home-advantage tracks and 38 time-decayed Dixon-Coles fits (max scoreline-matrix sum error 4.44e-16). |
 | Leakage firewall | **5/5 checks pass** on 59 pre-match features and 508,788 rows; 0 temporal violations; 0 future-perturbation leakage; 0 forbidden feature names. |
 | Model arena | **62,130 out-of-sample matches**; **ratings_logit** wins calibrated RPS **0.20868**; meta_stack has the lowest log-loss **1.01787** and ECE **0.00664**; 13/15 Diebold-Mariano pairs remain significant after BH FDR. |
-| Live 2026/27 twin | 10,000 simulations per league across 8 leagues (124 teams, 1,120 remaining fixtures); title favourites run from Young Boys (49.6%) to Univ. Craiova (94.5%), with SK Rapid at 64.2%. |
+| Live 2026/27 twin | 10,000 simulations per league across **32 leagues** (560 teams, 5,420 remaining fixtures; seed `20261228`); title favourites span Oxford (E2, 39.4%) to Ross County (SC2, 100.0%). |
 | Home advantage | Home-goal advantage falls **-0.00619 per season** (95% CI [-0.00807, -0.00431], p = 1.00e-10); random-effects meta-analysis **-0.0566 per decade** (95% CI [-0.0745, -0.0388], p = 5.03e-10, I² = 80.3%). |
 | COVID-19 | Pooled home-goal advantage **-0.133 goals per match** (95% CI **[-0.173, -0.094]**, p = **4.30e-11**) across 40 leagues; negative in 33/38. |
 | Rules | VAR adoption: home foul differential **-0.148** (95% CI [-0.2230, -0.0738], p = 9.60e-05). Five substitutions: total yellow cards **-0.6267** (95% CI [-0.7844, -0.4691], p = 6.53e-15); goals and results near zero. |
@@ -85,7 +85,7 @@ Raw Excel workbooks
 - **Reconciliation:** 19 shot-count rows repaired (`shots >= shots on target`), 1 half-time result recomputed, 4 fixtures quarantined for missing final scores, leaving 296,196 clean matches. Silver SHA-256: `96ce859e0607b7e21ca2a667fd81bf387e7c5dde3096f35c0b6a094396a649f4`.
 - **Quarantined fixtures:** `BRA_2016_1892` (BRA 2016, Chapecoense-SC vs Atletico-MG), `F2_2025-26_11146` (F2 2025/26, Bastia vs Red Star), `G1_2014-15_5199` (G1 2014/15, Niki Volos vs OFI), `G1_2018-19_6122` (G1 2018/19, Panathinaikos vs Olympiakos). All are flagged `missing_final_score_and_result`.
 - **Entity resolution:** 3,113 team labels and 4,199 referee labels normalised through a country-scoped alias map with explicit do-not-merge safeguards; 1,290 canonical clubs from 1,324 raw team strings. 221,268 matches have no recorded referee and are kept as structured missing values.
-- **Scope and flags:** 40 leagues across Europe, Asia, North America and South America; 1,008 partial 2026/27 rows across 8 live leagues; 468 playoff rows across 12 leagues.
+- **Scope and flags:** 40 leagues across Europe, Asia, North America and South America; 1,008 Silver partial 2026/27 rows across the 8 Phase-4 core leagues (expanded to 32 live 2026/27 twins with European round-robin feeds and EGY/SAU); 468 playoff rows across 12 leagues.
 - **Terminology firewall:** a repository-wide scanner checks code, configs, docs, reports, frontend source and JSON artifacts for non-football terminology (patterns are stored encoded in `src/pitchatlas/ingest/contracts.py`); the expected hit count is zero.
 
 ![Data reconciliation](reports/figures/fig01_data_reconciliation.png)
@@ -184,22 +184,46 @@ Full per-feature tables are stored in `artifacts/models/shap_global.parquet`, `f
 
 ## Live season twin, At-Stake and counterfactuals
 
-The live 2026/27 twin runs **10,000 vectorised Monte Carlo season simulations per league** (seed `20261225`) for the eight leagues with partial 2026/27 data. Remaining fixtures are constructed from each league's prior-season directed pair-count template (one home fixture floor per ordered pair) minus matches already played. 124 teams share 1,120 constructed remaining fixtures.
+The live 2026/27 twin runs **10,000 vectorised Monte Carlo season simulations per league** (seed `20261228`) across **32 active leagues** (560 teams, 5,420 remaining fixtures as of `2026-12-28`). European 2026/27 twins (`E0..T1`, `SC0..SC3`, `B1`, `G1`) use exact unplayed round-robin pairs with L2-regularized time-decayed Dixon-Coles MLE fits; the eight Phase-4 core leagues (`AUT..SWZ`, 124 teams, 1,120 fixtures) preserve their validated prior-season template simulations; `EGY` and `SAU` use goal-neutral Empirical-Bayes Poisson rates from live standings.
 
 | League | As of | Played | Remaining | Teams | Title favourite | P(title) | Second favourite | P(second) |
 |:---|:---|---:|---:|---:|:---|---:|:---|---:|
 | AUT | 2026-12-13 | 96 | 86 | 12 | SK Rapid | 0.642 | LASK | 0.179 |
+| B1 | 2026-12-20 | 135 | 171 | 18 | St. Gilloise | 0.740 | Club Brugge | 0.257 |
+| D1 | 2026-12-20 | 126 | 180 | 18 | Bayern Munich | 0.759 | Leverkusen | 0.116 |
+| D2 | 2026-12-20 | 144 | 162 | 18 | Hertha | 0.945 | Magdeburg | 0.044 |
 | DNK | 2026-12-07 | 102 | 72 | 12 | Midtjylland | 0.910 | FC Copenhagen | 0.039 |
+| E0 | 2026-12-21 | 160 | 220 | 20 | Arsenal | 0.871 | Man City | 0.102 |
+| E1 | 2026-12-19 | 264 | 288 | 24 | Middlesbrough | 0.477 | Wolves | 0.255 |
+| E2 | 2026-12-22 | 232 | 320 | 24 | Oxford | 0.394 | Stockport | 0.283 |
+| E3 | 2026-12-20 | 238 | 314 | 24 | Barnet | 0.551 | Chesterfield | 0.127 |
+| EC | 2026-12-26 | 278 | 274 | 24 | Boreham Wood | 0.904 | Carlisle | 0.062 |
+| EGY | 2026-12-28 | 122 | 68 | 20 | Pyramids | 0.992 | Al Ahly SC | 0.007 |
+| F1 | 2026-12-13 | 126 | 180 | 18 | Paris SG | 0.988 | Marseille | 0.010 |
+| F2 | 2026-12-14 | 135 | 171 | 18 | St Etienne | 0.753 | Reims | 0.161 |
+| G1 | 2026-12-23 | 105 | 77 | 14 | Panathinaikos | 0.768 | Olympiakos | 0.127 |
+| I1 | 2026-12-20 | 160 | 220 | 20 | Inter | 0.626 | Lazio | 0.195 |
+| I2 | 2026-12-20 | 180 | 200 | 20 | Palermo | 0.795 | Modena | 0.190 |
 | JPN | 2026-12-19 | 199 | 181 | 20 | FC Tokyo | 0.844 | Sanfrecce Hiroshima | 0.102 |
 | MEX | 2026-12-14 | 167 | 174 | 18 | Cruz Azul | 0.835 | Toluca | 0.095 |
+| N1 | 2026-12-20 | 151 | 155 | 18 | PSV Eindhoven | 0.947 | Ajax | 0.026 |
+| P1 | 2026-12-22 | 134 | 172 | 18 | Porto | 0.557 | Benfica | 0.407 |
 | POL | 2026-12-17 | 162 | 144 | 18 | Lech Poznan | 0.783 | Gornik Zabrze | 0.184 |
 | ROU | 2026-12-21 | 159 | 134 | 16 | Univ. Craiova | 0.946 | FC Rapid Bucuresti | 0.035 |
 | RUS | 2026-08-02 | 16 | 224 | 16 | Zenit | 0.788 | Krasnodar | 0.201 |
+| SAU | 2026-12-28 | 144 | 162 | 18 | Al Hilal Riyadh | 0.744 | Qadisiya | 0.135 |
+| SC0 | 2026-12-20 | 111 | 87 | 12 | Rangers | 0.575 | Celtic | 0.416 |
+| SC1 | 2026-12-23 | 96 | 84 | 10 | Partick | 0.698 | Dunfermline | 0.274 |
+| SC2 | 2026-12-23 | 97 | 83 | 10 | Ross County | 1.000 | Hamilton | 0.000 |
+| SC3 | 2026-12-23 | 91 | 89 | 10 | Clyde | 0.676 | Stranraer | 0.322 |
+| SP1 | 2026-12-21 | 172 | 208 | 20 | Barcelona | 0.957 | Real Madrid | 0.043 |
+| SP2 | 2026-12-21 | 209 | 253 | 22 | Castellon | 0.924 | Almeria | 0.051 |
 | SWZ | 2026-12-20 | 107 | 105 | 12 | Young Boys | 0.496 | Lugano | 0.442 |
+| T1 | 2026-12-21 | 144 | 162 | 18 | Galatasaray | 0.744 | Amedspor | 0.080 |
 
-- **At-Stake leverage:** for each club and remaining fixture, the same sampled scorelines are re-ranked with the fixture forced to a representative home win, draw or away win (common random numbers). Leverage is `|P(objective | win) - P(objective | loss)|`; 8,960 club-fixture-objective rows are stored. The top leverage is 0.3136 (DNK, Sonderjyske vs Silkeborg, relegation).
+- **At-Stake leverage:** for each club and remaining fixture, the same sampled scorelines are re-ranked with the fixture forced to a representative home win, draw or away win (common random numbers). Leverage is `|P(objective | win) - P(objective | loss)|`; **43,360** club-fixture-objective rows are stored across all 32 leagues. The top leverage is 0.4475 (G1, AEK vs Olympiakos, top_k).
 - **Historical back-validation:** six as-of cases (four `historical_at_stake`, two `backtest_season`), 24 case-objective rows. Mean Brier skill versus the uniform base-rate forecast is **0.883** for historical as-of cases and **0.795** for backtest seasons; Brier skill is positive for every objective.
-- **Counterfactual scenarios:** 1,116 league-team-objective rows across three scenarios applied to all eight live leagues with common random numbers. Conservation holds (mean delta per objective is floating-point zero). The largest shift is the RUS promotion shock, where replacing Rodina Moscow with a synthetic promoted-calibre squad cuts that squad's relegation probability from 0.9958 to 0.4313 (delta -0.5645). `xg_boost_0_2` raises the title favourite's probability in every league (+0.112 in AUT and SWZ).
+- **Counterfactual scenarios:** 1,116 league-team-objective rows across three scenarios applied to the eight Phase-4 core live leagues (`AUT..SWZ`, 124 teams) with common random numbers. Conservation holds (mean delta per objective is floating-point zero). The largest shift is the RUS promotion shock, where replacing Rodina Moscow with a synthetic promoted-calibre squad cuts that squad's relegation probability from 0.9958 to 0.4313 (delta -0.5645). `xg_boost_0_2` raises the title favourite's probability in every league (+0.112 in AUT and SWZ).
 
 | Scenario | Objective | Rows | Mean |delta| | Max |delta| |
 |:---|:---|---:|---:|---:|
@@ -510,8 +534,8 @@ PitchAtlas/
 - **Contracts:** Silver is pinned to the exact 33-column whitelist with a strict Pandera schema; every Parquet schema is checked for forbidden column names; derived tables must use Silver columns or approved prefixes.
 - **Leakage firewall:** temporal guard, self-row invariance, future perturbation, forbidden-feature scan and target-shuffle canary all pass (`artifacts/features/leakage_guard_report.json`).
 - **Numerical invariants:** Dixon-Coles scoreline matrices sum to 1 within floating point, Elo updates are zero-sum per match, season-simulation objective probabilities sum to 1 per league, conditional At-Stake probabilities are bounded in [0, 1], and live/counterfactual baselines share common random numbers.
-- **Manifests:** `artifacts/run_manifest.json` stores data, config and code fingerprints plus phase signatures; `artifacts/handoff_manifest.json` inventories 122 artifacts (96 Parquet, 24 JSON), 16 figures and the report, with all handoff checks passing.
-- **Determinism:** global seed `20261225` across simulations, conformal splits and bootstrap procedures; every phase writes SHA-256 checksums for its primary outputs.
+- **Manifests:** `artifacts/run_manifest.json` stores data, config and code fingerprints plus phase signatures; `artifacts/handoff_manifest.json` inventories 140 artifacts (106 Parquet, 29 JSON), 16 figures and the report, with all handoff checks passing.
+- **Determinism:** global pipeline seed `20261225` across historical simulations, conformal splits and bootstrap procedures (expanded 32-league live twin seed `20261228`); every phase writes SHA-256 checksums for its primary outputs.
 - **Runtime environment verified:** Python 3.13.14 on Windows 11.
 
 ### Test suite coverage
@@ -536,14 +560,14 @@ MIT licensed. Built for football research and editorial storytelling.
 
 ## PitchAtlas Unified Global Edition (1888–2026 Live Update)
 
-> **Last Synchronized:** `2026-12-27 23:00` | **Auto-Refresh:** `scripts/daily_refresh_2026_27.py` & `POST /expansion/refresh`
+> **Last Synchronized:** `2026-12-28` | **Auto-Refresh:** `scripts/daily_refresh_2026_27.py` & `POST /expansion/refresh`
 
 | Dimension | Unified Coverage | Primary Sources |
 | :--- | :--- | :--- |
 | **Domestic Club Leagues** | **40 leagues** · **508,788 matches** · **2,367 clubs** (`1888–2026`, 138 years) | `football-data.co.uk`, `engsoccerdata`, `RSSSF`, `LiveScore`, `365Scores`, `ESPN` |
 | **MENA Full Historical + Live** | **Egyptian Premier League** (`1948–2026`, 20 live clubs) & **Saudi Pro League** (`1976–2026`, 18 live clubs) | `RSSSF`, `ESPN`, `365Scores`, `LiveScore` |
-| **2026/27 Live Digital Twins** | **24 active leagues** (10,000 Monte Carlo iterations/league) | FastAPI `/simulation/live/*` + Daily Sync |
-| **UEFA Champions League** | **0 historical finals (`1955–2026`)** + Live 2026/27 League Phase (36 clubs) | `UEFA`, `Wikipedia`, `FotMob`, `ESPN` |
+| **2026/27 Live Digital Twins** | **32 active leagues** (560 clubs, 5,420 remaining fixtures, 10,000 Monte Carlo iterations/league) | FastAPI `/simulation/live/*` + Daily Sync |
+| **UEFA Champions League** | **71 historical finals (`1955–2026`)** + Live 2026/27 League Phase (36 clubs) | `UEFA`, `Wikipedia`, `FotMob`, `ESPN` |
 | **FIFA World Cup & Nations** | **23 World Cup editions (`1930–2026`)** + **50,093 international matches (`1872–2026`, 245 nations)** | `FIFA`, `Wikipedia`, International Elo Archive |
 | **Continental Club Honours** | **CAF Champions League**, **AFC Champions League Elite**, **CONMEBOL Copa Libertadores** | `Wikipedia`, `CAF`, `AFC`, `CONMEBOL` |
 | **Verified Local Club Crests** | **850+ local PNG badges** (100% Top-50, 20/20 La Liga, 20/20 Egypt, 18/18 Saudi) | `FotMob`, `ESPN`, `365Scores`, `TheSportsDB` |

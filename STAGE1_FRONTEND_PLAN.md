@@ -36,7 +36,7 @@ I have thoroughly inspected the codebase: the full FastAPI contract (29 endpoint
 - `GET /explain/shap?limit=1..59` (default 20) → `ShapRow`: feature, mean_abs_shap_home, mean_shap_home, mean_abs_shap_draw, mean_shap_draw, mean_abs_shap_away, mean_shap_away, mean_abs_shap
 
 **Season Twin & Simulation**
-- `GET /simulation/live` → `LiveSummaryResponse`: generated_at, season_label="2026/27", n_sims=10000, seed, leagues (8 live leagues: AUT, DNK, JPN, MEX, POL, ROU, RUS, SWZ), fixture_construction, fixture_construction_note
+- `GET /simulation/live` → `LiveSummaryResponse`: generated_at, season_label="2026/27", n_sims=10000, seed, leagues (32 live leagues across Europe, MENA & global twins), fixture_construction, fixture_construction_note
 - `GET /simulation/live/table/{league_code}` → `LiveTableRow` per team (played, base_points, base_gf/ga/gd, title_prob, top_k_prob, top_k_alt_prob, top_half_prob, relegation_prob, expected_points, points_sd, expected_gd, expected_rank, n_sims, n_remaining_fixtures, top_k, n_releg)
 - `GET /simulation/live/at-stake?league_code=&objective=&limit=1..2000` (default 50) → `AtStakeRow`: match_id, home/away_team, side, team, opponent, objective, p_objective_unconditional, p_obj_if_win/draw/loss, leverage, leverage_draw_abs, n_sims
 - `GET /simulation/historical` → cases[], backvalidation_overall, backvalidation_by_objective, definition
