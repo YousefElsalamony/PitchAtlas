@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import type * as echarts from "echarts";
 import ChartCard from "@/components/ChartCard";
+import { LeagueBadge, NationFlag } from "@/components/SportsBadges";
 import { useChartTheme } from "@/lib/chartTheme";
 import {
   asNum,
@@ -503,14 +504,14 @@ export default function LeaguesDixonLab({
                       <td className="sticky-col">
                         <div className="flex items-center gap-2">
                           <span className="rounded bg-subtle px-1.5 py-0.5 font-mono text-[11px] font-bold text-text-primary">
-                            {r.league_code}
+                            <LeagueBadge code={r.league_code} compact />
                           </span>
                           <div>
                             <div className="font-semibold text-text-primary">
                               {info?.name ?? r.league_code}
                             </div>
                             <div className="font-mono text-[11px] text-text-muted">
-                              {r.country} &middot; T{info?.tier ?? 1}
+                              <span className="inline-flex items-center gap-1.5"><NationFlag name={r.country} size={13} /><span>{r.country}</span></span> &middot; T{info?.tier ?? 1}
                             </div>
                           </div>
                         </div>

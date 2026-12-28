@@ -1,0 +1,2137 @@
+{
+  "a-ala-hubail": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "a-lton-gon-alves-da-silva": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "abderrazak-hamdallah": {
+    "status": "OK",
+    "id": 55549,
+    "url": "/players/abderrazak-hamdallah/studio_365.jpg",
+    "club": "Al Taawoun"
+  },
+  "ademola-lookman": {
+    "status": "OK",
+    "id": 39670,
+    "url": "/players/ademola-lookman/studio_365.jpg",
+    "club": "Atletico Madrid"
+  },
+  "ahmad-belal": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "adham-hamed": {
+    "status": "OK",
+    "id": 119327,
+    "url": "/players/adham-hamed/studio_365.jpg",
+    "club": "Petrojet"
+  },
+  "ahmed-yasser-rayyan": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "ahmed-sherif": {
+    "status": "OK",
+    "id": 79803,
+    "url": "/players/ahmed-sherif/studio_365.jpg",
+    "club": "Zamalek SC"
+  },
+  "alan-carvalho": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "aitana-bonmat": {
+    "status": "OK",
+    "id": 66205,
+    "url": "/players/aitana-bonmat/studio_365.jpg",
+    "club": "FC Barcelona (W)"
+  },
+  "alan-dzagoev": {
+    "status": "OK",
+    "url": "/players/alan-dzagoev/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Alan Dzagoev (b.1990)"
+  },
+  "albert-gu-mundsson": {
+    "status": "OK",
+    "id": "ESPN id=224044 (Albert Gudmundsson)",
+    "url": "/players/albert-gu-mundsson/studio_365.jpg",
+    "club": "",
+    "source": "studio_espn"
+  },
+  "alan-shearer": {
+    "status": "OK",
+    "url": "/players/alan-shearer/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Alan Shearer (b.1970)"
+  },
+  "alessandro-del-piero": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "alejandro-marqu-s": {
+    "status": "OK",
+    "id": 58012,
+    "url": "/players/alejandro-marqu-s/studio_365.jpg",
+    "club": "Granada"
+  },
+  "aleksandar-mitrovi": {
+    "status": "OK",
+    "id": 1087,
+    "url": "/players/aleksandar-mitrovi/studio_365.jpg",
+    "club": "Al Rayyan"
+  },
+  "alexander-s-rloth": {
+    "status": "OK",
+    "id": 40609,
+    "url": "/players/alexander-s-rloth/studio_365.jpg",
+    "club": "Atletico Madrid",
+    "name": "Alexander Sorloth"
+  },
+  "alexis-kada": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "alfredo-di-st-fano-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "alfredo-di-st-fano-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "alexandre-lacazette": {
+    "status": "OK",
+    "id": 2191,
+    "url": "/players/alexandre-lacazette/studio_365.jpg",
+    "club": "NEOM SC"
+  },
+  "ali-daei": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "ali-mabkhout": {
+    "status": "OK",
+    "id": 12856,
+    "url": "/players/ali-mabkhout/studio_365.jpg",
+    "club": ""
+  },
+  "ali-sulieman": {
+    "status": "OK",
+    "id": 218420,
+    "url": "/players/ali-sulieman/studio_365.jpg",
+    "club": "Al Masry"
+  },
+  "andr-cl-vis": {
+    "status": "OK",
+    "id": 57289,
+    "url": "/players/andr-cl-vis/studio_365.jpg",
+    "club": "Viseu"
+  },
+  "andriy-shevchenko": {
+    "status": "OK",
+    "url": "/players/andriy-shevchenko/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Andriy Shevchenko (b.1976)"
+  },
+  "andrej-kramari": {
+    "status": "OK",
+    "id": 9130,
+    "url": "/players/andrej-kramari/studio_365.jpg",
+    "club": "Hoffenheim"
+  },
+  "andr-s-iniesta": {
+    "status": "OK",
+    "url": "/players/andr-s-iniesta/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Andrés Iniesta (b.1984)"
+  },
+  "anis-hadj-moussa": {
+    "status": "OK",
+    "id": 151912,
+    "url": "/players/anis-hadj-moussa/studio_365.jpg",
+    "club": "Feyenoord"
+  },
+  "anthony-gordon": {
+    "status": "OK",
+    "id": 72497,
+    "url": "/players/anthony-gordon/studio_365.jpg",
+    "club": "FC Barcelona"
+  },
+  "ansu-fati": {
+    "status": "OK",
+    "id": 69870,
+    "url": "/players/ansu-fati/studio_365.jpg",
+    "club": "Monaco"
+  },
+  "antoine-semenyo": {
+    "status": "OK",
+    "id": 65603,
+    "url": "/players/antoine-semenyo/studio_365.jpg",
+    "club": "Manchester City"
+  },
+  "aritz-aduriz": {
+    "status": "OK",
+    "url": "/players/aritz-aduriz/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Aritz Aduriz (b.1981)"
+  },
+  "antoine-griezmann": {
+    "status": "OK",
+    "id": 540,
+    "url": "/players/antoine-griezmann/studio_365.jpg",
+    "club": "Orlando City SC"
+  },
+  "asamoah-gyan": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "artem-stepanov": {
+    "status": "OK",
+    "id": 180682,
+    "url": "/players/artem-stepanov/studio_365.jpg",
+    "club": "Utrecht"
+  },
+  "artem-dovbyk": {
+    "status": "OK",
+    "id": 45001,
+    "url": "/players/artem-dovbyk/studio_365.jpg",
+    "club": "Bologna"
+  },
+  "ayase-ueda": {
+    "status": "OK",
+    "id": 67428,
+    "url": "/players/ayase-ueda/studio_365.jpg",
+    "club": "Lille"
+  },
+  "baf-timbi-gomis": {
+    "status": "OK",
+    "url": "/players/baf-timbi-gomis/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Bafétimbi Gomis (b.1985)"
+  },
+  "ayoze-p-rez": {
+    "status": "OK",
+    "id": 4339,
+    "url": "/players/ayoze-p-rez/studio_365.jpg",
+    "club": "Villarreal"
+  },
+  "bakri-almadina": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "benjamin-e-ko": {
+    "status": "OK",
+    "id": 88973,
+    "url": "/players/benjamin-e-ko/studio_365.jpg",
+    "club": "Manchester United"
+  },
+  "bernard-mensah": {
+    "status": "OK",
+    "id": 10315,
+    "url": "/players/bernard-mensah/studio_365.jpg",
+    "club": "Al Riyadh SC"
+  },
+  "borja-iglesias": {
+    "status": "OK",
+    "id": 14655,
+    "url": "/players/borja-iglesias/studio_365.jpg",
+    "club": "Celta Vigo"
+  },
+  "bradley-barcola": {
+    "status": "OK",
+    "id": 102289,
+    "url": "/players/bradley-barcola/studio_365.jpg",
+    "club": "Liverpool"
+  },
+  "borja-mayoral": {
+    "status": "OK",
+    "id": 27794,
+    "url": "/players/borja-mayoral/studio_365.jpg",
+    "club": "Getafe"
+  },
+  "bruno-duarte": {
+    "status": "OK",
+    "url": "/players/bruno-duarte/studio_365.jpg",
+    "club": "",
+    "source": "365Scores id=69763 (Vasco da Gama)"
+  },
+  "bryan-mbeumo": {
+    "status": "OK",
+    "id": 56369,
+    "url": "/players/bryan-mbeumo/studio_365.jpg",
+    "club": "Manchester United"
+  },
+  "carlos-adriano-sousa-cruz": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "carlos-tevez": {
+    "status": "OK",
+    "url": "/players/carlos-tevez/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Carlos Tevez (b.1984)"
+  },
+  "casper-tengstedt": {
+    "status": "OK",
+    "id": 81034,
+    "url": "/players/casper-tengstedt/studio_365.jpg",
+    "club": "Toulouse"
+  },
+  "cassiano": {
+    "status": "OK",
+    "id": 6964,
+    "url": "/players/cassiano/studio_365.jpg",
+    "club": "Casa Pia AC"
+  },
+  "chris-sutton": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "chris-wood": {
+    "status": "OK",
+    "id": 4321,
+    "url": "/players/chris-wood/studio_365.jpg",
+    "club": "Nottingham Forest"
+  },
+  "christoph-baumgartner": {
+    "status": "OK",
+    "id": 67201,
+    "url": "/players/christoph-baumgartner/studio_365.jpg",
+    "club": "RB Leipzig"
+  },
+  "ciro-immobile": {
+    "status": "OK",
+    "url": "/players/ciro-immobile/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Ciro Immobile (b.1990)"
+  },
+  "claudio-pizarro": {
+    "status": "OK",
+    "url": "/players/claudio-pizarro/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Claudio Pizarro (b.1978)"
+  },
+  "borja-sainz": {
+    "status": "OK",
+    "id": 70601,
+    "url": "/players/borja-sainz/studio_365.jpg",
+    "club": "FC Porto"
+  },
+  "cole-palmer": {
+    "status": "OK",
+    "id": 78535,
+    "url": "/players/cole-palmer/studio_365.jpg",
+    "club": "Chelsea"
+  },
+  "clayton": {
+    "status": "OK",
+    "id": 26483,
+    "url": "/players/clayton/studio_365.jpg",
+    "club": "Pattani"
+  },
+  "cristo-gonz-lez": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "d-niel-zs-ri": {
+    "status": "OK",
+    "id": 82561,
+    "url": "/players/d-niel-zs-ri/studio_365.jpg",
+    "club": "MTK Budapest"
+  },
+  "d-sir-dou": {
+    "status": "OK",
+    "id": 109665,
+    "url": "/players/d-sir-dou/studio_365.jpg",
+    "club": "PSG"
+  },
+  "danny-welbeck": {
+    "status": "OK",
+    "id": 417,
+    "url": "/players/danny-welbeck/studio_365.jpg",
+    "club": "Chelsea"
+  },
+  "david-beckham": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "david-villa": {
+    "status": "OK",
+    "url": "/players/david-villa/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:David Villa (b.1981)"
+  },
+  "davor-uker": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "dawda-camara": {
+    "status": "OK",
+    "id": 105463,
+    "url": "/players/dawda-camara/studio_365.jpg",
+    "club": "Alverca"
+  },
+  "deco": {
+    "status": "OK",
+    "url": "/players/deco/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Deco (b.1977)"
+  },
+  "didier-drogba": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "diego-forl-n-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "deniz-undav": {
+    "status": "OK",
+    "id": 97612,
+    "url": "/players/deniz-undav/studio_365.jpg",
+    "club": "Stuttgart"
+  },
+  "diego-forl-n-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "dion-dublin": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "dominic-solanke": {
+    "status": "OK",
+    "id": 12335,
+    "url": "/players/dominic-solanke/studio_365.jpg",
+    "club": "Tottenham"
+  },
+  "corentin-tolisso": {
+    "status": "OK",
+    "id": 2185,
+    "url": "/players/corentin-tolisso/studio_365.jpg",
+    "club": "Lyon"
+  },
+  "dudu-georgescu-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "dudu-georgescu-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "du-an-vlahovi": {
+    "status": "OK",
+    "id": 56096,
+    "url": "/players/du-an-vlahovi/studio_365.jpg",
+    "club": "Besiktas"
+  },
+  "duv-n-zapata": {
+    "status": "OK",
+    "id": 6123,
+    "url": "/players/duv-n-zapata/studio_365.jpg",
+    "club": "Torino"
+  },
+  "dwight-yorke": {
+    "status": "MISS",
+    "reason": "id=113005 non-studio corners (0/4)"
+  },
+  "dylan-vente": {
+    "status": "OK",
+    "id": 47623,
+    "url": "/players/dylan-vente/studio_365.jpg",
+    "club": "Heerenveen"
+  },
+  "ebbe-sand": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "eden-hazard": {
+    "status": "OK",
+    "url": "/players/eden-hazard/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Eden Hazard (b.1991)"
+  },
+  "edward-sadomba": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "el-hedi-belameiri": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "edin-d-eko": {
+    "status": "OK",
+    "id": 597,
+    "url": "/players/edin-d-eko/studio_365.jpg",
+    "club": "Schalke 04"
+  },
+  "emanuel-emegha": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "emmanuel-clottey": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "eus-bio-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "eus-bio-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "emiliano-mart-nez": {
+    "status": "OK",
+    "id": 6787,
+    "url": "/players/emiliano-mart-nez/studio_365.jpg",
+    "club": "Chelsea"
+  },
+  "enzo-fern-ndez": {
+    "status": "OK",
+    "id": 74559,
+    "url": "/players/enzo-fern-ndez/studio_365.jpg",
+    "club": "Manchester City"
+  },
+  "fabien-barthez": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "evanilson": {
+    "status": "OK",
+    "id": 71258,
+    "url": "/players/evanilson/studio_365.jpg",
+    "club": "Bournemouth"
+  },
+  "fabio-cannavaro": {
+    "status": "OK",
+    "url": "/players/fabio-cannavaro/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Fabio Cannavaro (b.1973)"
+  },
+  "fagrie-lakay": {
+    "status": "OK",
+    "id": 97455,
+    "url": "/players/fagrie-lakay/studio_365.jpg",
+    "club": "Al Ahli Tripoli"
+  },
+  "fashion-sakala": {
+    "status": "OK",
+    "id": 51920,
+    "url": "/players/fashion-sakala/studio_365.jpg",
+    "club": "Al Feiha"
+  },
+  "federico-bonazzoli": {
+    "status": "OK",
+    "id": 9183,
+    "url": "/players/federico-bonazzoli/studio_365.jpg",
+    "club": "Cremonese"
+  },
+  "fernando-morientes": {
+    "status": "OK",
+    "url": "/players/fernando-morientes/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Fernando Morientes (b.1976)"
+  },
+  "fernando-gomes-1": {
+    "status": "MISS",
+    "reason": "id=254796 no cutout"
+  },
+  "fernando-gomes-2": {
+    "status": "MISS",
+    "reason": "id=254796 no cutout"
+  },
+  "firas-al-buraikan": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "fernando-torres": {
+    "status": "OK",
+    "url": "/players/fernando-torres/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Fernando Torres (b.1984)"
+  },
+  "fiston-mayele": {
+    "status": "OK",
+    "id": 129494,
+    "url": "/players/fiston-mayele/studio_365.jpg",
+    "club": "Al Ahli Tripoli"
+  },
+  "francesco-totti": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "florian-thauvin": {
+    "status": "OK",
+    "id": 2205,
+    "url": "/players/florian-thauvin/studio_365.jpg",
+    "club": "Lens"
+  },
+  "folarin-balogun": {
+    "status": "OK",
+    "id": 70641,
+    "url": "/players/folarin-balogun/studio_365.jpg",
+    "club": "Monaco"
+  },
+  "franck-rib-ry": {
+    "status": "OK",
+    "url": "/players/franck-rib-ry/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Franck Ribéry (b.1983)"
+  },
+  "franz-beckenbauer-1": {
+    "status": "OK",
+    "url": "/players/franz-beckenbauer-1/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Franz Beckenbauer (b.1945)"
+  },
+  "franck-boli": {
+    "status": "OK",
+    "id": 70908,
+    "url": "/players/franck-boli/studio_365.jpg",
+    "club": "Wadi Degla"
+  },
+  "franz-beckenbauer-2": {
+    "status": "OK",
+    "id": 58634,
+    "url": "/players/franz-beckenbauer-2/studio_365.jpg",
+    "club": ""
+  },
+  "fredi-bobic": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "georges-k-vin-nkoudou": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "gerd-m-ller-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "georginio-wijnaldum": {
+    "status": "OK",
+    "id": 184,
+    "url": "/players/georginio-wijnaldum/studio_365.jpg",
+    "club": "Ittihad Jeddah"
+  },
+  "gerd-m-ller-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "georgios-koutsias": {
+    "status": "OK",
+    "id": 81782,
+    "url": "/players/georgios-koutsias/studio_365.jpg",
+    "club": "Famalicão"
+  },
+  "gianluca-prestianni": {
+    "status": "OK",
+    "id": 112905,
+    "url": "/players/gianluca-prestianni/studio_365.jpg",
+    "club": "Benfica"
+  },
+  "gianluca-scamacca": {
+    "status": "OK",
+    "id": 47404,
+    "url": "/players/gianluca-scamacca/studio_365.jpg",
+    "club": "Atalanta"
+  },
+  "gianluigi-buffon": {
+    "status": "OK",
+    "url": "/players/gianluigi-buffon/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Gianluigi Buffon (b.1978, age 28 in 2006)"
+  },
+  "giovane-lber": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "giovanni-simeone": {
+    "status": "OK",
+    "id": 7647,
+    "url": "/players/giovanni-simeone/studio_365.jpg",
+    "club": "Torino"
+  },
+  "giuliano": {
+    "status": "OK",
+    "id": 3220,
+    "url": "/players/giuliano/studio_365.jpg",
+    "club": ""
+  },
+  "gustavo-bou": {
+    "status": "OK",
+    "id": 7650,
+    "url": "/players/gustavo-bou/studio_365.jpg",
+    "club": ""
+  },
+  "guus-til": {
+    "status": "OK",
+    "id": 44518,
+    "url": "/players/guus-til/studio_365.jpg",
+    "club": "PSV Eindhoven"
+  },
+  "h-ctor-hern-ndez": {
+    "status": "OK",
+    "id": 8020,
+    "url": "/players/h-ctor-hern-ndez/studio_365.jpg",
+    "club": "Gil Vicente FC"
+  },
+  "hao-haidong": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "hakan-alhano-lu": {
+    "status": "OK",
+    "id": 5479,
+    "url": "/players/hakan-alhano-lu/studio_365.jpg",
+    "club": "Inter Milan"
+  },
+  "haris-tabakovi": {
+    "status": "OK",
+    "id": 27502,
+    "url": "/players/haris-tabakovi/studio_365.jpg",
+    "club": "Red Bull Salzburg"
+  },
+  "harry-kane": {
+    "status": "OK",
+    "id": 1669,
+    "url": "/players/harry-kane/studio_365.jpg",
+    "club": "Bayern Munich"
+  },
+  "harry-kane-1": {
+    "status": "OK",
+    "id": 1669,
+    "url": "/players/harry-kane-1/studio_365.jpg",
+    "club": "Bayern Munich"
+  },
+  "http-www-wikidata-org-well-known-genid-a0288c71062ffb3c5411b9aad0e93398": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "henrik-larsson": {
+    "status": "OK",
+    "id": 239437,
+    "url": "/players/henrik-larsson/studio_365.jpg",
+    "club": ""
+  },
+  "hossam-ashraf": {
+    "status": "OK",
+    "id": 79870,
+    "url": "/players/hossam-ashraf/studio_365.jpg",
+    "club": "Zamalek SC"
+  },
+  "hugo-ekitike": {
+    "status": "OK",
+    "id": 84476,
+    "url": "/players/hugo-ekitike/studio_365.jpg",
+    "club": "Liverpool"
+  },
+  "igor-thiago": {
+    "status": "OK",
+    "id": 74557,
+    "url": "/players/igor-thiago/studio_365.jpg",
+    "club": "Brentford"
+  },
+  "igor-paix-o": {
+    "status": "OK",
+    "id": 64525,
+    "url": "/players/igor-paix-o/studio_365.jpg",
+    "club": "Olympique de Marseille"
+  },
+  "iv-n-barbero": {
+    "status": "OK",
+    "id": 74037,
+    "url": "/players/iv-n-barbero/studio_365.jpg",
+    "club": "Arouca"
+  },
+  "j-rgen-klinsmann": {
+    "status": "OK",
+    "url": "/players/j-rgen-klinsmann/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Jürgen Klinsmann (b.1964, age 31 in 1995)"
+  },
+  "j-rgen-strand-larsen": {
+    "status": "OK",
+    "id": 61547,
+    "url": "/players/j-rgen-strand-larsen/studio_365.jpg",
+    "club": "Crystal Palace"
+  },
+  "jacob-trenskow": {
+    "status": "OK",
+    "id": 135462,
+    "url": "/players/jacob-trenskow/studio_365.jpg",
+    "club": "Heerenveen"
+  },
+  "jamal-musiala": {
+    "status": "OK",
+    "id": 78061,
+    "url": "/players/jamal-musiala/studio_365.jpg",
+    "club": "Bayern Munich"
+  },
+  "jamie-vardy": {
+    "status": "OK",
+    "id": 4320,
+    "url": "/players/jamie-vardy/studio_365.jpg",
+    "club": "Burnley"
+  },
+  "james-rodr-guez": {
+    "status": "OK",
+    "id": 288,
+    "url": "/players/james-rodr-guez/studio_365.jpg",
+    "club": "Atletico Nacional"
+  },
+  "jarrod-bowen": {
+    "status": "OK",
+    "id": 44441,
+    "url": "/players/jarrod-bowen/studio_365.jpg",
+    "club": "West Ham United"
+  },
+  "javi-puado": {
+    "status": "OK",
+    "id": 60332,
+    "url": "/players/javi-puado/studio_365.jpg",
+    "club": "Espanyol"
+  },
+  "jari-litmanen": {
+    "status": "MISS",
+    "reason": "id=133382 no cutout"
+  },
+  "jes-s-ram-rez": {
+    "status": "OK",
+    "id": 68749,
+    "url": "/players/jes-s-ram-rez/studio_365.jpg",
+    "club": "Corum FK"
+  },
+  "jhonder-c-diz": {
+    "status": "OK",
+    "id": 38030,
+    "url": "/players/jhonder-c-diz/studio_365.jpg",
+    "club": "Wuhan Three Towns"
+  },
+  "jo-o-f-lix": {
+    "status": "OK",
+    "id": 60596,
+    "url": "/players/jo-o-f-lix/studio_365.jpg",
+    "club": "Al Nassr FC Riyadh"
+  },
+  "johan-cruyff-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "joaqu-n-panichelli": {
+    "status": "OK",
+    "id": 104741,
+    "url": "/players/joaqu-n-panichelli/studio_365.jpg",
+    "club": "Strasbourg"
+  },
+  "johan-cruyff-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "johan-cruyff-3": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "jimmy-floyd-hasselbaink": {
+    "status": "MISS",
+    "reason": "id=88721 no cutout"
+  },
+  "jorginho": {
+    "status": "OK",
+    "id": 6118,
+    "url": "/players/jorginho/studio_365.jpg",
+    "club": "Flamengo"
+  },
+  "jonathan-burkardt": {
+    "status": "OK",
+    "id": 61469,
+    "url": "/players/jonathan-burkardt/studio_365.jpg",
+    "club": "Eintracht Frankfurt"
+  },
+  "jonathan-calleri": {
+    "status": "OK",
+    "id": 8541,
+    "url": "/players/jonathan-calleri/studio_365.jpg",
+    "club": "São Paulo"
+  },
+  "jos-roberto-rodrigues-mota": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "joselu": {
+    "status": "OK",
+    "id": 2689,
+    "url": "/players/joselu/studio_365.jpg",
+    "club": "Al Sailiya"
+  },
+  "jude-bellingham": {
+    "status": "OK",
+    "id": 73000,
+    "url": "/players/jude-bellingham/studio_365.jpg",
+    "club": "Real Madrid"
+  },
+  "juli-n-alvarez": {
+    "status": "OK",
+    "id": 61973,
+    "url": "/players/juli-n-alvarez/studio_365.jpg",
+    "club": "Atletico Madrid"
+  },
+  "juli-n-lvarez": {
+    "status": "OK",
+    "id": 61973,
+    "url": "/players/juli-n-lvarez/studio_365.jpg",
+    "club": "Atletico Madrid"
+  },
+  "julio-dos-santos": {
+    "status": "OK",
+    "id": 16017,
+    "url": "/players/julio-dos-santos/studio_365.jpg",
+    "club": ""
+  },
+  "karim-benzema": {
+    "status": "OK",
+    "id": 543,
+    "url": "/players/karim-benzema/studio_365.jpg",
+    "club": ""
+  },
+  "kaj-sierhuis": {
+    "status": "OK",
+    "id": 57499,
+    "url": "/players/kaj-sierhuis/studio_365.jpg",
+    "club": "N.E.C. Nijmegen"
+  },
+  "karl-heinz-rummenigge-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "karl-heinz-rummenigge-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "keinan-davis": {
+    "status": "OK",
+    "id": 41197,
+    "url": "/players/keinan-davis/studio_365.jpg",
+    "club": "Udinese"
+  },
+  "kerem-akt-rko-lu": {
+    "status": "OK",
+    "id": 124460,
+    "url": "/players/kerem-akt-rko-lu/studio_365.jpg",
+    "club": "Fenerbahçe SK"
+  },
+  "kenan-y-ld-z": {
+    "status": "OK",
+    "id": 136674,
+    "url": "/players/kenan-y-ld-z/studio_365.jpg",
+    "club": "Juventus"
+  },
+  "kevin-keegan-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "kevin-keegan-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "kevin-de-bruyne": {
+    "status": "OK",
+    "id": 843,
+    "url": "/players/kevin-de-bruyne/studio_365.jpg",
+    "club": "Napoli"
+  },
+  "khvicha-kvaratskhelia": {
+    "status": "OK",
+    "id": 65803,
+    "url": "/players/khvicha-kvaratskhelia/studio_365.jpg",
+    "club": "PSG"
+  },
+  "keylor-navas": {
+    "status": "OK",
+    "id": 368,
+    "url": "/players/keylor-navas/studio_365.jpg",
+    "club": "Pumas UNAM"
+  },
+  "kike-garc-a": {
+    "status": "OK",
+    "id": 3742,
+    "url": "/players/kike-garc-a/studio_365.jpg",
+    "club": "Espanyol"
+  },
+  "kevin-phillips": {
+    "status": "MISS",
+    "reason": "id=151983 no cutout"
+  },
+  "kim-do-hoon": {
+    "status": "OK",
+    "id": 76283,
+    "url": "/players/kim-do-hoon/studio_365.jpg",
+    "club": ""
+  },
+  "leandro-montera-da-silva": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "leandro-antonetti": {
+    "status": "OK",
+    "id": 122877,
+    "url": "/players/leandro-antonetti/studio_365.jpg",
+    "club": "Estrela da Amadora"
+  },
+  "koo-ja-cheol": {
+    "status": "OK",
+    "id": 787,
+    "url": "/players/koo-ja-cheol/studio_365.jpg",
+    "club": ""
+  },
+  "lennart-thy": {
+    "status": "OK",
+    "id": 43222,
+    "url": "/players/lennart-thy/studio_365.jpg",
+    "club": "Lion City"
+  },
+  "lee-dong-gook": {
+    "status": "OK",
+    "id": 65544,
+    "url": "/players/lee-dong-gook/studio_365.jpg",
+    "club": ""
+  },
+  "lex-grimaldo": {
+    "status": "OK",
+    "id": 39937,
+    "url": "/players/lex-grimaldo/studio_365.jpg",
+    "club": "Atletico Madrid"
+  },
+  "lionel-messi-3": {
+    "status": "OK",
+    "id": 874,
+    "url": "/players/lionel-messi-3/studio_365.jpg",
+    "club": "Inter Miami"
+  },
+  "lionel-messi": {
+    "status": "OK",
+    "id": 874,
+    "url": "/players/lionel-messi/studio_365.jpg",
+    "club": "Inter Miami"
+  },
+  "libor-koz-k": {
+    "status": "OK",
+    "id": 4260,
+    "url": "/players/libor-koz-k/studio_365.jpg",
+    "club": ""
+  },
+  "lopes-tigr-o": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "lorenzo-lucca": {
+    "status": "OK",
+    "id": 101117,
+    "url": "/players/lorenzo-lucca/studio_365.jpg",
+    "club": "Napoli"
+  },
+  "lo-s-openda": {
+    "status": "OK",
+    "id": 59868,
+    "url": "/players/lo-s-openda/studio_365.jpg",
+    "club": "Lyon"
+  },
+  "lu-s-figo": {
+    "status": "OK",
+    "url": "/players/lu-s-figo/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Luís Figo (b.1972)"
+  },
+  "luca-toni": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "lu-s-fabiano": {
+    "status": "OK",
+    "id": 199563,
+    "url": "/players/lu-s-fabiano/studio_365.jpg",
+    "club": "Palmeiras/Sp Youth"
+  },
+  "ludovic-ajorque": {
+    "status": "OK",
+    "id": 60318,
+    "url": "/players/ludovic-ajorque/studio_365.jpg",
+    "club": "Brest"
+  },
+  "luiz-guilherme-da-concei-o-silva": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "luiz-o": {
+    "status": "OK",
+    "id": 111147,
+    "url": "/players/luiz-o/studio_365.jpg",
+    "club": "São Bernardo"
+  },
+  "luuk-de-jong": {
+    "status": "OK",
+    "id": 1552,
+    "url": "/players/luuk-de-jong/studio_365.jpg",
+    "club": ""
+  },
+  "luka-modri": {
+    "status": "OK",
+    "id": 62,
+    "url": "/players/luka-modri/studio_365.jpg",
+    "club": "AC Milan"
+  },
+  "m-rcio-amoroso": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "m-rio-jardel-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "m-rio-jardel": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "lvaro-morata": {
+    "status": "OK",
+    "id": 3440,
+    "url": "/players/lvaro-morata/studio_365.jpg",
+    "club": "CD Leganés"
+  },
+  "m-rio-jardel-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "mabululu": {
+    "status": "OK",
+    "id": 68219,
+    "url": "/players/mabululu/studio_365.jpg",
+    "club": "Wiliete Sc"
+  },
+  "magno-alves": {
+    "status": "MISS",
+    "reason": "id=16024 non-studio corners (0/4)"
+  },
+  "mahmoud-tr-z-guet": {
+    "status": "OK",
+    "id": 39109,
+    "url": "/players/mahmoud-tr-z-guet/studio_365.jpg",
+    "club": "Al Riyadh SC"
+  },
+  "marco-van-basten-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "marcelo-delgado": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "marco-van-basten-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "marco-van-basten-3": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "manuel-neuer": {
+    "status": "OK",
+    "url": "/players/manuel-neuer/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Manuel Neuer (b.1986, age 28 in 2014)"
+  },
+  "marek-mint-l": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "marcos-leonardo": {
+    "status": "OK",
+    "id": 79525,
+    "url": "/players/marcos-leonardo/studio_365.jpg",
+    "club": "Ajax"
+  },
+  "mario-balotelli": {
+    "status": "OK",
+    "id": 358,
+    "url": "/players/mario-balotelli/studio_365.jpg",
+    "club": "Al Ittifaq FC"
+  },
+  "mario-gomez": {
+    "status": "OK",
+    "id": 6195,
+    "url": "/players/mario-gomez/studio_365.jpg",
+    "club": ""
+  },
+  "martin-max": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "mario-mand-uki": {
+    "status": "OK",
+    "id": 73,
+    "url": "/players/mario-mand-uki/studio_365.jpg",
+    "club": ""
+  },
+  "matthias-sammer": {
+    "status": "OK",
+    "url": "/players/matthias-sammer/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Matthias Sammer (b.1967)"
+  },
+  "mason-greenwood": {
+    "status": "OK",
+    "id": 65650,
+    "url": "/players/mason-greenwood/studio_365.jpg",
+    "club": "Fenerbahçe SK"
+  },
+  "mat-as-alustiza": {
+    "status": "OK",
+    "id": 8743,
+    "url": "/players/mat-as-alustiza/studio_365.jpg",
+    "club": ""
+  },
+  "mfon-udoh": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "mexx-meerdink": {
+    "status": "OK",
+    "id": 109669,
+    "url": "/players/mexx-meerdink/studio_365.jpg",
+    "club": "AZ Alkmaar"
+  },
+  "maximilian-beier": {
+    "status": "OK",
+    "id": 74590,
+    "url": "/players/maximilian-beier/studio_365.jpg",
+    "club": "Borussia Dortmund"
+  },
+  "michel-platini-1": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "michael-owen": {
+    "status": "OK",
+    "url": "/players/michael-owen/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Michael Owen (b.1979)"
+  },
+  "michel-platini-2": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "michel-platini-3": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "michael-preetz": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "mika-biereth": {
+    "status": "OK",
+    "id": 106042,
+    "url": "/players/mika-biereth/studio_365.jpg",
+    "club": "Monaco"
+  },
+  "mikel-oyarzabal": {
+    "status": "OK",
+    "id": 39775,
+    "url": "/players/mikel-oyarzabal/studio_365.jpg",
+    "club": "Real Sociedad"
+  },
+  "milan-baro": {
+    "status": "MISS",
+    "reason": "id=45085 non-studio corners (0/4)"
+  },
+  "miroslav-klose": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "milinko-panti": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "milan-zonneveld": {
+    "status": "OK",
+    "id": 218326,
+    "url": "/players/milan-zonneveld/studio_365.jpg",
+    "club": "Sparta Rotterdam"
+  },
+  "mohamed-hamdy-zaki": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "mohamed-ali-ben-hammouda": {
+    "status": "OK",
+    "id": 74426,
+    "url": "/players/mohamed-ali-ben-hammouda/studio_365.jpg",
+    "club": "CR Belouizdad"
+  },
+  "mohamed-salah": {
+    "status": "OK",
+    "id": 1439,
+    "url": "/players/mohamed-salah/studio_365.jpg",
+    "club": "Trabzonspor"
+  },
+  "mohamed-reda": {
+    "status": "OK",
+    "id": 51688,
+    "url": "/players/mohamed-reda/studio_365.jpg",
+    "club": "Ceramica Cleopatra"
+  },
+  "mohd-faiz-subri": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "mohamed-salem": {
+    "status": "OK",
+    "id": 51714,
+    "url": "/players/mohamed-salem/studio_365.jpg",
+    "club": "Al Mokawloon Al Arab"
+  },
+  "mohamed-kallon": {
+    "status": "MISS",
+    "reason": "id=200823 no cutout"
+  },
+  "moise-kean": {
+    "status": "OK",
+    "id": 45792,
+    "url": "/players/moise-kean/studio_365.jpg",
+    "club": "Como"
+  },
+  "mota": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "mostafa-el-badry": {
+    "status": "OK",
+    "id": 51787,
+    "url": "/players/mostafa-el-badry/studio_365.jpg",
+    "club": "Petrojet"
+  },
+  "murilo-costa": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "nantawat-tansopa": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "nasser-mansi": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "myziane-maolida": {
+    "status": "OK",
+    "id": 48411,
+    "url": "/players/myziane-maolida/studio_365.jpg",
+    "club": ""
+  },
+  "nick-woltemade": {
+    "status": "OK",
+    "id": 72907,
+    "url": "/players/nick-woltemade/studio_365.jpg",
+    "club": "Juventus"
+  },
+  "nico-paz": {
+    "status": "OK",
+    "id": 113234,
+    "url": "/players/nico-paz/studio_365.jpg",
+    "club": "Como"
+  },
+  "nikos-machlas": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "nicol-s-olivera": {
+    "status": "OK",
+    "id": 56817,
+    "url": "/players/nicol-s-olivera/studio_365.jpg",
+    "club": ""
+  },
+  "oday-dabbagh": {
+    "status": "OK",
+    "id": 62293,
+    "url": "/players/oday-dabbagh/studio_365.jpg",
+    "club": "Zamalek SC"
+  },
+  "noa-lang": {
+    "status": "OK",
+    "id": 57201,
+    "url": "/players/noa-lang/studio_365.jpg",
+    "club": "Napoli"
+  },
+  "odion-ighalo": {
+    "status": "OK",
+    "id": 3713,
+    "url": "/players/odion-ighalo/studio_365.jpg",
+    "club": ""
+  },
+  "oihan-sancet": {
+    "status": "OK",
+    "id": 71028,
+    "url": "/players/oihan-sancet/studio_365.jpg",
+    "club": "Athletic Bilbao"
+  },
+  "odsonne-douard": {
+    "status": "OK",
+    "id": 44536,
+    "url": "/players/odsonne-douard/studio_365.jpg",
+    "club": "Lens"
+  },
+  "oliver-kahn": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "oli-mcburnie": {
+    "status": "OK",
+    "id": 27709,
+    "url": "/players/oli-mcburnie/studio_365.jpg",
+    "club": "Hull City"
+  },
+  "oliver-edvardsen": {
+    "status": "OK",
+    "id": 76954,
+    "url": "/players/oliver-edvardsen/studio_365.jpg",
+    "club": "Ajax"
+  },
+  "omar-el-saeey": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "olivier-giroud": {
+    "status": "OK",
+    "id": 541,
+    "url": "/players/olivier-giroud/studio_365.jpg",
+    "club": "Lille"
+  },
+  "paolo-maldini": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "osama-faisal": {
+    "status": "OK",
+    "id": 79876,
+    "url": "/players/osama-faisal/studio_365.jpg",
+    "club": "National Bank Of Egypt"
+  },
+  "pablo": {
+    "status": "OK",
+    "id": 41769,
+    "url": "/players/pablo/studio_365.jpg",
+    "club": "Operário-PR"
+  },
+  "paul-pogba": {
+    "status": "OK",
+    "id": 532,
+    "url": "/players/paul-pogba/studio_365.jpg",
+    "club": ""
+  },
+  "patrick-kluivert": {
+    "status": "OK",
+    "id": 78897,
+    "url": "/players/patrick-kluivert/studio_365.jpg",
+    "club": ""
+  },
+  "pau-v-ctor": {
+    "status": "OK",
+    "id": 81565,
+    "url": "/players/pau-v-ctor/studio_365.jpg",
+    "club": "SC Braga"
+  },
+  "paulinho": {
+    "status": "OK",
+    "id": 49912,
+    "url": "/players/paulinho/studio_365.jpg",
+    "club": "Palmeiras"
+  },
+  "pavel-ulc": {
+    "status": "OK",
+    "id": 76007,
+    "url": "/players/pavel-ulc/studio_365.jpg",
+    "club": "Lyon"
+  },
+  "paulo-dybala": {
+    "status": "OK",
+    "id": 6455,
+    "url": "/players/paulo-dybala/studio_365.jpg",
+    "club": "AS Roma"
+  },
+  "predrag-mijatovi": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "phil-foden": {
+    "status": "OK",
+    "id": 46494,
+    "url": "/players/phil-foden/studio_365.jpg",
+    "club": "Manchester City"
+  },
+  "pierre-emerick-aubameyang": {
+    "status": "OK",
+    "id": 1858,
+    "url": "/players/pierre-emerick-aubameyang/studio_365.jpg",
+    "club": "Deportivo A Coruña"
+  },
+  "ra-l": {
+    "status": "OK",
+    "url": "/players/ra-l/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Raúl González (b.1977)"
+  },
+  "radamel-falcao": {
+    "status": "OK",
+    "id": 302,
+    "url": "/players/radamel-falcao/studio_365.jpg",
+    "club": ""
+  },
+  "rafa-m-jica": {
+    "status": "OK",
+    "id": 50202,
+    "url": "/players/rafa-m-jica/studio_365.jpg",
+    "club": "Al Sadd"
+  },
+  "rasmus-h-jlund": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "rafik-el-arguioui": {
+    "status": "OK",
+    "id": 145552,
+    "url": "/players/rafik-el-arguioui/studio_365.jpg",
+    "club": "Cambuur"
+  },
+  "ricardo-goulart": {
+    "status": "OK",
+    "id": 3005,
+    "url": "/players/ricardo-goulart/studio_365.jpg",
+    "club": ""
+  },
+  "ricardo-pepi": {
+    "status": "OK",
+    "id": 74460,
+    "url": "/players/ricardo-pepi/studio_365.jpg",
+    "club": "PSV Eindhoven"
+  },
+  "riccardo-orsolini": {
+    "status": "OK",
+    "id": 46987,
+    "url": "/players/riccardo-orsolini/studio_365.jpg",
+    "club": "Bologna"
+  },
+  "roberto-carlos": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "ricky-van-wolfswinkel": {
+    "status": "OK",
+    "id": 2889,
+    "url": "/players/ricky-van-wolfswinkel/studio_365.jpg",
+    "club": ""
+  },
+  "roberto-nanni": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "robin-van-persie": {
+    "status": "OK",
+    "id": 187,
+    "url": "/players/robin-van-persie/studio_365.jpg",
+    "club": ""
+  },
+  "rivaldo": {
+    "status": "OK",
+    "url": "/players/rivaldo/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Rivaldo (b.1972)"
+  },
+  "rodri": {
+    "status": "OK",
+    "id": 39961,
+    "url": "/players/rodri/studio_365.jpg",
+    "club": "FC Barcelona",
+    "source": "studio_365"
+  },
+  "rodrigo-mora": {
+    "status": "OK",
+    "id": 157521,
+    "url": "/players/rodrigo-mora/studio_365.jpg",
+    "club": "AS Roma"
+  },
+  "rodrigo-zalazar": {
+    "status": "OK",
+    "id": 64027,
+    "url": "/players/rodrigo-zalazar/studio_365.jpg",
+    "club": "Sporting CP"
+  },
+  "rodrygo": {
+    "status": "OK",
+    "id": 53912,
+    "url": "/players/rodrygo/studio_365.jpg",
+    "club": "Real Madrid"
+  },
+  "rodrigo-mendes": {
+    "status": "MISS",
+    "reason": "id=220546 no cutout"
+  },
+  "roger-mart-nez": {
+    "status": "OK",
+    "id": 8285,
+    "url": "/players/roger-mart-nez/studio_365.jpg",
+    "club": "Al Shabab Riyadh"
+  },
+  "romelu-lukaku": {
+    "status": "OK",
+    "id": 844,
+    "url": "/players/romelu-lukaku/studio_365.jpg",
+    "club": "Fenerbahçe SK"
+  },
+  "ronaldo-1": {
+    "status": "OK",
+    "id": 43797,
+    "url": "/players/ronaldo-1/studio_365.jpg",
+    "club": "Internacional"
+  },
+  "ronaldo": {
+    "status": "OK",
+    "url": "/players/ronaldo/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Ronaldo (Brazilian footballer) (b.1976)"
+  },
+  "ronaldo-2": {
+    "status": "OK",
+    "id": 43797,
+    "url": "/players/ronaldo-2/studio_365.jpg",
+    "club": "Internacional"
+  },
+  "roy-makaay": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "s-ren-tengstedt": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "ruud-van-nistelrooy": {
+    "status": "OK",
+    "id": 113599,
+    "url": "/players/ruud-van-nistelrooy/studio_365.jpg",
+    "club": "Netherlands"
+  },
+  "said-el-mala": {
+    "status": "OK",
+    "id": 177915,
+    "url": "/players/said-el-mala/studio_365.jpg",
+    "club": "1. FC Köln"
+  },
+  "salva-ballesta": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "salem-al-dawsari": {
+    "status": "OK",
+    "id": 4641,
+    "url": "/players/salem-al-dawsari/studio_365.jpg",
+    "club": "Al Hilal Riyadh"
+  },
+  "salvador-caba-as": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "samu-aghehowa": {
+    "status": "OK",
+    "id": 136937,
+    "url": "/players/samu-aghehowa/studio_365.jpg",
+    "club": "FC Porto"
+  },
+  "samuel-essende": {
+    "status": "OK",
+    "id": 61754,
+    "url": "/players/samuel-essende/studio_365.jpg",
+    "club": "Young Boys"
+  },
+  "santiago-gim-nez": {
+    "status": "OK",
+    "id": 69833,
+    "url": "/players/santiago-gim-nez/studio_365.jpg",
+    "club": "FC Porto"
+  },
+  "santiago-salcedo": {
+    "status": "OK",
+    "id": 8321,
+    "url": "/players/santiago-salcedo/studio_365.jpg",
+    "club": "CS San Lorenzo"
+  },
+  "savo-milo-evi": {
+    "status": "OK",
+    "id": 70317,
+    "url": "/players/savo-milo-evi/studio_365.jpg",
+    "club": ""
+  },
+  "scott-mctominay": {
+    "status": "OK",
+    "id": 48545,
+    "url": "/players/scott-mctominay/studio_365.jpg",
+    "club": "Napoli"
+  },
+  "sem-steijn": {
+    "status": "OK",
+    "id": 62102,
+    "url": "/players/sem-steijn/studio_365.jpg",
+    "club": "Feyenoord"
+  },
+  "scar-cardozo": {
+    "status": "OK",
+    "id": 10143,
+    "url": "/players/scar-cardozo/studio_365.jpg",
+    "club": ""
+  },
+  "seven-players": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "shady-hussein": {
+    "status": "OK",
+    "id": 85743,
+    "url": "/players/shady-hussein/studio_365.jpg",
+    "club": "Al Mokawloon Al Arab"
+  },
+  "simon-banza": {
+    "status": "OK",
+    "id": 79766,
+    "url": "/players/simon-banza/studio_365.jpg",
+    "club": "PAOK"
+  },
+  "sodiq-awujoola": {
+    "status": "OK",
+    "id": 104393,
+    "url": "/players/sodiq-awujoola/studio_365.jpg",
+    "club": "Ceramica Cleopatra"
+  },
+  "sodiq-ougola": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "stephen-worgu": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "steven-bergwijn": {
+    "status": "OK",
+    "id": 15756,
+    "url": "/players/steven-bergwijn/studio_365.jpg",
+    "club": "Ittihad Jeddah"
+  },
+  "steven-gerrard": {
+    "status": "OK",
+    "url": "/players/steven-gerrard/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Steven Gerrard (b.1980, age 25 in 2005)"
+  },
+  "sven-mijnans": {
+    "status": "OK",
+    "id": 80465,
+    "url": "/players/sven-mijnans/studio_365.jpg",
+    "club": "PSV Eindhoven"
+  },
+  "talisca": {
+    "status": "OK",
+    "id": 125387,
+    "url": "/players/talisca/studio_365.jpg",
+    "club": "FK Liepaja"
+  },
+  "terem-moffi": {
+    "status": "OK",
+    "id": 73604,
+    "url": "/players/terem-moffi/studio_365.jpg",
+    "club": "Hamburger SV"
+  },
+  "theodoros-zagorakis": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "theofanis-gekas": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "thiago-ribeiro": {
+    "status": "OK",
+    "id": 61600,
+    "url": "/players/thiago-ribeiro/studio_365.jpg",
+    "club": ""
+  },
+  "thibaut-courtois": {
+    "status": "OK",
+    "id": 826,
+    "url": "/players/thibaut-courtois/studio_365.jpg",
+    "club": "Real Madrid"
+  },
+  "thierry-henry": {
+    "status": "OK",
+    "id": "Wiki (Thierry Henry)",
+    "url": "/players/thierry-henry/portrait_verified.jpg",
+    "club": "",
+    "source": "verified_wiki_portrait"
+  },
+  "thierry-henry-2": {
+    "status": "OK",
+    "id": 58583,
+    "url": "/players/thierry-henry-2/studio_365.jpg",
+    "club": "France U23"
+  },
+  "thierry-henry-1": {
+    "status": "OK",
+    "id": 58583,
+    "url": "/players/thierry-henry-1/studio_365.jpg",
+    "club": "France U23"
+  },
+  "thijs-dallinga": {
+    "status": "OK",
+    "id": 71594,
+    "url": "/players/thijs-dallinga/studio_365.jpg",
+    "club": "1. FC Köln"
+  },
+  "thom-van-bergen": {
+    "status": "OK",
+    "id": 121120,
+    "url": "/players/thom-van-bergen/studio_365.jpg",
+    "club": "Groningen"
+  },
+  "thomas-christiansen": {
+    "status": "OK",
+    "id": 50520,
+    "url": "/players/thomas-christiansen/studio_365.jpg",
+    "club": "Panama"
+  },
+  "tijjani-noslin": {
+    "status": "OK",
+    "id": 102106,
+    "url": "/players/tijjani-noslin/studio_365.jpg",
+    "club": "Lazio"
+  },
+  "thomas-m-ller": {
+    "status": "OK",
+    "id": 670,
+    "url": "/players/thomas-m-ller/studio_365.jpg",
+    "club": "Vancouver Whitecaps"
+  },
+  "tim-kleindienst": {
+    "status": "OK",
+    "id": 42485,
+    "url": "/players/tim-kleindienst/studio_365.jpg",
+    "club": "Borussia Mönchengladbach"
+  },
+  "tolu-arokodare": {
+    "status": "OK",
+    "id": 81278,
+    "url": "/players/tolu-arokodare/studio_365.jpg",
+    "club": "Ajax"
+  },
+  "tobias-lauritsen": {
+    "status": "OK",
+    "id": 77174,
+    "url": "/players/tobias-lauritsen/studio_365.jpg",
+    "club": "Sampdoria"
+  },
+  "toni-mart-nez": {
+    "status": "OK",
+    "id": 53790,
+    "url": "/players/toni-mart-nez/studio_365.jpg",
+    "club": "Alaves"
+  },
+  "troy-parrott": {
+    "status": "OK",
+    "id": 68488,
+    "url": "/players/troy-parrott/studio_365.jpg",
+    "club": "Real Betis"
+  },
+  "ulf-kirsten": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "vangelis-pavlidis": {
+    "status": "OK",
+    "id": 43316,
+    "url": "/players/vangelis-pavlidis/studio_365.jpg",
+    "club": "Benfica"
+  },
+  "vedat-muriqi": {
+    "status": "OK",
+    "id": 9777,
+    "url": "/players/vedat-muriqi/studio_365.jpg",
+    "club": "Fenerbahçe SK"
+  },
+  "tr-sor-mputu": {
+    "status": "MISS",
+    "reason": "id=67730 no cutout"
+  },
+  "victor-osimhen": {
+    "status": "OK",
+    "id": 48529,
+    "url": "/players/victor-osimhen/studio_365.jpg",
+    "club": "Galatasaray"
+  },
+  "victor-boniface": {
+    "status": "OK",
+    "id": 77093,
+    "url": "/players/victor-boniface/studio_365.jpg",
+    "club": "Bayer Leverkusen"
+  },
+  "viktor-gy-keres": {
+    "status": "OK",
+    "id": 64922,
+    "url": "/players/viktor-gy-keres/studio_365.jpg",
+    "club": "Arsenal"
+  },
+  "virgil-van-dijk": {
+    "status": "OK",
+    "id": 9104,
+    "url": "/players/virgil-van-dijk/studio_365.jpg",
+    "club": "Liverpool"
+  },
+  "vin-cius-j-nior": {
+    "status": "OK",
+    "id": 48298,
+    "url": "/players/vin-cius-j-nior/studio_365.jpg",
+    "club": "Real Madrid"
+  },
+  "wendell-silva-lira": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "vitinha": {
+    "status": "OK",
+    "id": 73729,
+    "url": "/players/vitinha/studio_365.jpg",
+    "club": "PSG"
+  },
+  "wallyson": {
+    "status": "OK",
+    "id": 15742,
+    "url": "/players/wallyson/studio_365.jpg",
+    "club": "ABC"
+  },
+  "wesley-sa-d": {
+    "status": "OK",
+    "id": 2266,
+    "url": "/players/wesley-sa-d/studio_365.jpg",
+    "club": "Al Shamal"
+  },
+  "wesley-sneijder": {
+    "status": "OK",
+    "id": 178,
+    "url": "/players/wesley-sneijder/studio_365.jpg",
+    "club": ""
+  },
+  "xavi": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "wessam-abou-ali": {
+    "status": "OK",
+    "id": 96949,
+    "url": "/players/wessam-abou-ali/studio_365.jpg",
+    "club": "Columbus Crew"
+  },
+  "wissam-ben-yedder": {
+    "status": "OK",
+    "id": 2294,
+    "url": "/players/wissam-ben-yedder/studio_365.jpg",
+    "club": ""
+  },
+  "yanis-begraoui": {
+    "status": "OK",
+    "id": 84540,
+    "url": "/players/yanis-begraoui/studio_365.jpg",
+    "club": "Estoril"
+  },
+  "yaw-annor": {
+    "status": "OK",
+    "id": 69101,
+    "url": "/players/yaw-annor/studio_365.jpg",
+    "club": "National Bank Of Egypt"
+  },
+  "yoane-wissa": {
+    "status": "OK",
+    "id": 43328,
+    "url": "/players/yoane-wissa/studio_365.jpg",
+    "club": "Newcastle United"
+  },
+  "yoon-bit-garam": {
+    "status": "OK",
+    "id": 75762,
+    "url": "/players/yoon-bit-garam/studio_365.jpg",
+    "club": "Bucheon FC 1995"
+  },
+  "younis-mahmoud": {
+    "status": "MISS",
+    "reason": "no verified 365Scores match"
+  },
+  "yosuke-kashiwagi": {
+    "status": "OK",
+    "id": 53086,
+    "url": "/players/yosuke-kashiwagi/studio_365.jpg",
+    "club": ""
+  },
+  "zizo": {
+    "status": "OK",
+    "id": 4576,
+    "url": "/players/zizo/studio_365.jpg",
+    "club": "Al Ahly SC"
+  },
+  "zinedine-zidane": {
+    "status": "OK",
+    "url": "/players/zinedine-zidane/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Zinedine Zidane (b.1972)"
+  },
+  "yuma-suzuki": {
+    "status": "OK",
+    "id": 46525,
+    "url": "/players/yuma-suzuki/studio_365.jpg",
+    "club": "Kashima Antlers"
+  },
+  "zlatan-ibrahimovi": {
+    "status": "OK",
+    "id": 2217,
+    "url": "/players/zlatan-ibrahimovi/studio_365.jpg",
+    "club": ""
+  },
+  "kai-havertz": {
+    "status": "OK",
+    "id": 45579,
+    "url": "/players/kai-havertz/studio_365.jpg",
+    "club": "Arsenal",
+    "name": "Kai Havertz"
+  },
+  "ousmane-demb-l": {
+    "status": "OK",
+    "id": 39779,
+    "url": "/players/ousmane-demb-l/studio_365.jpg",
+    "club": "PSG",
+    "name": "Ousmane Dembélé"
+  },
+  "luis-suarez-uruguay-1987": {
+    "status": "OK",
+    "id": 438,
+    "url": "/players/luis-suarez-uruguay-1987/studio_365.jpg",
+    "club": "Inter Miami",
+    "name": "Luis Suarez"
+  },
+  "ronaldinho": {
+    "status": "OK",
+    "id": "Wiki (Ronaldinho)",
+    "url": "/players/ronaldinho/portrait_verified.jpg",
+    "club": "",
+    "source": "verified_wiki_portrait"
+  },
+  "frank-lampard": {
+    "status": "OK",
+    "id": "Wiki (Frank Lampard)",
+    "url": "/players/frank-lampard/portrait_verified.jpg",
+    "club": "",
+    "source": "verified_wiki_portrait"
+  },
+  "sadio-man": {
+    "status": "OK",
+    "url": "/players/sadio-man/studio_365.jpg",
+    "club": "",
+    "source": "365Scores id=7914 (Al Nassr FC Riyadh)"
+  },
+  "rom-rio": {
+    "status": "OK",
+    "url": "/players/rom-rio/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Romário (b.1966)"
+  },
+  "kak": {
+    "status": "OK",
+    "url": "/players/kak/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Kaká (b.1982)"
+  },
+  "pavel-nedv-d": {
+    "status": "OK",
+    "url": "/players/pavel-nedv-d/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Pavel Nedvěd (b.1972)"
+  },
+  "george-weah": {
+    "status": "OK",
+    "url": "/players/george-weah/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:George Weah (b.1966)"
+  },
+  "marco-van-basten": {
+    "status": "OK",
+    "url": "/players/marco-van-basten/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Marco van Basten (b.1964)"
+  },
+  "roberto-baggio": {
+    "status": "OK",
+    "url": "/players/roberto-baggio/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Roberto Baggio (b.1967)"
+  },
+  "hristo-stoichkov": {
+    "status": "OK",
+    "url": "/players/hristo-stoichkov/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Hristo Stoichkov (b.1966)"
+  },
+  "jean-pierre-papin": {
+    "status": "OK",
+    "url": "/players/jean-pierre-papin/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Jean-Pierre Papin (b.1963)"
+  },
+  "lothar-matth-us": {
+    "status": "OK",
+    "url": "/players/lothar-matth-us/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Lothar Matthäus (b.1961)"
+  },
+  "ruud-gullit": {
+    "status": "OK",
+    "url": "/players/ruud-gullit/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Ruud Gullit (b.1962)"
+  },
+  "michel-platini": {
+    "status": "OK",
+    "url": "/players/michel-platini/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Michel Platini (b.1955)"
+  },
+  "paolo-rossi": {
+    "status": "OK",
+    "url": "/players/paolo-rossi/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Paolo Rossi (b.1956)"
+  },
+  "karl-heinz-rummenigge": {
+    "status": "OK",
+    "url": "/players/karl-heinz-rummenigge/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Karl-Heinz Rummenigge (b.1955)"
+  },
+  "cristiano-ronaldo": {
+    "status": "OK",
+    "url": "/players/cristiano-ronaldo/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Cristiano Ronaldo (b.1985, age 30 in 2015)"
+  },
+  "luis-su-rez": {
+    "status": "OK",
+    "url": "/players/luis-su-rez/portrait_verified.jpg",
+    "club": "",
+    "source": "Wiki:Luis Suárez (Spanish footballer) (b.1935, age 30 in 1965)"
+  }
+}

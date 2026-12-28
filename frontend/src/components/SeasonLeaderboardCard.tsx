@@ -45,7 +45,7 @@ function ClubMiniBadge({ name }: { name: string }) {
       className="h-4 w-4 shrink-0 rounded-full object-contain"
     />
   ) : (
-    <span className="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#2a2a2a] font-mono text-[8px] font-bold text-neutral-300">
+    <span className="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-subtle font-mono text-[8px] font-bold text-text-secondary">
       {initials || "•"}
     </span>
   );
@@ -105,20 +105,20 @@ export function SeasonLeaderboardCard({
   const displayedSeason = data?.season_label || season;
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616] shadow-2xl">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+    <section className="overflow-hidden rounded-xl border border-border-subtle bg-surface shadow-sm">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle bg-subtle px-5 py-4">
         <div>
-          <div className="font-mono text-[10px] font-semibold uppercase tracking-[0.15em] text-neutral-400">
+          <div className="font-mono text-[10px] font-semibold uppercase tracking-[0.15em] text-text-muted">
             {title} &middot; {displayedSeason || "Latest"}
           </div>
-          <h2 className="mt-0.5 text-lg font-bold tracking-tight text-white">Top scorers</h2>
+          <h2 className="mt-0.5 text-lg font-bold tracking-tight text-text-primary">Top scorers</h2>
         </div>
 
         <select
           aria-label="Select season"
           value={displayedSeason}
           onChange={(e) => setSelection({ compId, initialSeason, season: e.target.value })}
-          className="rounded-lg border border-[#383838] bg-[#111111] px-3 py-1.5 font-mono text-xs font-semibold text-white focus:border-white focus:outline-none"
+          className="rounded-lg border border-border-subtle bg-subtle px-3 py-1.5 font-mono text-xs font-semibold text-text-primary focus:border-text-primary focus:outline-none"
         >
           {(data?.available_seasons ?? []).map((s) => (
             <option key={s} value={s}>
@@ -128,7 +128,7 @@ export function SeasonLeaderboardCard({
         </select>
       </div>
 
-      <div className="grid grid-cols-[38px_1fr_56px_68px] items-center border-b border-[#232323] bg-[#131313] px-5 py-2 font-mono text-[10px] font-semibold uppercase tracking-wider text-neutral-500">
+      <div className="grid grid-cols-[38px_1fr_56px_68px] items-center border-b border-border-subtle bg-subtle px-5 py-2 font-mono text-[10px] font-semibold uppercase tracking-wider text-text-muted">
         <span className="text-center">#</span>
         <span>Player</span>
         <span className="text-right">MP</span>
@@ -137,11 +137,11 @@ export function SeasonLeaderboardCard({
 
       <div className="divide-y divide-[#232323]">
         {loading ? (
-          <div className="px-5 py-12 text-center font-mono text-xs text-neutral-400">
+          <div className="px-5 py-12 text-center font-mono text-xs text-text-muted">
             Loading verified portraits &amp; leaderboard...
           </div>
         ) : !data || data.rows.length === 0 ? (
-          <div className="px-5 py-12 text-center font-mono text-xs text-neutral-400">
+          <div className="px-5 py-12 text-center font-mono text-xs text-text-muted">
             No scorer rows indexed yet for {compId} {season}.
           </div>
         ) : (
@@ -150,13 +150,13 @@ export function SeasonLeaderboardCard({
             return (
               <div
                 key={`${row.player_id}-${row.rank}`}
-                className={`grid grid-cols-[38px_1fr_56px_68px] items-center gap-2 px-5 py-3 transition-colors hover:bg-[#202020] ${
-                  isLeader ? "bg-[#1e1e1e]" : ""
+                className={`grid grid-cols-[38px_1fr_56px_68px] items-center gap-2 px-5 py-3 transition-colors hover:bg-subtle ${
+                  isLeader ? "bg-subtle" : ""
                 }`}
               >
                 <span
                   className={`text-center font-mono text-sm font-bold tabular-nums ${
-                    isLeader ? "text-white" : "text-neutral-500"
+                    isLeader ? "text-text-primary" : "text-text-muted"
                   }`}
                 >
                   {row.rank}
@@ -172,17 +172,17 @@ export function SeasonLeaderboardCard({
                     highlight={isLeader}
                   />
                   <div className="min-w-0">
-                    <div className="truncate text-[14.5px] font-semibold text-white">
+                    <div className="truncate text-[14.5px] font-semibold text-text-primary">
                       {row.player_name}
                     </div>
-                    <div className="mt-0.5 flex items-center gap-1.5 text-xs text-neutral-400">
+                    <div className="mt-0.5 flex items-center gap-1.5 text-xs text-text-muted">
                       <ClubMiniBadge name={row.club_name} />
                       <span className="truncate">{row.club_name || "—"}</span>
                     </div>
                   </div>
                 </div>
 
-                <span className="text-right font-mono text-xs tabular-nums text-neutral-400">
+                <span className="text-right font-mono text-xs tabular-nums text-text-muted">
                   {row.matches ?? "—"}
                 </span>
 
@@ -191,7 +191,7 @@ export function SeasonLeaderboardCard({
                     className={`inline-flex min-w-[34px] items-center justify-center rounded-full px-2.5 py-0.5 font-mono text-sm font-bold tabular-nums ${
                       isLeader
                         ? "bg-emerald-500 text-black"
-                        : "bg-[#242424] text-white"
+                        : "bg-subtle text-text-primary"
                     }`}
                   >
                     {row.goals ?? "—"}

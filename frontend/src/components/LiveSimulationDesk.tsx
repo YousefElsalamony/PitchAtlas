@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import type * as echarts from "echarts";
 import ChartCard from "@/components/ChartCard";
+import { ClubCrest, LeagueBadge } from "@/components/SportsBadges";
 import { useChartTheme } from "@/lib/chartTheme";
 import {
   asNum,
@@ -52,6 +53,7 @@ export function fmtObjectiveLabel(raw: string): string {
     title: "Title",
     champion: "Title",
     top_k: "Top-K",
+    top_k_alt: "Top-K (Alt)",
     topk: "Top-K",
     top_half: "Top Half",
     top4: "Top 4",
@@ -364,18 +366,16 @@ export default function LiveSimulationDesk({
                           href={`/simulation/live/${m.league_code}`}
                           className="font-mono text-xs font-bold text-accent-emerald hover:underline"
                         >
-                          {m.league_code}
+                          <LeagueBadge code={m.league_code} compact />
                         </Link>
                         {m.date && (
                           <div className="num text-[10px] text-text-muted">{fmtDate(m.date)}</div>
                         )}
                       </td>
                       <td className="text-xs text-text-primary">
-                        <span className="font-medium">{m.home_team}</span>{" "}
-                        <span className="text-text-muted">vs</span>{" "}
-                        <span className="font-medium">{m.away_team}</span>
+                        <span className="inline-flex flex-wrap items-center gap-1.5"><span className="inline-flex items-center gap-1.5 font-medium"><ClubCrest name={m.home_team} size={16} /><span>{m.home_team}</span></span><span className="font-mono text-[10px] uppercase text-text-muted">vs</span><span className="inline-flex items-center gap-1.5 font-medium"><ClubCrest name={m.away_team} size={16} /><span>{m.away_team}</span></span></span>
                       </td>
-                      <td className="font-semibold text-text-primary">{m.focus_team}</td>
+                      <td className="font-semibold text-text-primary"><span className="inline-flex items-center gap-1.5"><ClubCrest name={m.focus_team} size={16} /><span>{m.focus_team}</span></span></td>
                       <td>
                         <span className="inline-block rounded border border-border-subtle bg-subtle px-1.5 py-0.5 font-mono text-[10px] font-semibold text-text-secondary">
                           {fmtObjectiveLabel(m.objective)}

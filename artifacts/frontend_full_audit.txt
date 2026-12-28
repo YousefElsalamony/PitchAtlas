@@ -1,0 +1,58 @@
+
+FILE: frontend/src/app/archive/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+  [THEME]     L 123: <section className="overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616] shadow-2xl">
+  [THEME]     L 124: <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+  [THEME]     L 135: className="rounded-lg border border-[#383838] bg-[#111111] px-3 py-1.5 font-mono text-xs text-white"
+  [THEME]     L 150: <thead className="border-b border-[#232323] bg-[#131313] text-[10px] uppercase text-neutral-500">
+  [THEME]     L 164: <tr key={r.club_name} className={r.pos === 1 ? "bg-[#1e1e1e] font-semibold" : "hover:bg-[#1c1c1c]"}>
+  [THEME]     L 171: <td className="px-3 py-2.5 font-sans text-[13.5px] font-medium text-white">{r.club_name}</td>
+  [THEME]     L 179: <td className="px-4 py-2.5 text-right font-bold tabular-nums text-white">{r.points}</td>
+  [THEME]     L 190: <main className="min-h-screen bg-[#0b0b0b] text-white">
+  [THEME]     L 203: className="rounded-lg border border-[#333] bg-[#161616] px-3.5 py-2 font-mono text-xs text-neutral-200 hover:border-white"
+  [THEME]     L 217: <div key={String(k)} className="rounded-xl border border-[#242424] bg-[#141414] px-4 py-3">
+  [THEME]     L 219: <div className="mt-1 font-mono text-lg font-bold tabular-nums text-white">{String(v)}</div>
+  [THEME]     L 240: ? "bg-white text-black"
+  [THEME]     L 241: : "border border-[#2e2e2e] bg-[#151515] text-neutral-300 hover:border-neutral-500"
+  [THEME]     L 271: : "border border-[#2e2e2e] bg-[#161616] text-neutral-300 hover:border-neutral-500"
+  [THEME]     L 284: className="ml-auto rounded-lg border border-[#333] bg-[#151515] px-3 py-1.5 font-mono text-xs text-white focus:border-white focus:outline-none"
+  [THEME]     L 322: <section className="mt-5 overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616]">
+
+FILE: frontend/src/app/arena/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/simulation/live/[league]/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/simulation/live/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/research/covid/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/research/home-advantage/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/research/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/research/promotion/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/research/referee/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/research/rules/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/app/report/page.tsx | CLUB_BADGE=False | NATION_BADGE=False
+
+FILE: frontend/src/components/ArenaDesk.tsx | CLUB_BADGE=False | NATION_BADGE=False
+  [KEY/FLT]   L 683 [raw float?]: <tr key={`${c.model}-${c.alpha != null ? Number(c.alpha).toFixed(4) : "na"}-${idx}`}>
+
+FILE: frontend/src/components/SeasonLeaderboardCard.tsx | CLUB_BADGE=False | NATION_BADGE=False
+  [HEADING]   L 114: <h2 className="mt-0.5 text-lg font-bold tracking-tight text-white">Top scorers</h2>
+  [THEME]     L  48: <span className="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#2a2a2a] font-mono text-[8px] font-bold text-neutral-3
+  [THEME]     L 108: <section className="overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616] shadow-2xl">
+  [THEME]     L 109: <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+  [THEME]     L 114: <h2 className="mt-0.5 text-lg font-bold tracking-tight text-white">Top scorers</h2>
+  [THEME]     L 121: className="rounded-lg border border-[#383838] bg-[#111111] px-3 py-1.5 font-mono text-xs font-semibold text-white focus:border-white focus:outlin
+  [THEME]     L 131: <div className="grid grid-cols-[38px_1fr_56px_68px] items-center border-b border-[#232323] bg-[#131313] px-5 py-2 font-mono text-[10px] font-semi
+  [THEME]     L 153: className={`grid grid-cols-[38px_1fr_56px_68px] items-center gap-2 px-5 py-3 transition-colors hover:bg-[#202020] ${
+  [THEME]     L 154: isLeader ? "bg-[#1e1e1e]" : ""
+  [THEME]     L 159: isLeader ? "text-white" : "text-neutral-500"
+  [THEME]     L 175: <div className="truncate text-[14.5px] font-semibold text-white">
+  [THEME]     L 194: : "bg-[#242424] text-white"
+
+FILE: frontend/src/components/PlayerPortrait.tsx | CLUB_BADGE=False | NATION_BADGE=False
+  [THEME]     L  39: className={`relative shrink-0 overflow-hidden rounded-full ${isStudio ? "bg-white" : "bg-elevated"} ring-1 ${

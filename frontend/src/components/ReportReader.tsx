@@ -4,7 +4,12 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import type { Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { ClubCrest, NationFlag, resolveClubBadgeUrl, resolveNationBadgeUrl } from "@/components/SportsBadges";
 import { apiUrl } from "@/lib/config";
+
+function resolveFigUrl(u: string): string {
+  return u.startsWith("/report-figures/") ? u : apiUrl(u);
+}
 
 export interface ReportFigure {
   id: string;
@@ -21,6 +26,30 @@ interface ParsedSection {
 }
 
 const REMARK_PLUGINS = [remarkGfm];
+
+
+const REPORT_ENTITY_STOPWORDS = new Set([
+  "home", "away", "draw", "mean", "total", "normal", "final", "open",
+  "title", "club", "team", "all", "yes", "no", "win", "loss", "rank",
+  "points", "model", "metric", "stage", "split", "test", "train",
+]);
+
+function extractPlainText(node: unknown): string {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(extractPlainText).join("");
+  if (node && typeof node === "object" && "props" in node) {
+    const props = (node as { props?: { children?: unknown } }).props;
+    return extractPlainText(props?.children);
+  }
+  return "";
+}
+
+function toPublicFigureUrl(rawSrc?: string): string {
+  if (!rawSrc) return "";
+  if (/^https?:\/\//i.test(rawSrc)) return rawSrc;
+  const fname = rawSrc.split("?")[0].split("#")[0].split("/").pop() ?? rawSrc;
+  return `/report-figures/${encodeURIComponent(fname)}`;
+}
 
 const MD_COMPONENTS: Components = {
   p: ({ children }) => (
@@ -55,7 +84,7 @@ const MD_COMPONENTS: Components = {
       );
     }
     return (
-      <code className="rounded border border-border-subtle bg-subtle px-1.5 py-0.5 font-mono text-[12px] text-text-primary">
+      <code className="rounded-md border border-border-subtle bg-subtle px-1.5 py-0.5 font-mono text-[12px] text-text-primary">
         {children}
       </code>
     );
@@ -63,7 +92,7 @@ const MD_COMPONENTS: Components = {
   hr: () => <hr className="my-6 border-border-subtle" />,
   table: ({ children }) => (
     <div className="custom-scrollbar my-5 overflow-x-auto rounded-lg border border-border-subtle">
-      <table className="studio-table min-w-[560px]">{children}</table>
+      <table className="studio-table w-full text-[11.5px]">{children}</table>
     </div>
   ),
   a: ({ href, children }) => (
@@ -161,6 +190,47 @@ export default function ReportReader({
 }) {
   const sections = useMemo(() => splitMarkdownSections(markdown), [markdown]);
   const [lightbox, setLightbox] = useState<ReportFigure | null>(null);
+  const [activeSectionId, setActiveSectionId] = useState<string>(sections[0]?.id ?? "");
+  const [readProgress, setReadProgress] = useState<number>(0);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const doc = document.documentElement;
+      const max = Math.max(1, doc.scrollHeight - window.innerHeight);
+      setReadProgress(Math.min(100, Math.max(0, (window.scrollY / max) * 100)));
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (sections.length === 0) return;
+    const ids = sections.map((s) => s.id);
+    if (figures.length > 0) ids.push("report-figures");
+    const els = ids
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => el !== null);
+    if (els.length === 0) return;
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0 && visible[0].target.id) {
+          setActiveSectionId(visible[0].target.id);
+        }
+      },
+      { rootMargin: "-18% 0px -65% 0px", threshold: [0, 0.1, 0.5] }
+    );
+    for (const el of els) io.observe(el);
+    return () => io.disconnect();
+  }, [sections, figures.length]);
   const lightboxPanelRef = useRef<HTMLDivElement | null>(null);
   const lightboxCloseRef = useRef<HTMLButtonElement | null>(null);
   const lastFocusedRef = useRef<HTMLElement | null>(null);
@@ -195,10 +265,106 @@ export default function ReportReader({
     };
   }, [lightbox]);
 
+
+  const figByFile = useMemo(() => {
+    const m = new Map<string, ReportFigure>();
+    for (const f of figures) {
+      const fn = decodeURIComponent((f.url.split("?")[0].split("/").pop() ?? "").toLowerCase());
+      if (fn) m.set(fn, f);
+    }
+    return m;
+  }, [figures]);
+
+  const resolvedComponents = useMemo<Components>(
+    () => ({
+      ...MD_COMPONENTS,
+      img: ({ src, alt }) => {
+        const rawSrc = typeof src === "string" ? src : "";
+        const url = toPublicFigureUrl(rawSrc);
+        const fn = decodeURIComponent((url.split("?")[0].split("/").pop() ?? "").toLowerCase());
+        const matched = figByFile.get(fn);
+        const figObj: ReportFigure = matched ?? {
+          id: fn || url,
+          title: typeof alt === "string" && alt.trim() ? alt.trim() : fn,
+          url,
+        };
+        return (
+          <span className="my-4 block break-inside-avoid">
+            <button
+              type="button"
+              onClick={() => setLightbox(figObj)}
+              className="group relative block w-full overflow-hidden rounded-xl border border-border-subtle bg-surface p-2 text-left transition hover:border-border-strong print:border-0 print:bg-transparent print:p-0"
+              title="Click to inspect full resolution"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={url}
+                alt={typeof alt === "string" ? alt : figObj.title}
+                loading="lazy"
+                decoding="async"
+                className="mx-auto h-auto w-full max-w-4xl rounded-lg object-contain"
+              />
+              <span className="mt-1.5 flex items-center justify-between px-1 font-mono text-[10px] text-text-muted">
+                <span>{figObj.title}</span>
+                <span className="opacity-70 transition group-hover:opacity-100 print:hidden">Click to zoom</span>
+              </span>
+            </button>
+          </span>
+        );
+      },
+      td: ({ children }) => {
+        const fullTxt = extractPlainText(children).trim();
+        const isNumeric =
+          /^[-+−]?\s*\$?\d[\d,.\s]*(?:%|pp|bp|x|pts|s|ms|MB|GB|k|M)?(?:\s*±\s*[\d.]+(?:%|pp)?)?(?:\s*[-–]\s*[\d,.]+%?)?$/i.test(
+            fullTxt
+          ) ||
+          fullTxt === "-" ||
+          fullTxt === "—" ||
+          fullTxt === "N/A";
+        const raw = fullTxt.replace(/\([^)]*\)/g, "").trim();
+        const isSafeEntity =
+          !isNumeric &&
+          raw.length >= 3 &&
+          raw.length <= 36 &&
+          /[A-Za-z]/.test(raw) &&
+          !/^[A-Z]{2,5}$/.test(raw) &&
+          !REPORT_ENTITY_STOPWORDS.has(raw.toLowerCase()) &&
+          /^[A-Za-zÀ-ÿ0-9.'\-\s&]+$/.test(raw);
+        const clubUrl = isSafeEntity ? resolveClubBadgeUrl(raw) : null;
+        const nationUrl = !clubUrl && isSafeEntity ? resolveNationBadgeUrl(raw) : null;
+        return (
+          <td
+            className={`border-t border-border-subtle px-2.5 py-1.5 align-middle text-[11.5px] ${
+              isNumeric ? "whitespace-nowrap text-right font-mono tabular-nums text-text-primary" : ""
+            }`}
+          >
+            {clubUrl ? (
+              <span className="inline-flex items-center gap-1.5">
+                <ClubCrest name={raw} size={14} />
+                <span>{children}</span>
+              </span>
+            ) : nationUrl ? (
+              <span className="inline-flex items-center gap-1.5">
+                <NationFlag name={raw} size={15} />
+                <span>{children}</span>
+              </span>
+            ) : (
+              children
+            )}
+          </td>
+        );
+      },
+    }),
+    [figByFile]
+  );
+
   return (
     <>
-      <div className="grid gap-10 lg:grid-cols-[250px_1fr]">
-        <aside className="hidden lg:block">
+      <div className="fixed left-0 right-0 top-0 z-50 h-[2px] bg-transparent print:hidden" aria-hidden="true">
+        <div className="h-full bg-emerald-500 transition-[width] duration-150" style={{ width: `${readProgress}%` }} />
+      </div>
+      <div className="grid gap-10 lg:grid-cols-[250px_1fr] print:block">
+        <aside className="hidden lg:block print:hidden">
           <div className="custom-scrollbar sticky top-24 max-h-[calc(100vh-120px)] overflow-y-auto border-t-2 border-border-strong pr-2 pt-3">
             <div className="text-[11px] font-semibold uppercase tracking-wider text-text-muted">
               Table of Contents
@@ -208,10 +374,13 @@ export default function ReportReader({
                 <a
                   key={s.id}
                   href={`#${s.id}`}
-                  className={`block text-xs leading-snug text-text-secondary transition-colors hover:text-accent-emerald hover:underline ${
-                    s.level >= 3
-                      ? "pl-3 text-[11px] text-text-muted"
-                      : "font-medium"
+                  aria-current={activeSectionId === s.id ? "location" : undefined}
+                  className={`block border-l-2 py-0.5 pl-2.5 text-xs leading-snug transition-colors ${
+                    activeSectionId === s.id
+                      ? "border-accent-emerald font-semibold text-accent-emerald"
+                      : s.level >= 3
+                        ? "border-transparent pl-5 text-[11px] text-text-muted hover:text-text-primary"
+                        : "border-transparent font-medium text-text-secondary hover:text-accent-emerald"
                   }`}
                 >
                   {s.heading}
@@ -220,7 +389,12 @@ export default function ReportReader({
               {figures.length > 0 && (
                 <a
                   href="#report-figures"
-                  className="block pt-2 text-xs font-semibold text-accent-emerald hover:underline"
+                  aria-current={activeSectionId === "report-figures" ? "location" : undefined}
+                  className={`block border-l-2 pl-2.5 pt-1 text-xs font-semibold transition-colors ${
+                    activeSectionId === "report-figures"
+                      ? "border-accent-emerald text-accent-emerald"
+                      : "border-transparent text-text-secondary hover:text-accent-emerald"
+                  }`}
                 >
                   Figures ({figures.length})
                 </a>
@@ -241,7 +415,7 @@ export default function ReportReader({
 
         <article className="min-w-0 space-y-10">
           {sections.length > 0 && (
-            <details className="studio-card p-4 lg:hidden">
+            <details className="studio-card p-4 lg:hidden print:hidden">
               <summary className="cursor-pointer text-xs font-semibold uppercase tracking-wider text-text-muted">
                 Jump to section
               </summary>
@@ -267,8 +441,8 @@ export default function ReportReader({
           )}
 
           {sections.length > 0 ? (
-            <div className="studio-card p-5 sm:p-6 md:p-10">
-              <div className="mx-auto max-w-[74ch] space-y-8">
+            <div className="studio-card p-5 sm:p-6 md:p-10 print:border-0 print:bg-transparent print:p-0 print:shadow-none">
+              <div className="mx-auto max-w-[74ch] space-y-8 print:max-w-none print:space-y-6">
                 {sections.map((s, idx) => (
                   <section
                     key={s.id}
@@ -295,7 +469,7 @@ export default function ReportReader({
 
                     {s.body && (
                       <div className="space-y-3.5 text-[15px] leading-[1.75] text-text-secondary">
-                        <ReactMarkdown components={MD_COMPONENTS} remarkPlugins={REMARK_PLUGINS}>
+                        <ReactMarkdown components={resolvedComponents} remarkPlugins={REMARK_PLUGINS}>
                           {s.body}
                         </ReactMarkdown>
                       </div>
@@ -328,7 +502,7 @@ export default function ReportReader({
                 {figures.map((fig) => {
                   const src = fig.url.startsWith("http")
                     ? fig.url
-                    : apiUrl(fig.url);
+                    : resolveFigUrl(fig.url);
                   return (
                     <figure
                       key={fig.id}

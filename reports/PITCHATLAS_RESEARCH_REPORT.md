@@ -1,6 +1,6 @@
 # PitchAtlas Research Report
 
-**Generated:** 2026-12-28T02:19:16Z  
+**Generated:** 2026-12-28T04:46:18Z  
 **Project:** PitchAtlas v1.0.0  
 **Scope:** pure-football probabilistic digital twin, dynamic rating engine, model arena and causal sports-science platform across **38 leagues**, **4 continents** and **1995-2026**.
 
@@ -13,7 +13,7 @@
 - **Ratings:** global Elo is led by **Bayern Munich (2004.6)**, followed by Sp Lisbon and Arsenal; 38 league home-advantage tracks and 38 time-decayed Dixon-Coles fits satisfy all numerical invariants (maximum scoreline-matrix sum error 4.44e-16).
 - **Leakage firewall:** all five causal checks pass; 59 pre-match features on 296,196 rows, temporal violations = 0, future-perturbation leakage = 0.0, forbidden feature hits = 0.
 - **Model arena (62,130 out-of-sample matches, 2021/22-2025/26):** **ratings_logit** wins on calibrated RPS = **0.20868** (raw 0.20861); meta-stack has the lowest log-loss (1.01787) and ECE (0.00664). 13/15 pairwise Diebold-Mariano comparisons remain significant after BH FDR.
-- **Live 2026/27 twin (10,000 simulations per league):** title favourites are AUT SK Rapid (64.2%), DNK Midtjylland (91.0%), JPN FC Tokyo (84.4%), MEX Cruz Azul (83.5%), POL Lech Poznan (78.3%), ROU Univ. Craiova (94.5%), RUS Zenit (78.8%), SWZ Young Boys (49.6%).
+- **Live 2026/27 twin (10,000 simulations per league):** title favourites are AUT SK Rapid (64.2%), B1 St. Gilloise (74.0%), D1 Bayern Munich (75.9%), D2 Hertha (94.5%), DNK Midtjylland (91.0%), E0 Arsenal (87.1%), E1 Middlesbrough (47.7%), E2 Oxford (39.4%), E3 Barnet (55.1%), EC Boreham Wood (90.4%), EGY Pyramids (99.2%), F1 Paris SG (98.8%), F2 St Etienne (75.3%), G1 Panathinaikos (76.8%), I1 Inter (62.6%), I2 Palermo (79.5%), JPN FC Tokyo (84.4%), MEX Cruz Azul (83.5%), N1 PSV Eindhoven (94.7%), P1 Porto (55.7%), POL Lech Poznan (78.3%), ROU Univ. Craiova (94.5%), RUS Zenit (78.8%), SAU Al Hilal Riyadh (74.4%), SC0 Rangers (57.5%), SC1 Partick (69.8%), SC2 Ross County (100.0%), SC3 Clyde (67.6%), SP1 Barcelona (95.7%), SP2 Castellon (92.4%), SWZ Young Boys (49.6%), T1 Galatasaray (74.4%).
 - **Historical back-validation:** season-end Brier skill versus the uniform base-rate forecast is positive for every objective; historical as-of cases average **0.883** skill and backtest seasons **0.795**.
 - **Home advantage:** season home-goal advantage declined by **-0.0062 goals per season** (p = 1.00e-10), with first-10-cohort mean 0.445 versus last-10 mean 0.302; random-effects meta-analysis across 38 leagues gives -0.0566 per decade (I2 = 80.3%).
 - **COVID-19:** 38-league difference-in-differences meta-analysis estimates a pooled home-goal-advantage change of **-0.133 goals per match** (95% CI [-0.173, -0.094], p = 4.30e-11), negative in 33/38 leagues.
@@ -152,31 +152,55 @@ Dominant signals are rating differences and the goal-expectation difference: `el
 
 ### 4.1 Live 2026/27 At-Stake season twin
 
-The live twin runs 10,000 vectorised Monte Carlo season simulations per league for the eight leagues with partial 2026/27 data (AUT, DNK, JPN, MEX, POL, ROU, RUS, SWZ). Remaining fixtures are **constructed** from each league's prior-season directed pair-count template with a one-home-fixture floor per ordered pair, minus matches already played; the fixture-construction note is recorded verbatim in `artifacts/simulation/live_summary.json` and flagged in the app.
+The live twin runs 10,000 vectorised Monte Carlo season simulations per league for the 32 active 2026/27 leagues with partial 2026/27 data (AUT, B1, D1, D2, DNK, E0, E1, E2, E3, EC, EGY, F1, F2, G1, I1, I2, JPN, MEX, N1, P1, POL, ROU, RUS, SAU, SC0, SC1, SC2, SC3, SP1, SP2, SWZ, T1). Remaining fixtures are **constructed** from each league's prior-season directed pair-count template with a one-home-fixture floor per ordered pair, minus matches already played; the fixture-construction note is recorded verbatim in `artifacts/simulation/live_summary.json` and flagged in the app.
 
 | League | As of | Played | Remaining | Teams | Title favourite | P(title) | Second favourite | P(second) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | AUT | 2026-12-13 | 96 | 86 | 12 | SK Rapid | 0.642 | LASK | 0.179 |
+| B1 | 2026-12-20 | 135 | 171 | 18 | St. Gilloise | 0.740 | Club Brugge | 0.257 |
+| D1 | 2026-12-20 | 126 | 180 | 18 | Bayern Munich | 0.759 | Leverkusen | 0.116 |
+| D2 | 2026-12-20 | 144 | 162 | 18 | Hertha | 0.945 | Magdeburg | 0.044 |
 | DNK | 2026-12-07 | 102 | 72 | 12 | Midtjylland | 0.910 | FC Copenhagen | 0.039 |
+| E0 | 2026-12-21 | 160 | 220 | 20 | Arsenal | 0.871 | Man City | 0.102 |
+| E1 | 2026-12-19 | 264 | 288 | 24 | Middlesbrough | 0.477 | Wolves | 0.255 |
+| E2 | 2026-12-22 | 232 | 320 | 24 | Oxford | 0.394 | Stockport | 0.283 |
+| E3 | 2026-12-20 | 238 | 314 | 24 | Barnet | 0.551 | Chesterfield | 0.127 |
+| EC | 2026-12-26 | 278 | 274 | 24 | Boreham Wood | 0.904 | Carlisle | 0.062 |
+| EGY | 2026-12-28 | 122 | 68 | 20 | Pyramids | 0.992 | Al Ahly SC | 0.007 |
+| F1 | 2026-12-13 | 126 | 180 | 18 | Paris SG | 0.988 | Marseille | 0.010 |
+| F2 | 2026-12-14 | 135 | 171 | 18 | St Etienne | 0.753 | Reims | 0.161 |
+| G1 | 2026-12-23 | 105 | 77 | 14 | Panathinaikos | 0.768 | Olympiakos | 0.127 |
+| I1 | 2026-12-20 | 160 | 220 | 20 | Inter | 0.626 | Lazio | 0.195 |
+| I2 | 2026-12-20 | 180 | 200 | 20 | Palermo | 0.795 | Modena | 0.190 |
 | JPN | 2026-12-19 | 199 | 181 | 20 | FC Tokyo | 0.844 | Sanfrecce Hiroshima | 0.102 |
 | MEX | 2026-12-14 | 167 | 174 | 18 | Cruz Azul | 0.835 | Toluca | 0.095 |
+| N1 | 2026-12-20 | 151 | 155 | 18 | PSV Eindhoven | 0.947 | Ajax | 0.026 |
+| P1 | 2026-12-22 | 134 | 172 | 18 | Porto | 0.557 | Benfica | 0.407 |
 | POL | 2026-12-17 | 162 | 144 | 18 | Lech Poznan | 0.783 | Gornik Zabrze | 0.184 |
 | ROU | 2026-12-21 | 159 | 134 | 16 | Univ. Craiova | 0.946 | FC Rapid Bucuresti | 0.035 |
 | RUS | 2026-08-02 | 16 | 224 | 16 | Zenit | 0.788 | Krasnodar | 0.201 |
+| SAU | 2026-12-28 | 144 | 162 | 18 | Al Hilal Riyadh | 0.744 | Qadisiya | 0.135 |
+| SC0 | 2026-12-20 | 111 | 87 | 12 | Rangers | 0.575 | Celtic | 0.416 |
+| SC1 | 2026-12-23 | 96 | 84 | 10 | Partick | 0.698 | Dunfermline | 0.274 |
+| SC2 | 2026-12-23 | 97 | 83 | 10 | Ross County | 1.000 | Hamilton | 0.000 |
+| SC3 | 2026-12-23 | 91 | 89 | 10 | Clyde | 0.676 | Stranraer | 0.322 |
+| SP1 | 2026-12-21 | 172 | 208 | 20 | Barcelona | 0.957 | Real Madrid | 0.043 |
+| SP2 | 2026-12-21 | 209 | 253 | 22 | Castellon | 0.924 | Almeria | 0.051 |
 | SWZ | 2026-12-20 | 107 | 105 | 12 | Young Boys | 0.496 | Lugano | 0.442 |
+| T1 | 2026-12-21 | 144 | 162 | 18 | Galatasaray | 0.744 | Amedspor | 0.080 |
 
 **Highest At-Stake leverage remaining fixtures.** At-Stake leverage for a club is `|P(objective | win) - P(objective | loss)|`, re-ranking the same sampled scorelines with one fixture forced to a representative home win, draw or away win (common random numbers).
 
 | League | Club | Opponent | Objective | Current P | P | win | P | draw | P | loss | Leverage |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| DNK | Sonderjyske | Silkeborg | relegation | 0.5427 | 0.3565 | 0.5469 | 0.6701 | 0.3136 |
-| DNK | Sonderjyske | Randers FC | relegation | 0.5427 | 0.3618 | 0.5463 | 0.6564 | 0.2946 |
-| DNK | Brondby | Aarhus | top_k_alt | 0.4527 | 0.6478 | 0.4841 | 0.3560 | 0.2918 |
-| AUT | Grazer AK | Wolfsberger AC | relegation | 0.3897 | 0.2522 | 0.4079 | 0.5431 | 0.2909 |
-| AUT | Wolfsberger AC | Grazer AK | relegation | 0.3826 | 0.2762 | 0.4309 | 0.5668 | 0.2906 |
-| DNK | Brondby | Aarhus | top_k_alt | 0.4527 | 0.5941 | 0.4324 | 0.3055 | 0.2886 |
-| AUT | Wolfsberger AC | Grazer AK | relegation | 0.3826 | 0.2777 | 0.4347 | 0.5637 | 0.2860 |
-| SWZ | Young Boys | Lugano | title | 0.4963 | 0.6135 | 0.4712 | 0.3325 | 0.2810 |
+| G1 | AEK | Olympiakos | top_k | 0.4895 | 0.6820 | 0.4397 | 0.2345 | 0.4475 |
+| EGY | Zamalek SC | Al Ittehad | top_k_alt | 0.5795 | 0.7710 | 0.5477 | 0.3825 | 0.3885 |
+| EGY | Abo Qir Semad | Petrojet | relegation | 0.3347 | 0.1100 | 0.3118 | 0.4880 | 0.3780 |
+| EGY | El Geish | El Gounah | relegation | 0.3695 | 0.2082 | 0.4293 | 0.5835 | 0.3753 |
+| EGY | Al Ahly SC | Zamalek SC | top_k | 0.6028 | 0.7967 | 0.6195 | 0.4420 | 0.3547 |
+| G1 | Asteras Tripolis | Atromitos | relegation | 0.4198 | 0.2057 | 0.3962 | 0.5547 | 0.3490 |
+| EGY | Al Ahly SC | Al Ittehad | top_k | 0.6028 | 0.7428 | 0.5425 | 0.3945 | 0.3483 |
+| SC0 | Rangers | Celtic | title | 0.5727 | 0.7400 | 0.5757 | 0.3932 | 0.3468 |
 
 ![Live At-Stake](figures/fig08_live_at_stake.png)
 *Figure 8. Live 2026/27 title probabilities for each league's favourite and second favourite (left) and the highest-leverage remaining fixtures across all objectives (right).*
@@ -367,7 +391,7 @@ streamlit run app/dashboard.py
 
 ## 8. Unified Global Expansion Atlas (1872–2026)
 
-Beyond the 38-league core empirical lakehouse (296,196 matches, 1993–2026), PitchAtlas integrates founding-era domestic archives back to 1888 (508,788 club matches across 40 leagues and 2,367 canonical clubs), full historical and live 2026/27 coverage for Egypt (`EGY`) and Saudi Arabia (`SAU`), 50,093 international fixtures (1872–2026, 119 rated nations), continental club honours across UEFA/CAF/AFC/CONMEBOL, and a Day-1 archive spanning 23 competitions and 1,203 editions (1891–2026).
+Beyond the 40-league PitchAtlas platform (508,788 clean matches · 2,367 clubs · 62,130 walk-forward tests, built on the 38-league core empirical lakehouse: 296,196 matches, 1995–2026), PitchAtlas integrates founding-era domestic archives back to 1888 (508,788 club matches across 40 leagues and 2,367 canonical clubs), full historical and live 2026/27 coverage for Egypt (`EGY`) and Saudi Arabia (`SAU`), 50,093 international fixtures (1872–2026, 119 rated nations), continental club honours across UEFA/CAF/AFC/CONMEBOL, and a Day-1 archive spanning 23 competitions and 1,203 editions (1891–2026).
 
 ![Global Executive Atlas](figures/fig11_global_atlas_overview.png)
 *Figure 11. PitchAtlas global executive overview: 154-year match volume, continental footprint, goal-scoring evolution (1890–2026), and multi-domain simulation scale.*

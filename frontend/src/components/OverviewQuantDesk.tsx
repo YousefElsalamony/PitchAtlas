@@ -240,10 +240,12 @@ export function MatchupSandbox({ clubs }: { clubs: SandboxClub[] }) {
                     onChange={(e) => setHomeIdx(Number(e.target.value))}
                     className="w-full truncate rounded border border-border-subtle bg-surface px-2 py-1 text-xs font-semibold text-text-primary focus:border-border-focus focus:outline-none"
                   >
-                    {filteredClubs.map((c) => {
-                      const realIdx = clubs.findIndex((x) => x.team_id === c.team_id);
+                    {filteredClubs.map((c, _optIdx) => {
+                      const _refIdx = clubs.indexOf(c);
+                      const realIdx = _refIdx >= 0 ? _refIdx : clubs.findIndex((x) => x.team_id === c.team_id && x.team_name === c.team_name && x.last_league === c.last_league);
+                      const _optKey = `${c.team_id || "noid"}::${c.last_league || "lg"}::${c.team_name || "club"}::${realIdx >= 0 ? realIdx : _optIdx}`;
                       return (
-                        <option key={c.team_id} value={realIdx}>
+                        <option key={_optKey} value={realIdx}>
                           {c.team_name} ({c.last_league}) — {c.elo.toFixed(0)}
                         </option>
                       );
@@ -272,10 +274,12 @@ export function MatchupSandbox({ clubs }: { clubs: SandboxClub[] }) {
                     onChange={(e) => setAwayIdx(Number(e.target.value))}
                     className="w-full truncate rounded border border-border-subtle bg-surface px-2 py-1 text-xs font-semibold text-text-primary focus:border-border-focus focus:outline-none"
                   >
-                    {filteredClubs.map((c) => {
-                      const realIdx = clubs.findIndex((x) => x.team_id === c.team_id);
+                    {filteredClubs.map((c, _optIdx) => {
+                      const _refIdx = clubs.indexOf(c);
+                      const realIdx = _refIdx >= 0 ? _refIdx : clubs.findIndex((x) => x.team_id === c.team_id && x.team_name === c.team_name && x.last_league === c.last_league);
+                      const _optKey = `${c.team_id || "noid"}::${c.last_league || "lg"}::${c.team_name || "club"}::${realIdx >= 0 ? realIdx : _optIdx}`;
                       return (
-                        <option key={c.team_id} value={realIdx}>
+                        <option key={_optKey} value={realIdx}>
                           {c.team_name} ({c.last_league}) — {c.elo.toFixed(0)}
                         </option>
                       );

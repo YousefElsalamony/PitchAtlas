@@ -143,10 +143,10 @@ export default function ObservatoryQuantDock({
                 </div>
                 <div className="grid grid-cols-2 gap-1.5">
                   <div className="flex justify-end rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-primary" style={{ width: `${Math.max(8, (matchesA / maxMatches) * 100)}%` }} />
+                    <div className="h-2 rounded-md bg-text-primary" style={{ width: `${Math.max(8, (matchesA / maxMatches) * 100)}%` }} />
                   </div>
                   <div className="flex justify-start rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-secondary" style={{ width: `${Math.max(8, (matchesB / maxMatches) * 100)}%` }} />
+                    <div className="h-2 rounded-md bg-text-secondary" style={{ width: `${Math.max(8, (matchesB / maxMatches) * 100)}%` }} />
                   </div>
                 </div>
               </div>
@@ -159,10 +159,10 @@ export default function ObservatoryQuantDock({
                 </div>
                 <div className="grid grid-cols-2 gap-1.5">
                   <div className="flex justify-end rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-primary" style={{ width: `${Math.max(8, (Math.abs(hfaGoalsA) / maxHfa) * 100)}%` }} />
+                    <div className="h-2 rounded-md bg-text-primary" style={{ width: `${Math.max(8, (Math.abs(hfaGoalsA) / maxHfa) * 100)}%` }} />
                   </div>
                   <div className="flex justify-start rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-secondary" style={{ width: `${Math.max(8, (Math.abs(hfaGoalsB) / maxHfa) * 100)}%` }} />
+                    <div className="h-2 rounded-md bg-text-secondary" style={{ width: `${Math.max(8, (Math.abs(hfaGoalsB) / maxHfa) * 100)}%` }} />
                   </div>
                 </div>
               </div>
@@ -175,10 +175,10 @@ export default function ObservatoryQuantDock({
                 </div>
                 <div className="grid grid-cols-2 gap-1.5">
                   <div className="flex justify-end rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-primary" style={{ width: `${Math.max(8, (goalsPerGameA / maxGpg) * 100)}%` }} />
+                    <div className="h-2 rounded-md bg-text-primary" style={{ width: `${Math.max(8, (goalsPerGameA / maxGpg) * 100)}%` }} />
                   </div>
                   <div className="flex justify-start rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-secondary" style={{ width: `${Math.max(8, (goalsPerGameB / maxGpg) * 100)}%` }} />
+                    <div className="h-2 rounded-md bg-text-secondary" style={{ width: `${Math.max(8, (goalsPerGameB / maxGpg) * 100)}%` }} />
                   </div>
                 </div>
               </div>
@@ -191,10 +191,10 @@ export default function ObservatoryQuantDock({
                 </div>
                 <div className="grid grid-cols-2 gap-1.5">
                   <div className="flex justify-end rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-primary" style={{ width: `${Math.max(8, homeWinA)}%` }} />
+                    <div className="h-2 rounded-md bg-text-primary" style={{ width: `${Math.max(8, homeWinA)}%` }} />
                   </div>
                   <div className="flex justify-start rounded bg-canvas p-0.5">
-                    <div className="h-2 rounded-sm bg-text-secondary" style={{ width: `${Math.max(8, homeWinB)}%` }} />
+                    <div className="h-2 rounded-md bg-text-secondary" style={{ width: `${Math.max(8, homeWinB)}%` }} />
                   </div>
                 </div>
               </div>

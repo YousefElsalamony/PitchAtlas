@@ -5,6 +5,7 @@ import { asNum, asRecord, fmtDate, fmtInt, fmtPct } from "@/lib/format";
 import { PageHero, StudioContainer } from "@/components/StudioUI";
 import LeagueTwinDesk, { type ProjectedClubRow } from "@/components/LeagueTwinDesk";
 import type { AtStakeFixture } from "@/components/LiveSimulationDesk";
+import { LeagueBadge } from "@/components/SportsBadges";
 
 export const dynamic = "force-dynamic";
 
@@ -122,12 +123,14 @@ export default async function LeagueLiveTwinPage({
 
   const rawRows = Array.isArray(tableRaw) ? tableRaw : [];
   const table: ProjectedClubRow[] = rawRows
-    .map((item) => {
+    .map((item): ProjectedClubRow | null => {
       const r = asRecord(item);
       if (!r || typeof r.team !== "string") return null;
       return {
         team: r.team,
-        current_points: asNum(r.current_points ?? r.points ?? r.pts),
+        current_points: asNum(r.base_points ?? r.current_points ?? r.points ?? r.pts),
+        points_sd: asNum(r.points_sd),
+        base_gd: asNum(r.base_gd),
         played: asNum(r.played ?? r.matches_played),
         expected_points: asNum(r.expected_points ?? r.exp_points ?? r.mean_points) ?? 0,
         title_prob: asNum(r.title_prob ?? r.p_title) ?? 0,
@@ -144,22 +147,26 @@ export default async function LeagueLiveTwinPage({
         title={`${info?.name ?? code} (${code})`}
         subtitle={`Live ${summaryRes?.season_label ?? "2026/27"} digital twin for ${info?.country ?? code}: 10,000 Monte Carlo completions updated as of ${fmtDate(liveRow?.as_of_date)}.`}
         actions={
-          <div className="flex flex-wrap items-center gap-1 rounded-md border border-border-strong bg-surface p-1 font-mono text-[11px]">
-            {allLiveCodes.map((c) => (
-              <Link
-                key={c}
-                href={`/simulation/live/${c}`}
-                aria-current={c === code ? "page" : undefined}
-                className={`rounded px-2 py-1 font-semibold transition-colors ${
-                  c === code
-                    ? "bg-accent-emerald text-on-accent-emerald"
-                    : "text-text-secondary hover:bg-elevated hover:text-text-primary"
-                }`}
-              >
-                {c}
-              </Link>
-            ))}
-          </div>
+          allLiveCodes.length > 0 ? (
+            <div className="flex max-w-[540px] flex-wrap items-center justify-end gap-1 rounded-lg border border-border-subtle bg-surface p-1.5 font-mono text-[10.5px]">
+              {allLiveCodes.map((c) => (
+                <Link
+                  key={c}
+                  href={`/simulation/live/${c}`}
+                  aria-current={c === code ? "page" : undefined}
+                  className={`rounded-md px-1.5 py-0.5 font-semibold transition-colors ${
+                    c === code
+                      ? "bg-accent-emerald text-on-accent-emerald"
+                      : "text-text-secondary hover:bg-elevated hover:text-text-primary"
+                  }`}
+                >
+                  {c}
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <LeagueBadge code={code} showName />
+          )
         }
         kpis={[
           {

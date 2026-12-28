@@ -30,12 +30,13 @@ export function PlayerPortrait({
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
   const showImg = Boolean(src) && failedSrc !== src;
   const isVintage = era === "vintage";
+  const isStudio = Boolean(src && src.includes("studio_365"));
 
   return (
     <div
       style={{ width: size, height: size }}
       title={tier ? `${name} · portrait source: ${tier}` : name}
-      className={`relative shrink-0 overflow-hidden rounded-full bg-elevated ring-1 ${
+      className={`relative shrink-0 overflow-hidden rounded-full ${isStudio ? "bg-white" : "bg-elevated"} ring-1 ${
         highlight ? "ring-text-primary/70" : "ring-border-subtle"
       }`}
     >
@@ -45,7 +46,7 @@ export function PlayerPortrait({
           alt={name}
           loading="lazy"
           onError={() => setFailedSrc(src ?? null)}
-          className={`h-full w-full object-cover object-top transition-transform duration-200 ${
+          className={`h-full w-full ${isStudio ? "object-contain object-bottom" : "object-cover object-top"} transition-transform duration-200 ${
             isVintage ? "grayscale contrast-110 sepia-[0.12]" : ""
           }`}
         />

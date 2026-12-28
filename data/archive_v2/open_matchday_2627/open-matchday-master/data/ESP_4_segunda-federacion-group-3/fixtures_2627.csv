@@ -1,0 +1,118 @@
+gw,date,time,home,away
+17,2027-01-09,16:00,Castellon B,UCAM Murcia
+17,2027-01-10,11:30,La Nucia,Alcoyano
+17,2027-01-10,11:30,Real Murcia B,Poblense
+17,2027-01-10,12:00,Baleares,Castellonense
+17,2027-01-10,12:00,CF Intercity,Deportiva Minera
+17,2027-01-10,12:00,Mallorca B,Pena Deportiva
+17,2027-01-10,17:00,Cieza,Lorca Deportiva
+17,2027-01-10,17:00,Orihuela,Ilicitano
+17,2027-01-10,17:00,Valencia B,Yeclano
+18,2027-01-16,11:30,Poblense,La Nucia
+18,2027-01-17,11:30,Deportiva Minera,Cieza
+18,2027-01-17,11:30,Ilicitano,Mallorca B
+18,2027-01-17,11:30,UCAM Murcia,Pena Deportiva
+18,2027-01-17,12:00,Alcoyano,Baleares
+18,2027-01-17,12:00,CF Intercity,Castellon B
+18,2027-01-17,17:00,Lorca Deportiva,Real Murcia B
+18,2027-01-17,17:00,Orihuela,Yeclano
+18,2027-01-17,17:15,Castellonense,Valencia B
+19,2027-01-24,12:00,Alcoyano,Mallorca B
+19,2027-01-24,12:00,Pena Deportiva,Poblense
+19,2027-01-24,17:00,Baleares,Ilicitano
+19,2027-01-24,17:00,Castellon B,Orihuela
+19,2027-01-24,17:00,Castellonense,Lorca Deportiva
+19,2027-01-24,17:00,Cieza,UCAM Murcia
+19,2027-01-24,17:00,Real Murcia B,CF Intercity
+19,2027-01-24,17:00,Valencia B,La Nucia
+19,2027-01-24,17:00,Yeclano,Deportiva Minera
+20,2027-01-31,11:30,Orihuela,Pena Deportiva
+20,2027-01-31,11:30,Poblense,Yeclano
+20,2027-01-31,12:00,Mallorca B,Baleares
+20,2027-01-31,17:00,CF Intercity,Cieza
+20,2027-01-31,17:00,Deportiva Minera,Castellon B
+20,2027-01-31,17:00,Ilicitano,Alcoyano
+20,2027-01-31,17:00,La Nucia,Castellonense
+20,2027-01-31,17:00,Lorca Deportiva,Valencia B
+20,2027-01-31,17:00,UCAM Murcia,Real Murcia B
+21,2027-02-06,17:00,Alcoyano,Valencia B
+21,2027-02-06,17:00,Baleares,CF Intercity
+21,2027-02-06,17:00,Castellon B,Poblense
+21,2027-02-06,17:00,Cieza,Orihuela
+21,2027-02-06,17:00,Ilicitano,Castellonense
+21,2027-02-06,17:00,Mallorca B,Lorca Deportiva
+21,2027-02-06,17:00,Real Murcia B,La Nucia
+21,2027-02-06,17:00,Yeclano,UCAM Murcia
+21,2027-02-07,12:00,Pena Deportiva,Deportiva Minera
+22,2027-02-14,11:30,Orihuela,Mallorca B
+22,2027-02-14,17:00,CF Intercity,Alcoyano
+22,2027-02-14,17:00,Castellonense,Poblense
+22,2027-02-14,17:00,Cieza,Yeclano
+22,2027-02-14,17:00,Deportiva Minera,Ilicitano
+22,2027-02-14,17:00,La Nucia,Pena Deportiva
+22,2027-02-14,17:00,Lorca Deportiva,Castellon B
+22,2027-02-14,17:00,Real Murcia B,Baleares
+22,2027-02-14,17:00,Valencia B,UCAM Murcia
+23,2027-02-21,11:30,Poblense,Deportiva Minera
+23,2027-02-21,12:00,Pena Deportiva,Castellonense
+23,2027-02-21,17:00,Alcoyano,Orihuela
+23,2027-02-21,17:00,Baleares,Cieza
+23,2027-02-21,17:00,Castellon B,Valencia B
+23,2027-02-21,17:00,Ilicitano,CF Intercity
+23,2027-02-21,17:00,Mallorca B,La Nucia
+23,2027-02-21,17:00,UCAM Murcia,Lorca Deportiva
+23,2027-02-21,17:00,Yeclano,Real Murcia B
+24,2027-02-28,11:00,Lorca Deportiva,Pena Deportiva
+24,2027-02-28,11:30,Orihuela,Baleares
+24,2027-02-28,17:00,CF Intercity,Mallorca B
+24,2027-02-28,17:00,Castellonense,Castellon B
+24,2027-02-28,17:00,Cieza,Alcoyano
+24,2027-02-28,17:00,Deportiva Minera,UCAM Murcia
+24,2027-02-28,17:00,La Nucia,Yeclano
+24,2027-02-28,17:00,Real Murcia B,Ilicitano
+24,2027-02-28,17:00,Valencia B,Poblense
+25,2027-03-07,11:30,Poblense,Lorca Deportiva
+25,2027-03-07,12:00,Pena Deportiva,Valencia B
+25,2027-03-07,17:00,Alcoyano,La Nucia
+25,2027-03-07,17:00,Baleares,Deportiva Minera
+25,2027-03-07,17:00,Castellon B,Cieza
+25,2027-03-07,17:00,Ilicitano,Orihuela
+25,2027-03-07,17:00,Mallorca B,Real Murcia B
+25,2027-03-07,17:00,UCAM Murcia,Castellonense
+25,2027-03-07,17:00,Yeclano,CF Intercity
+26,2027-03-14,11:00,Pena Deportiva,Castellon B
+26,2027-03-14,11:30,Poblense,UCAM Murcia
+26,2027-03-14,17:00,Castellonense,Deportiva Minera
+26,2027-03-14,17:00,Cieza,Mallorca B
+26,2027-03-14,17:00,La Nucia,Baleares
+26,2027-03-14,17:00,Lorca Deportiva,Yeclano
+26,2027-03-14,17:00,Orihuela,CF Intercity
+26,2027-03-14,17:00,Real Murcia B,Alcoyano
+26,2027-03-14,17:00,Valencia B,Ilicitano
+27,2027-03-21,17:00,Alcoyano,Castellonense
+27,2027-03-21,17:00,Baleares,Pena Deportiva
+27,2027-03-21,17:00,CF Intercity,La Nucia
+27,2027-03-21,17:00,Deportiva Minera,Lorca Deportiva
+27,2027-03-21,17:00,Ilicitano,Cieza
+27,2027-03-21,17:00,Mallorca B,Poblense
+27,2027-03-21,17:00,Orihuela,Real Murcia B
+27,2027-03-21,17:00,UCAM Murcia,Castellon B
+27,2027-03-21,17:00,Yeclano,Valencia B
+28,2027-03-28,10:30,Poblense,Baleares
+28,2027-03-28,11:00,Pena Deportiva,Mallorca B
+28,2027-03-28,16:00,Castellon B,Yeclano
+28,2027-03-28,16:00,Castellonense,CF Intercity
+28,2027-03-28,16:00,La Nucia,Orihuela
+28,2027-03-28,16:00,Lorca Deportiva,Alcoyano
+28,2027-03-28,16:00,Real Murcia B,Cieza
+28,2027-03-28,16:00,UCAM Murcia,Ilicitano
+28,2027-03-28,16:00,Valencia B,Deportiva Minera
+29,2027-04-04,10:00,Ilicitano,Poblense
+29,2027-04-04,16:00,Alcoyano,Castellon B
+29,2027-04-04,16:00,Baleares,Lorca Deportiva
+29,2027-04-04,16:00,CF Intercity,Valencia B
+29,2027-04-04,16:00,Cieza,La Nucia
+29,2027-04-04,16:00,Deportiva Minera,Real Murcia B
+29,2027-04-04,16:00,Mallorca B,UCAM Murcia
+29,2027-04-04,16:00,Orihuela,Castellonense
+29,2027-04-04,16:00,Yeclano,Pena Deportiva

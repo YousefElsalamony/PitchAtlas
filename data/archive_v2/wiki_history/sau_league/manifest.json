@@ -1,0 +1,68 @@
+[
+  {
+    "table": 2,
+    "rows": 18,
+    "cols": [
+      "Team",
+      "Location",
+      "Stadium",
+      "Capacity"
+    ]
+  },
+  {
+    "table": 3,
+    "rows": 18,
+    "cols": [
+      "Team",
+      "Manager",
+      "Captain",
+      "Kit manufacturer",
+      "Main sponsor",
+      "Other sponsors"
+    ]
+  },
+  {
+    "table": 4,
+    "rows": 72,
+    "cols": [
+      "No_His Majesty's League 1957\u20131974",
+      "Season_His Majesty's League 1957\u20131974",
+      "Champion_His Majesty's League 1957\u20131974",
+      "Runners-up_His Majesty's League 1957\u20131974"
+    ]
+  },
+  {
+    "table": 9,
+    "rows": 10,
+    "cols": [
+      "Rank",
+      "Player",
+      "Goals",
+      "Apps",
+      "Ratio",
+      "First",
+      "Last",
+      "Club(s)"
+    ]
+  },
+  {
+    "table": 10,
+    "rows": 52,
+    "cols": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "table": 12,
+    "rows": 63,
+    "cols": [
+      "Country",
+      "Broadcaster",
+      "Ref."
+    ]
+  }
+]

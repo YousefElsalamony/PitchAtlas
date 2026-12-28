@@ -1,0 +1,52 @@
+[
+  {
+    "table": 0,
+    "rows": 52,
+    "cols": [
+      "Rank",
+      "Player",
+      "Goals",
+      "Apps",
+      "Ratio",
+      "Years",
+      "Club(s) (Goals/Apps)"
+    ]
+  },
+  {
+    "table": 1,
+    "rows": 100,
+    "cols": [
+      "Season",
+      "Player(s)",
+      "Club(s)",
+      "Goals"
+    ]
+  },
+  {
+    "table": 2,
+    "rows": 13,
+    "cols": [
+      "Player",
+      "Titles",
+      "Seasons"
+    ]
+  },
+  {
+    "table": 3,
+    "rows": 43,
+    "cols": [
+      "Club",
+      "Titles",
+      "Seasons"
+    ]
+  },
+  {
+    "table": 4,
+    "rows": 30,
+    "cols": [
+      "Country",
+      "Titles",
+      "Seasons"
+    ]
+  }
+]

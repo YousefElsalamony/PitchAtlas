@@ -1,0 +1,386 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { PlayerPortrait } from "@/components/PlayerPortrait";
+import { SeasonLeaderboardCard } from "@/components/SeasonLeaderboardCard";
+import { API_BASE_URL as API_BASE } from "@/lib/config";
+
+interface Competition {
+  comp_id: string;
+  name: string;
+  category: string;
+  country: string;
+  founded_year: number;
+}
+
+interface EditionRow {
+  edition_id: string;
+  season_label: string;
+  year_start: number;
+  champion_name: string;
+}
+
+interface StandingRow {
+  pos: number;
+  club_name: string;
+  played: number;
+  won: number;
+  drawn: number;
+  lost: number;
+  gf: number;
+  ga: number;
+  gd: number;
+  points: number;
+}
+
+interface AwardRow {
+  award_id: string;
+  award_name: string;
+  year: number;
+  season_label: string;
+  rank: number;
+  player_id: string;
+  player_name: string;
+  club_name: string;
+  points?: number | null;
+  portrait_url?: string | null;
+  portrait_tier?: string;
+  era?: string;
+}
+
+const AWARDS_LIST = [
+  { id: "BALLON_DOR", label: "Ballon d'Or (1956–2026)" },
+  { id: "GOLDEN_SHOE", label: "European Golden Shoe (1968–2026)" },
+  { id: "FIFA_THE_BEST", label: "FIFA The Best (1991–2026)" },
+  { id: "CAF_POTY", label: "African Player of the Year" },
+  { id: "AFC_POTY", label: "Asian Player of the Year" },
+  { id: "PUSKAS", label: "FIFA Puskas Award" },
+  { id: "KOPA", label: "Kopa Trophy" },
+  { id: "YASHIN", label: "Yashin Trophy" },
+];
+
+function ZoneBar({ pos, total }: { pos: number; total: number }) {
+  let color = "bg-transparent";
+  if (pos === 1) color = "bg-emerald-400";
+  else if (pos <= 4) color = "bg-sky-500";
+  else if (pos === 5) color = "bg-amber-500";
+  else if (total >= 16 && pos > total - 3) color = "bg-rose-500";
+  return <span className={`inline-block h-6 w-1 rounded-full ${color}`} />;
+}
+
+export default function HistoricalArchivePage() {
+  const [tab, setTab] = useState<"overview" | "scorers" | "standings" | "champions" | "awards">("overview");
+  const [comps, setComps] = useState<Competition[]>([]);
+  const [compId, setCompId] = useState("E0");
+  const [summary, setSummary] = useState<Record<string, number>>({});
+
+  const [editions, setEditions] = useState<EditionRow[]>([]);
+  const [standings, setStandings] = useState<{ season_label: string; available_seasons: string[]; rows: StandingRow[] } | null>(null);
+  const [standingsSeason, setStandingsSeason] = useState("");
+  const [awardId, setAwardId] = useState("BALLON_DOR");
+  const [awards, setAwards] = useState<AwardRow[]>([]);
+
+  useEffect(() => {
+    fetch(`${API_BASE}/history/competitions`).then((r) => r.json()).then(setComps).catch(() => {});
+    fetch(`${API_BASE}/history/summary`).then((r) => r.json()).then(setSummary).catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    if (tab === "champions") {
+      fetch(`${API_BASE}/history/editions/${compId}`)
+        .then((r) => r.json())
+        .then(setEditions)
+        .catch(() => setEditions([]));
+    }
+  }, [tab, compId]);
+
+  useEffect(() => {
+    if (tab === "standings" || tab === "overview") {
+      const qs = standingsSeason ? `?season=${encodeURIComponent(standingsSeason)}` : "";
+      fetch(`${API_BASE}/history/standings/${compId}${qs}`)
+        .then((r) => r.json())
+        .then((d) => {
+          setStandings(d);
+          if (!standingsSeason && d.season_label) setStandingsSeason(d.season_label);
+        })
+        .catch(() => setStandings(null));
+    }
+  }, [tab, compId, standingsSeason]);
+
+  useEffect(() => {
+    if (tab === "awards") {
+      fetch(`${API_BASE}/history/awards/${awardId}`)
+        .then((r) => r.json())
+        .then(setAwards)
+        .catch(() => setAwards([]));
+    }
+  }, [tab, awardId]);
+
+  const activeComp = comps.find((c) => c.comp_id === compId);
+
+  const renderStandingsTable = () => (
+    <section className="overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616] shadow-2xl">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+        <div>
+          <div className="font-mono text-[10px] uppercase tracking-[0.15em] text-neutral-400">
+            {activeComp?.name ?? compId}
+          </div>
+          <h2 className="mt-0.5 text-lg font-bold">Table &middot; {standings?.season_label || "—"}</h2>
+        </div>
+        {standings && standings.available_seasons.length > 0 && (
+          <select
+            value={standings.season_label}
+            onChange={(e) => setStandingsSeason(e.target.value)}
+            className="rounded-lg border border-[#383838] bg-[#111111] px-3 py-1.5 font-mono text-xs text-white"
+          >
+            {standings.available_seasons.map((s) => (
+              <option key={s} value={s}>{s}</option>
+            ))}
+          </select>
+        )}
+      </div>
+      {!standings || standings.rows.length === 0 ? (
+        <div className="px-5 py-12 text-center font-mono text-xs text-neutral-400">
+          League table available for domestic leagues (E0, SP1, I1, D1, F1, N1, P1, SC0, EGY, SAU).
+        </div>
+      ) : (
+        <div className="overflow-x-auto">
+          <table className="w-full text-left font-mono text-xs">
+            <thead className="border-b border-[#232323] bg-[#131313] text-[10px] uppercase text-neutral-500">
+              <tr>
+                <th className="w-10 px-3 py-2.5 text-center">#</th>
+                <th className="px-3 py-2.5">Team</th>
+                <th className="px-2.5 py-2.5 text-right">PL</th>
+                <th className="px-2.5 py-2.5 text-right">W</th>
+                <th className="px-2.5 py-2.5 text-right">D</th>
+                <th className="px-2.5 py-2.5 text-right">L</th>
+                <th className="px-2.5 py-2.5 text-right">GD</th>
+                <th className="px-4 py-2.5 text-right">PTS</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#222222]">
+              {standings.rows.map((r) => (
+                <tr key={r.club_name} className={r.pos === 1 ? "bg-[#1e1e1e] font-semibold" : "hover:bg-[#1c1c1c]"}>
+                  <td className="px-2 py-2.5">
+                    <div className="flex items-center gap-2">
+                      <ZoneBar pos={r.pos} total={standings.rows.length} />
+                      <span className="tabular-nums text-neutral-300">{r.pos}</span>
+                    </div>
+                  </td>
+                  <td className="px-3 py-2.5 font-sans text-[13.5px] font-medium text-white">{r.club_name}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-300">{r.played}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-300">{r.won}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-400">{r.drawn}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-400">{r.lost}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-300">
+                    {r.gd > 0 ? `+${r.gd}` : r.gd}
+                  </td>
+                  <td className="px-4 py-2.5 text-right font-bold tabular-nums text-white">{r.points}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
+  );
+
+  return (
+    <main className="min-h-screen bg-[#0b0b0b] text-white">
+      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#242424] pb-6">
+          <div>
+            <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-neutral-400">
+              PitchAtlas Historical Archive &middot; Day 1 (1888) &rarr; 2026/27
+            </div>
+            <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
+              Competitions, Top Scorers &amp; Awards
+            </h1>
+          </div>
+          <Link
+            href="/"
+            className="rounded-lg border border-[#333] bg-[#161616] px-3.5 py-2 font-mono text-xs text-neutral-200 hover:border-white"
+          >
+            &larr; World Atlas
+          </Link>
+        </div>
+
+        {/* Summary Strip */}
+        <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {[
+            ["Editions", summary.n_editions ?? "—"],
+            ["Scorer Rows", summary.n_scorer_rows ?? "—"],
+            ["Standings Rows", summary.n_standings_rows ?? "—"],
+            ["Verified Portraits", summary.n_portraits_indexed ?? "—"],
+          ].map(([k, v]) => (
+            <div key={String(k)} className="rounded-xl border border-[#242424] bg-[#141414] px-4 py-3">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-neutral-500">{k}</div>
+              <div className="mt-1 font-mono text-lg font-bold tabular-nums text-white">{String(v)}</div>
+            </div>
+          ))}
+        </div>
+
+        {/* Tabs */}
+        <div className="mt-6 flex flex-wrap gap-2">
+          {(
+            [
+              ["overview", "Overview (Table + Scorers)"],
+              ["scorers", "Top Scorers"],
+              ["standings", "Full Standings"],
+              ["champions", "Champions (Day 1)"],
+              ["awards", "Ballon d'Or & Awards"],
+            ] as const
+          ).map(([id, label]) => (
+            <button
+              key={id}
+              onClick={() => setTab(id)}
+              className={`rounded-lg px-4 py-2 font-mono text-xs font-semibold transition-colors ${
+                tab === id
+                  ? "bg-white text-black"
+                  : "border border-[#2e2e2e] bg-[#151515] text-neutral-300 hover:border-neutral-500"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+
+        {/* Competition Selector */}
+        {tab !== "awards" && (
+          <div className="mt-5 flex flex-wrap items-center gap-2">
+            {[
+              ["UCL", "Champions League"],
+              ["E0", "Premier League"],
+              ["SP1", "La Liga"],
+              ["I1", "Serie A"],
+              ["D1", "Bundesliga"],
+              ["F1", "Ligue 1"],
+              ["EGY", "Egyptian PL"],
+              ["SAU", "Saudi Pro"],
+            ].map(([id, lbl]) => (
+              <button
+                key={id}
+                onClick={() => {
+                  setCompId(id);
+                  setStandingsSeason("");
+                }}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors ${
+                  compId === id
+                    ? "bg-emerald-500 text-black font-bold"
+                    : "border border-[#2e2e2e] bg-[#161616] text-neutral-300 hover:border-neutral-500"
+                }`}
+              >
+                {lbl}
+              </button>
+            ))}
+
+            <select
+              value={compId}
+              onChange={(e) => {
+                setCompId(e.target.value);
+                setStandingsSeason("");
+              }}
+              className="ml-auto rounded-lg border border-[#333] bg-[#151515] px-3 py-1.5 font-mono text-xs text-white focus:border-white focus:outline-none"
+            >
+              {comps.map((c) => (
+                <option key={c.comp_id} value={c.comp_id}>
+                  {c.name} ({c.comp_id} · {c.founded_year}+)
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
+
+        {/* TAB: OVERVIEW (Reference Side-by-Side Layout) */}
+        {tab === "overview" && (
+          <div className="mt-5 grid grid-cols-1 gap-6 lg:grid-cols-[1.35fr_1fr]">
+            <div>{renderStandingsTable()}</div>
+            <div>
+              <SeasonLeaderboardCard
+                compId={compId}
+                title={activeComp?.name ?? compId}
+                initialSeason=""
+              />
+            </div>
+          </div>
+        )}
+
+        {tab === "scorers" && (
+          <div className="mt-5 max-w-2xl">
+            <SeasonLeaderboardCard
+              compId={compId}
+              title={activeComp?.name ?? compId}
+              initialSeason=""
+            />
+          </div>
+        )}
+
+        {tab === "standings" && <div className="mt-5">{renderStandingsTable()}</div>}
+
+        {tab === "champions" && (
+          <section className="mt-5 overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616]">
+            <div className="border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+              <h2 className="text-lg font-bold">
+                {activeComp?.name ?? compId} &middot; Champions ({editions.length} Seasons)
+              </h2>
+            </div>
+            <div className="divide-y divide-[#222]">
+              {editions.map((ed) => (
+                <div key={ed.edition_id} className="flex items-center justify-between px-5 py-3 hover:bg-[#1c1c1c]">
+                  <span className="font-mono text-xs font-semibold text-neutral-400">{ed.season_label}</span>
+                  <span className="text-sm font-semibold text-white">{ed.champion_name || "—"}</span>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {tab === "awards" && (
+          <section className="mt-5 overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616]">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+              <h2 className="text-lg font-bold">Individual Awards Archive</h2>
+              <select
+                value={awardId}
+                onChange={(e) => setAwardId(e.target.value)}
+                className="rounded-lg border border-[#383838] bg-[#111111] px-3 py-1.5 font-mono text-xs text-white"
+              >
+                {AWARDS_LIST.map((a) => (
+                  <option key={a.id} value={a.id}>{a.label}</option>
+                ))}
+              </select>
+            </div>
+            <div className="divide-y divide-[#222]">
+              {awards.map((a) => (
+                <div key={`${a.award_id}-${a.year}-${a.player_id}`} className="flex items-center justify-between gap-4 px-5 py-3 hover:bg-[#1c1c1c]">
+                  <div className="flex min-w-0 items-center gap-3.5">
+                    <span className="w-12 shrink-0 font-mono text-sm font-bold tabular-nums text-neutral-400">
+                      {a.year}
+                    </span>
+                    <PlayerPortrait
+                      name={a.player_name}
+                      src={a.portrait_url}
+                      era={a.era}
+                      tier={a.portrait_tier}
+                      size={44}
+                      highlight={a.rank === 1}
+                    />
+                    <div className="min-w-0">
+                      <div className="truncate text-[14.5px] font-semibold text-white">{a.player_name}</div>
+                      <div className="truncate text-xs text-neutral-400">{a.club_name || "—"}</div>
+                    </div>
+                  </div>
+                  {a.points != null && (
+                    <span className="rounded-full bg-[#242424] px-3 py-0.5 font-mono text-xs font-bold tabular-nums text-white">
+                      {a.points}
+                    </span>
+                  )}
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+    </main>
+  );
+}

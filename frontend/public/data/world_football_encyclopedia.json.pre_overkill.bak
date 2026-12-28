@@ -1,0 +1,2411 @@
+{
+  "generated_at": "2026-12-27T23:40:57",
+  "sources": [
+    "UEFA Champions League (Wikipedia + FotMob + ESPN)",
+    "FIFA World Cup (Wikipedia + FIFA + International 1872-2026 Archive)",
+    "CAF Champions League / AFC Champions League Elite / Copa Libertadores",
+    "football-data.co.uk + engsoccerdata + RSSSF + LiveScore + 365Scores"
+  ],
+  "ucl": {
+    "n_finals": 71,
+    "live_season": "2026/27",
+    "live_source": "ESPN UEFA Champions League API (2026/27)",
+    "all_time_clubs": [
+      {
+        "club": "Real Madrid",
+        "titles": 15,
+        "runners_up": 3,
+        "last_title": "2023–24"
+      },
+      {
+        "club": "AC Milan",
+        "titles": 7,
+        "runners_up": 4,
+        "last_title": "2006–07"
+      },
+      {
+        "club": "Bayern Munich",
+        "titles": 6,
+        "runners_up": 5,
+        "last_title": "2019–20"
+      },
+      {
+        "club": "Liverpool",
+        "titles": 6,
+        "runners_up": 4,
+        "last_title": "2018–19"
+      },
+      {
+        "club": "Barcelona",
+        "titles": 5,
+        "runners_up": 3,
+        "last_title": "2014–15"
+      },
+      {
+        "club": "Ajax",
+        "titles": 4,
+        "runners_up": 2,
+        "last_title": "1994–95"
+      },
+      {
+        "club": "Inter Milan",
+        "titles": 3,
+        "runners_up": 4,
+        "last_title": "2009–10"
+      },
+      {
+        "club": "Manchester United",
+        "titles": 3,
+        "runners_up": 2,
+        "last_title": "2007–08"
+      },
+      {
+        "club": "Juventus",
+        "titles": 2,
+        "runners_up": 7,
+        "last_title": "1995–96"
+      },
+      {
+        "club": "Benfica",
+        "titles": 2,
+        "runners_up": 5,
+        "last_title": "1961–62"
+      },
+      {
+        "club": "Chelsea",
+        "titles": 2,
+        "runners_up": 1,
+        "last_title": "2020–21"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "titles": 2,
+        "runners_up": 1,
+        "last_title": "2025–26"
+      },
+      {
+        "club": "Nottingham Forest",
+        "titles": 2,
+        "runners_up": 0,
+        "last_title": "1979–80"
+      },
+      {
+        "club": "Porto",
+        "titles": 2,
+        "runners_up": 0,
+        "last_title": "2003–04"
+      },
+      {
+        "club": "Borussia Dortmund",
+        "titles": 1,
+        "runners_up": 2,
+        "last_title": "1996–97"
+      },
+      {
+        "club": "Celtic",
+        "titles": 1,
+        "runners_up": 1,
+        "last_title": "1966–67"
+      },
+      {
+        "club": "Hamburger SV",
+        "titles": 1,
+        "runners_up": 1,
+        "last_title": "1982–83"
+      },
+      {
+        "club": "Manchester City",
+        "titles": 1,
+        "runners_up": 1,
+        "last_title": "2022–23"
+      },
+      {
+        "club": "Marseille",
+        "titles": 1,
+        "runners_up": 1,
+        "last_title": "1992–93"
+      },
+      {
+        "club": "Steaua Bucuresti",
+        "titles": 1,
+        "runners_up": 1,
+        "last_title": "1985–86"
+      },
+      {
+        "club": "Aston Villa",
+        "titles": 1,
+        "runners_up": 0,
+        "last_title": "1981–82"
+      },
+      {
+        "club": "Feyenoord",
+        "titles": 1,
+        "runners_up": 0,
+        "last_title": "1969–70"
+      },
+      {
+        "club": "PSV Eindhoven",
+        "titles": 1,
+        "runners_up": 0,
+        "last_title": "1987–88"
+      },
+      {
+        "club": "Red Star Belgrade",
+        "titles": 1,
+        "runners_up": 0,
+        "last_title": "1990–91"
+      }
+    ],
+    "finals": [
+      {
+        "season": "2025–26",
+        "winner": "Paris Saint-Germain",
+        "score": "1–1 (4–3 p)",
+        "runner_up": "Arsenal",
+        "venue": "Puskas Arena, Budapest"
+      },
+      {
+        "season": "2024–25",
+        "winner": "Paris Saint-Germain",
+        "score": "5–0",
+        "runner_up": "Inter Milan",
+        "venue": "Allianz Arena, Munich"
+      },
+      {
+        "season": "2023–24",
+        "winner": "Real Madrid",
+        "score": "2–0",
+        "runner_up": "Borussia Dortmund",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "2022–23",
+        "winner": "Manchester City",
+        "score": "1–0",
+        "runner_up": "Inter Milan",
+        "venue": "Ataturk Olympic Stadium, Istanbul"
+      },
+      {
+        "season": "2021–22",
+        "winner": "Real Madrid",
+        "score": "1–0",
+        "runner_up": "Liverpool",
+        "venue": "Stade de France, Paris"
+      },
+      {
+        "season": "2020–21",
+        "winner": "Chelsea",
+        "score": "1–0",
+        "runner_up": "Manchester City",
+        "venue": "Estadio do Dragao, Porto"
+      },
+      {
+        "season": "2019–20",
+        "winner": "Bayern Munich",
+        "score": "1–0",
+        "runner_up": "Paris Saint-Germain",
+        "venue": "Estadio da Luz, Lisbon"
+      },
+      {
+        "season": "2018–19",
+        "winner": "Liverpool",
+        "score": "2–0",
+        "runner_up": "Tottenham Hotspur",
+        "venue": "Metropolitano, Madrid"
+      },
+      {
+        "season": "2017–18",
+        "winner": "Real Madrid",
+        "score": "3–1",
+        "runner_up": "Liverpool",
+        "venue": "NSC Olimpiyskiy, Kyiv"
+      },
+      {
+        "season": "2016–17",
+        "winner": "Real Madrid",
+        "score": "4–1",
+        "runner_up": "Juventus",
+        "venue": "Millennium Stadium, Cardiff"
+      },
+      {
+        "season": "2015–16",
+        "winner": "Real Madrid",
+        "score": "1–1 (5–3 p)",
+        "runner_up": "Atletico Madrid",
+        "venue": "San Siro, Milan"
+      },
+      {
+        "season": "2014–15",
+        "winner": "Barcelona",
+        "score": "3–1",
+        "runner_up": "Juventus",
+        "venue": "Olympiastadion, Berlin"
+      },
+      {
+        "season": "2013–14",
+        "winner": "Real Madrid",
+        "score": "4–1 (a.e.t.)",
+        "runner_up": "Atletico Madrid",
+        "venue": "Estadio da Luz, Lisbon"
+      },
+      {
+        "season": "2012–13",
+        "winner": "Bayern Munich",
+        "score": "2–1",
+        "runner_up": "Borussia Dortmund",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "2011–12",
+        "winner": "Chelsea",
+        "score": "1–1 (4–3 p)",
+        "runner_up": "Bayern Munich",
+        "venue": "Allianz Arena, Munich"
+      },
+      {
+        "season": "2010–11",
+        "winner": "Barcelona",
+        "score": "3–1",
+        "runner_up": "Manchester United",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "2009–10",
+        "winner": "Inter Milan",
+        "score": "2–0",
+        "runner_up": "Bayern Munich",
+        "venue": "Santiago Bernabeu, Madrid"
+      },
+      {
+        "season": "2008–09",
+        "winner": "Barcelona",
+        "score": "2–0",
+        "runner_up": "Manchester United",
+        "venue": "Stadio Olimpico, Rome"
+      },
+      {
+        "season": "2007–08",
+        "winner": "Manchester United",
+        "score": "1–1 (6–5 p)",
+        "runner_up": "Chelsea",
+        "venue": "Luzhniki Stadium, Moscow"
+      },
+      {
+        "season": "2006–07",
+        "winner": "AC Milan",
+        "score": "2–1",
+        "runner_up": "Liverpool",
+        "venue": "Olympic Stadium, Athens"
+      },
+      {
+        "season": "2005–06",
+        "winner": "Barcelona",
+        "score": "2–1",
+        "runner_up": "Arsenal",
+        "venue": "Stade de France, Paris"
+      },
+      {
+        "season": "2004–05",
+        "winner": "Liverpool",
+        "score": "3–3 (3–2 p)",
+        "runner_up": "AC Milan",
+        "venue": "Ataturk Olympic Stadium, Istanbul"
+      },
+      {
+        "season": "2003–04",
+        "winner": "Porto",
+        "score": "3–0",
+        "runner_up": "Monaco",
+        "venue": "Arena AufSchalke, Gelsenkirchen"
+      },
+      {
+        "season": "2002–03",
+        "winner": "AC Milan",
+        "score": "0–0 (3–2 p)",
+        "runner_up": "Juventus",
+        "venue": "Old Trafford, Manchester"
+      },
+      {
+        "season": "2001–02",
+        "winner": "Real Madrid",
+        "score": "2–1",
+        "runner_up": "Bayer Leverkusen",
+        "venue": "Hampden Park, Glasgow"
+      },
+      {
+        "season": "2000–01",
+        "winner": "Bayern Munich",
+        "score": "1–1 (5–4 p)",
+        "runner_up": "Valencia",
+        "venue": "San Siro, Milan"
+      },
+      {
+        "season": "1999–00",
+        "winner": "Real Madrid",
+        "score": "3–0",
+        "runner_up": "Valencia",
+        "venue": "Stade de France, Paris"
+      },
+      {
+        "season": "1998–99",
+        "winner": "Manchester United",
+        "score": "2–1",
+        "runner_up": "Bayern Munich",
+        "venue": "Camp Nou, Barcelona"
+      },
+      {
+        "season": "1997–98",
+        "winner": "Real Madrid",
+        "score": "1–0",
+        "runner_up": "Juventus",
+        "venue": "Amsterdam Arena, Amsterdam"
+      },
+      {
+        "season": "1996–97",
+        "winner": "Borussia Dortmund",
+        "score": "3–1",
+        "runner_up": "Juventus",
+        "venue": "Olympiastadion, Munich"
+      },
+      {
+        "season": "1995–96",
+        "winner": "Juventus",
+        "score": "1–1 (4–2 p)",
+        "runner_up": "Ajax",
+        "venue": "Stadio Olimpico, Rome"
+      },
+      {
+        "season": "1994–95",
+        "winner": "Ajax",
+        "score": "1–0",
+        "runner_up": "AC Milan",
+        "venue": "Ernst-Happel-Stadion, Vienna"
+      },
+      {
+        "season": "1993–94",
+        "winner": "AC Milan",
+        "score": "4–0",
+        "runner_up": "Barcelona",
+        "venue": "Olympic Stadium, Athens"
+      },
+      {
+        "season": "1992–93",
+        "winner": "Marseille",
+        "score": "1–0",
+        "runner_up": "AC Milan",
+        "venue": "Olympiastadion, Munich"
+      },
+      {
+        "season": "1991–92",
+        "winner": "Barcelona",
+        "score": "1–0 (a.e.t.)",
+        "runner_up": "Sampdoria",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "1990–91",
+        "winner": "Red Star Belgrade",
+        "score": "0–0 (5–3 p)",
+        "runner_up": "Marseille",
+        "venue": "Stadio San Nicola, Bari"
+      },
+      {
+        "season": "1989–90",
+        "winner": "AC Milan",
+        "score": "1–0",
+        "runner_up": "Benfica",
+        "venue": "Praterstadion, Vienna"
+      },
+      {
+        "season": "1988–89",
+        "winner": "AC Milan",
+        "score": "4–0",
+        "runner_up": "Steaua Bucuresti",
+        "venue": "Camp Nou, Barcelona"
+      },
+      {
+        "season": "1987–88",
+        "winner": "PSV Eindhoven",
+        "score": "0–0 (6–5 p)",
+        "runner_up": "Benfica",
+        "venue": "Neckarstadion, Stuttgart"
+      },
+      {
+        "season": "1986–87",
+        "winner": "Porto",
+        "score": "2–1",
+        "runner_up": "Bayern Munich",
+        "venue": "Praterstadion, Vienna"
+      },
+      {
+        "season": "1985–86",
+        "winner": "Steaua Bucuresti",
+        "score": "0–0 (2–0 p)",
+        "runner_up": "Barcelona",
+        "venue": "Ramon Sanchez Pizjuan, Seville"
+      },
+      {
+        "season": "1984–85",
+        "winner": "Juventus",
+        "score": "1–0",
+        "runner_up": "Liverpool",
+        "venue": "Heysel Stadium, Brussels"
+      },
+      {
+        "season": "1983–84",
+        "winner": "Liverpool",
+        "score": "1–1 (4–2 p)",
+        "runner_up": "Roma",
+        "venue": "Stadio Olimpico, Rome"
+      },
+      {
+        "season": "1982–83",
+        "winner": "Hamburger SV",
+        "score": "1–0",
+        "runner_up": "Juventus",
+        "venue": "Olympic Stadium, Athens"
+      },
+      {
+        "season": "1981–82",
+        "winner": "Aston Villa",
+        "score": "1–0",
+        "runner_up": "Bayern Munich",
+        "venue": "De Kuip, Rotterdam"
+      },
+      {
+        "season": "1980–81",
+        "winner": "Liverpool",
+        "score": "1–0",
+        "runner_up": "Real Madrid",
+        "venue": "Parc des Princes, Paris"
+      },
+      {
+        "season": "1979–80",
+        "winner": "Nottingham Forest",
+        "score": "1–0",
+        "runner_up": "Hamburger SV",
+        "venue": "Santiago Bernabeu, Madrid"
+      },
+      {
+        "season": "1978–79",
+        "winner": "Nottingham Forest",
+        "score": "1–0",
+        "runner_up": "Malmo FF",
+        "venue": "Olympiastadion, Munich"
+      },
+      {
+        "season": "1977–78",
+        "winner": "Liverpool",
+        "score": "1–0",
+        "runner_up": "Club Brugge",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "1976–77",
+        "winner": "Liverpool",
+        "score": "3–1",
+        "runner_up": "Borussia Monchengladbach",
+        "venue": "Stadio Olimpico, Rome"
+      },
+      {
+        "season": "1975–76",
+        "winner": "Bayern Munich",
+        "score": "1–0",
+        "runner_up": "Saint-Etienne",
+        "venue": "Hampden Park, Glasgow"
+      },
+      {
+        "season": "1974–75",
+        "winner": "Bayern Munich",
+        "score": "2–0",
+        "runner_up": "Leeds United",
+        "venue": "Parc des Princes, Paris"
+      },
+      {
+        "season": "1973–74",
+        "winner": "Bayern Munich",
+        "score": "4–0 (replay)",
+        "runner_up": "Atletico Madrid",
+        "venue": "Heysel Stadium, Brussels"
+      },
+      {
+        "season": "1972–73",
+        "winner": "Ajax",
+        "score": "1–0",
+        "runner_up": "Juventus",
+        "venue": "Red Star Stadium, Belgrade"
+      },
+      {
+        "season": "1971–72",
+        "winner": "Ajax",
+        "score": "2–0",
+        "runner_up": "Inter Milan",
+        "venue": "De Kuip, Rotterdam"
+      },
+      {
+        "season": "1970–71",
+        "winner": "Ajax",
+        "score": "2–0",
+        "runner_up": "Panathinaikos",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "1969–70",
+        "winner": "Feyenoord",
+        "score": "2–1 (a.e.t.)",
+        "runner_up": "Celtic",
+        "venue": "San Siro, Milan"
+      },
+      {
+        "season": "1968–69",
+        "winner": "AC Milan",
+        "score": "4–1",
+        "runner_up": "Ajax",
+        "venue": "Santiago Bernabeu, Madrid"
+      },
+      {
+        "season": "1967–68",
+        "winner": "Manchester United",
+        "score": "4–1 (a.e.t.)",
+        "runner_up": "Benfica",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "1966–67",
+        "winner": "Celtic",
+        "score": "2–1",
+        "runner_up": "Inter Milan",
+        "venue": "Estadio Nacional, Lisbon"
+      },
+      {
+        "season": "1965–66",
+        "winner": "Real Madrid",
+        "score": "2–1",
+        "runner_up": "Partizan",
+        "venue": "Heysel Stadium, Brussels"
+      },
+      {
+        "season": "1964–65",
+        "winner": "Inter Milan",
+        "score": "1–0",
+        "runner_up": "Benfica",
+        "venue": "San Siro, Milan"
+      },
+      {
+        "season": "1963–64",
+        "winner": "Inter Milan",
+        "score": "3–1",
+        "runner_up": "Real Madrid",
+        "venue": "Praterstadion, Vienna"
+      },
+      {
+        "season": "1962–63",
+        "winner": "AC Milan",
+        "score": "2–1",
+        "runner_up": "Benfica",
+        "venue": "Wembley Stadium, London"
+      },
+      {
+        "season": "1961–62",
+        "winner": "Benfica",
+        "score": "5–3",
+        "runner_up": "Real Madrid",
+        "venue": "Olympic Stadium, Amsterdam"
+      },
+      {
+        "season": "1960–61",
+        "winner": "Benfica",
+        "score": "3–2",
+        "runner_up": "Barcelona",
+        "venue": "Wankdorf Stadium, Bern"
+      },
+      {
+        "season": "1959–60",
+        "winner": "Real Madrid",
+        "score": "7–3",
+        "runner_up": "Eintracht Frankfurt",
+        "venue": "Hampden Park, Glasgow"
+      },
+      {
+        "season": "1958–59",
+        "winner": "Real Madrid",
+        "score": "2–0",
+        "runner_up": "Reims",
+        "venue": "Neckarstadion, Stuttgart"
+      },
+      {
+        "season": "1957–58",
+        "winner": "Real Madrid",
+        "score": "3–2 (a.e.t.)",
+        "runner_up": "AC Milan",
+        "venue": "Heysel Stadium, Brussels"
+      },
+      {
+        "season": "1956–57",
+        "winner": "Real Madrid",
+        "score": "2–0",
+        "runner_up": "Fiorentina",
+        "venue": "Santiago Bernabeu, Madrid"
+      },
+      {
+        "season": "1955–56",
+        "winner": "Real Madrid",
+        "score": "4–3",
+        "runner_up": "Reims",
+        "venue": "Parc des Princes, Paris"
+      }
+    ],
+    "live_standings": [
+      {
+        "rank": 1,
+        "team": "Real Madrid",
+        "played": 6,
+        "w": 6,
+        "d": 0,
+        "l": 0,
+        "gf": 22,
+        "ga": 10,
+        "gd": 12,
+        "pts": 18
+      },
+      {
+        "rank": 2,
+        "team": "Barcelona",
+        "played": 6,
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "gf": 20,
+        "ga": 8,
+        "gd": 12,
+        "pts": 15
+      },
+      {
+        "rank": 3,
+        "team": "Paris Saint-Germain",
+        "played": 6,
+        "w": 4,
+        "d": 2,
+        "l": 0,
+        "gf": 23,
+        "ga": 8,
+        "gd": 15,
+        "pts": 14
+      },
+      {
+        "rank": 4,
+        "team": "Como",
+        "played": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 20,
+        "ga": 6,
+        "gd": 14,
+        "pts": 13
+      },
+      {
+        "rank": 5,
+        "team": "Real Betis",
+        "played": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 10,
+        "ga": 6,
+        "gd": 4,
+        "pts": 13
+      },
+      {
+        "rank": 6,
+        "team": "Borussia Dortmund",
+        "played": 6,
+        "w": 4,
+        "d": 1,
+        "l": 1,
+        "gf": 10,
+        "ga": 7,
+        "gd": 3,
+        "pts": 13
+      },
+      {
+        "rank": 7,
+        "team": "Liverpool",
+        "played": 6,
+        "w": 4,
+        "d": 0,
+        "l": 2,
+        "gf": 18,
+        "ga": 12,
+        "gd": 6,
+        "pts": 12
+      },
+      {
+        "rank": 8,
+        "team": "Sporting CP",
+        "played": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 10,
+        "ga": 6,
+        "gd": 4,
+        "pts": 11
+      },
+      {
+        "rank": 9,
+        "team": "Arsenal",
+        "played": 6,
+        "w": 3,
+        "d": 2,
+        "l": 1,
+        "gf": 11,
+        "ga": 8,
+        "gd": 3,
+        "pts": 11
+      },
+      {
+        "rank": 10,
+        "team": "Aston Villa",
+        "played": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 13,
+        "ga": 8,
+        "gd": 5,
+        "pts": 10
+      },
+      {
+        "rank": 11,
+        "team": "Manchester City",
+        "played": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 15,
+        "ga": 11,
+        "gd": 4,
+        "pts": 10
+      },
+      {
+        "rank": 12,
+        "team": "Galatasaray",
+        "played": 6,
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "gf": 12,
+        "ga": 12,
+        "gd": 0,
+        "pts": 10
+      },
+      {
+        "rank": 13,
+        "team": "Internazionale",
+        "played": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 11,
+        "ga": 8,
+        "gd": 3,
+        "pts": 9
+      },
+      {
+        "rank": 14,
+        "team": "FC Porto",
+        "played": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 9,
+        "ga": 8,
+        "gd": 1,
+        "pts": 9
+      },
+      {
+        "rank": 15,
+        "team": "Club Brugge",
+        "played": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 12,
+        "ga": 12,
+        "gd": 0,
+        "pts": 9
+      },
+      {
+        "rank": 16,
+        "team": "Villarreal",
+        "played": 6,
+        "w": 3,
+        "d": 0,
+        "l": 3,
+        "gf": 13,
+        "ga": 16,
+        "gd": -3,
+        "pts": 9
+      },
+      {
+        "rank": 17,
+        "team": "Fenerbahce",
+        "played": 6,
+        "w": 2,
+        "d": 3,
+        "l": 1,
+        "gf": 9,
+        "ga": 13,
+        "gd": -4,
+        "pts": 9
+      },
+      {
+        "rank": 18,
+        "team": "Bayern Munich",
+        "played": 6,
+        "w": 2,
+        "d": 2,
+        "l": 2,
+        "gf": 16,
+        "ga": 12,
+        "gd": 4,
+        "pts": 8
+      },
+      {
+        "rank": 19,
+        "team": "Atlético Madrid",
+        "played": 6,
+        "w": 2,
+        "d": 2,
+        "l": 2,
+        "gf": 7,
+        "ga": 6,
+        "gd": 1,
+        "pts": 8
+      },
+      {
+        "rank": 20,
+        "team": "Manchester United",
+        "played": 6,
+        "w": 2,
+        "d": 2,
+        "l": 2,
+        "gf": 11,
+        "ga": 11,
+        "gd": 0,
+        "pts": 8
+      },
+      {
+        "rank": 21,
+        "team": "Shakhtar Donetsk",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 7,
+        "ga": 5,
+        "gd": 2,
+        "pts": 7
+      },
+      {
+        "rank": 22,
+        "team": "LASK Linz",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 12,
+        "ga": 12,
+        "gd": 0,
+        "pts": 7
+      },
+      {
+        "rank": 23,
+        "team": "VfB Stuttgart",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 7,
+        "ga": 7,
+        "gd": 0,
+        "pts": 7
+      },
+      {
+        "rank": 24,
+        "team": "Viking FK",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 12,
+        "ga": 14,
+        "gd": -2,
+        "pts": 7
+      },
+      {
+        "rank": 25,
+        "team": "Napoli",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 10,
+        "ga": 14,
+        "gd": -4,
+        "pts": 7
+      },
+      {
+        "rank": 26,
+        "team": "RB Leipzig",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 9,
+        "ga": 13,
+        "gd": -4,
+        "pts": 7
+      },
+      {
+        "rank": 27,
+        "team": "Lille",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 7,
+        "ga": 11,
+        "gd": -4,
+        "pts": 7
+      },
+      {
+        "rank": 28,
+        "team": "Bodo/Glimt",
+        "played": 6,
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "gf": 5,
+        "ga": 13,
+        "gd": -8,
+        "pts": 7
+      },
+      {
+        "rank": 29,
+        "team": "AS Roma",
+        "played": 6,
+        "w": 1,
+        "d": 3,
+        "l": 2,
+        "gf": 12,
+        "ga": 10,
+        "gd": 2,
+        "pts": 6
+      },
+      {
+        "rank": 30,
+        "team": "Lens",
+        "played": 6,
+        "w": 2,
+        "d": 0,
+        "l": 4,
+        "gf": 9,
+        "ga": 19,
+        "gd": -10,
+        "pts": 6
+      },
+      {
+        "rank": 31,
+        "team": "PSV Eindhoven",
+        "played": 6,
+        "w": 1,
+        "d": 2,
+        "l": 3,
+        "gf": 5,
+        "ga": 10,
+        "gd": -5,
+        "pts": 5
+      },
+      {
+        "rank": 32,
+        "team": "Slavia Prague",
+        "played": 6,
+        "w": 1,
+        "d": 1,
+        "l": 4,
+        "gf": 10,
+        "ga": 13,
+        "gd": -3,
+        "pts": 4
+      },
+      {
+        "rank": 33,
+        "team": "AEK Athens",
+        "played": 6,
+        "w": 1,
+        "d": 1,
+        "l": 4,
+        "gf": 8,
+        "ga": 15,
+        "gd": -7,
+        "pts": 4
+      },
+      {
+        "rank": 34,
+        "team": "Feyenoord Rotterdam",
+        "played": 6,
+        "w": 1,
+        "d": 0,
+        "l": 5,
+        "gf": 6,
+        "ga": 15,
+        "gd": -9,
+        "pts": 3
+      },
+      {
+        "rank": 35,
+        "team": "Sabah FK",
+        "played": 6,
+        "w": 1,
+        "d": 0,
+        "l": 5,
+        "gf": 7,
+        "ga": 18,
+        "gd": -11,
+        "pts": 3
+      },
+      {
+        "rank": 36,
+        "team": "Slovan Bratislava",
+        "played": 6,
+        "w": 0,
+        "d": 0,
+        "l": 6,
+        "gf": 1,
+        "ga": 22,
+        "gd": -21,
+        "pts": 0
+      }
+    ],
+    "recent_matches": [
+      {
+        "date": "2026-12-09",
+        "home": "Stuttgart",
+        "away": "Lille",
+        "hg": 0,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-09",
+        "home": "PSV Eindhoven",
+        "away": "Atletico Madrid",
+        "hg": 1,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-09",
+        "home": "Arsenal",
+        "away": "Real Madrid",
+        "hg": 2,
+        "ag": 4
+      },
+      {
+        "date": "2026-12-09",
+        "home": "Borussia Dortmund",
+        "away": "Inter Milan",
+        "hg": 2,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-09",
+        "home": "Liverpool",
+        "away": "FC Porto",
+        "hg": 1,
+        "ag": 2
+      },
+      {
+        "date": "2026-12-09",
+        "home": "Lens",
+        "away": "Bodo Glimt",
+        "hg": 4,
+        "ag": 0
+      },
+      {
+        "date": "2026-12-09",
+        "home": "LASK Linz",
+        "away": "Fenerbahçe SK",
+        "hg": 2,
+        "ag": 2
+      },
+      {
+        "date": "2026-12-09",
+        "home": "Slovan Bratislava",
+        "away": "Shakhtar Donetsk",
+        "hg": 0,
+        "ag": 3
+      },
+      {
+        "date": "2026-12-09",
+        "home": "Real Betis",
+        "away": "Como",
+        "hg": 0,
+        "ag": 0
+      },
+      {
+        "date": "2026-12-08",
+        "home": "Bayern Munich",
+        "away": "Slavia Praha",
+        "hg": 3,
+        "ag": 5
+      },
+      {
+        "date": "2026-12-08",
+        "home": "FC Barcelona",
+        "away": "Manchester City",
+        "hg": 2,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-08",
+        "home": "Aston Villa",
+        "away": "PSG",
+        "hg": 1,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-08",
+        "home": "Napoli",
+        "away": "Club Brugge",
+        "hg": 2,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-08",
+        "home": "Manchester United",
+        "away": "RB Leipzig",
+        "hg": 1,
+        "ag": 1
+      },
+      {
+        "date": "2026-12-08",
+        "home": "AS Roma",
+        "away": "Sporting CP",
+        "hg": 0,
+        "ag": 0
+      }
+    ]
+  },
+  "world_cup": {
+    "n_editions": 23,
+    "latest_year": 2026,
+    "all_time_nations": [
+      {
+        "nation": "Brazil",
+        "titles": 5,
+        "runners_up": 2,
+        "years": [
+          1958,
+          1962,
+          1970,
+          1994,
+          2002
+        ]
+      },
+      {
+        "nation": "Germany",
+        "titles": 4,
+        "runners_up": 4,
+        "years": [
+          1954,
+          1974,
+          1990,
+          2014
+        ]
+      },
+      {
+        "nation": "Italy",
+        "titles": 4,
+        "runners_up": 2,
+        "years": [
+          1934,
+          1938,
+          1982,
+          2006
+        ]
+      },
+      {
+        "nation": "Argentina",
+        "titles": 3,
+        "runners_up": 4,
+        "years": [
+          1978,
+          1986,
+          2022
+        ]
+      },
+      {
+        "nation": "France",
+        "titles": 2,
+        "runners_up": 2,
+        "years": [
+          1998,
+          2018
+        ]
+      },
+      {
+        "nation": "Spain",
+        "titles": 2,
+        "runners_up": 0,
+        "years": [
+          2010,
+          2026
+        ]
+      },
+      {
+        "nation": "Uruguay",
+        "titles": 2,
+        "runners_up": 0,
+        "years": [
+          1930,
+          1950
+        ]
+      },
+      {
+        "nation": "England",
+        "titles": 1,
+        "runners_up": 0,
+        "years": [
+          1966
+        ]
+      }
+    ],
+    "tournaments": [
+      {
+        "year": 2026,
+        "host": "Canada / Mexico / United States",
+        "winner": "Spain",
+        "score": "1–0 (a.e.t.)",
+        "runner_up": "Argentina",
+        "third_place": "England"
+      },
+      {
+        "year": 2022,
+        "host": "Qatar",
+        "winner": "Argentina",
+        "score": "Argentina",
+        "runner_up": "France",
+        "third_place": "Croatia"
+      },
+      {
+        "year": 2018,
+        "host": "Russia",
+        "winner": "France",
+        "score": "France",
+        "runner_up": "Croatia",
+        "third_place": "Belgium"
+      },
+      {
+        "year": 2014,
+        "host": "Brazil",
+        "winner": "Germany",
+        "score": "Germany",
+        "runner_up": "Argentina",
+        "third_place": "Netherlands"
+      },
+      {
+        "year": 2010,
+        "host": "South Africa",
+        "winner": "Spain",
+        "score": "Spain",
+        "runner_up": "Netherlands",
+        "third_place": "Germany"
+      },
+      {
+        "year": 2006,
+        "host": "Germany",
+        "winner": "Italy",
+        "score": "Italy",
+        "runner_up": "France",
+        "third_place": "Germany"
+      },
+      {
+        "year": 2002,
+        "host": "South Korea Japan",
+        "winner": "Brazil",
+        "score": "Brazil",
+        "runner_up": "Germany",
+        "third_place": "Turkey"
+      },
+      {
+        "year": 1998,
+        "host": "France",
+        "winner": "France",
+        "score": "France",
+        "runner_up": "Brazil",
+        "third_place": "Croatia"
+      },
+      {
+        "year": 1994,
+        "host": "United States",
+        "winner": "Brazil",
+        "score": "Brazil",
+        "runner_up": "Italy",
+        "third_place": "Sweden"
+      },
+      {
+        "year": 1990,
+        "host": "Italy",
+        "winner": "West Germany",
+        "score": "West Germany",
+        "runner_up": "Argentina",
+        "third_place": "Italy"
+      },
+      {
+        "year": 1986,
+        "host": "Mexico",
+        "winner": "Argentina",
+        "score": "Argentina",
+        "runner_up": "West Germany",
+        "third_place": "France"
+      },
+      {
+        "year": 1982,
+        "host": "Spain",
+        "winner": "Italy",
+        "score": "Italy",
+        "runner_up": "West Germany",
+        "third_place": "Poland"
+      },
+      {
+        "year": 1978,
+        "host": "Argentina",
+        "winner": "Argentina",
+        "score": "Argentina",
+        "runner_up": "Netherlands",
+        "third_place": "Brazil"
+      },
+      {
+        "year": 1974,
+        "host": "West Germany",
+        "winner": "West Germany",
+        "score": "West Germany",
+        "runner_up": "Netherlands",
+        "third_place": "Poland"
+      },
+      {
+        "year": 1970,
+        "host": "Mexico",
+        "winner": "Brazil",
+        "score": "Brazil",
+        "runner_up": "Italy",
+        "third_place": "West Germany"
+      },
+      {
+        "year": 1966,
+        "host": "England",
+        "winner": "England",
+        "score": "England",
+        "runner_up": "West Germany",
+        "third_place": "Portugal"
+      },
+      {
+        "year": 1962,
+        "host": "Chile",
+        "winner": "Brazil",
+        "score": "Brazil",
+        "runner_up": "Czechoslovakia",
+        "third_place": "Chile"
+      },
+      {
+        "year": 1958,
+        "host": "Sweden",
+        "winner": "Brazil",
+        "score": "Brazil",
+        "runner_up": "Sweden",
+        "third_place": "France"
+      },
+      {
+        "year": 1954,
+        "host": "Switzerland",
+        "winner": "West Germany",
+        "score": "West Germany",
+        "runner_up": "Hungary",
+        "third_place": "Austria"
+      },
+      {
+        "year": 1950,
+        "host": "Brazil",
+        "winner": "Uruguay",
+        "score": "Uruguay",
+        "runner_up": "Brazil",
+        "third_place": "Sweden"
+      },
+      {
+        "year": 1938,
+        "host": "France",
+        "winner": "Italy",
+        "score": "Italy",
+        "runner_up": "Hungary",
+        "third_place": "Brazil"
+      },
+      {
+        "year": 1934,
+        "host": "Italy",
+        "winner": "Italy",
+        "score": "Italy",
+        "runner_up": "Czechoslovakia",
+        "third_place": "Germany"
+      },
+      {
+        "year": 1930,
+        "host": "Uruguay",
+        "winner": "Uruguay",
+        "score": "Uruguay",
+        "runner_up": "Argentina",
+        "third_place": "United States"
+      }
+    ]
+  },
+  "continental_cups": [
+    {
+      "name": "CAF Champions League",
+      "confederation": "CAF (Africa)",
+      "top_clubs": [
+        {
+          "club": "Al Ahly",
+          "titles": 12,
+          "runners_up": 5
+        },
+        {
+          "club": "Zamalek",
+          "titles": 5,
+          "runners_up": 3
+        },
+        {
+          "club": "TP Mazembe",
+          "titles": 5,
+          "runners_up": 2
+        },
+        {
+          "club": "Esperance de Tunis",
+          "titles": 4,
+          "runners_up": 5
+        },
+        {
+          "club": "Wydad AC",
+          "titles": 3,
+          "runners_up": 3
+        },
+        {
+          "club": "Raja CA",
+          "titles": 3,
+          "runners_up": 1
+        },
+        {
+          "club": "Canon Yaounde",
+          "titles": 3,
+          "runners_up": 0
+        },
+        {
+          "club": "Hafia FC",
+          "titles": 3,
+          "runners_up": 2
+        },
+        {
+          "club": "Mamelodi Sundowns",
+          "titles": 2,
+          "runners_up": 2
+        },
+        {
+          "club": "Pyramids FC",
+          "titles": 1,
+          "runners_up": 0
+        }
+      ]
+    },
+    {
+      "name": "AFC Champions League Elite",
+      "confederation": "AFC (Asia)",
+      "top_clubs": [
+        {
+          "club": "Al Hilal",
+          "titles": 4,
+          "runners_up": 5
+        },
+        {
+          "club": "Pohang Steelers",
+          "titles": 3,
+          "runners_up": 1
+        },
+        {
+          "club": "Urawa Red Diamonds",
+          "titles": 3,
+          "runners_up": 1
+        },
+        {
+          "club": "Al-Ahli Saudi FC",
+          "titles": 2,
+          "runners_up": 2
+        },
+        {
+          "club": "Al Ittihad",
+          "titles": 2,
+          "runners_up": 1
+        },
+        {
+          "club": "Jeonbuk Hyundai Motors",
+          "titles": 2,
+          "runners_up": 1
+        },
+        {
+          "club": "Al Ain",
+          "titles": 2,
+          "runners_up": 2
+        },
+        {
+          "club": "Esteghlal",
+          "titles": 2,
+          "runners_up": 2
+        },
+        {
+          "club": "Suwon Samsung Bluewings",
+          "titles": 2,
+          "runners_up": 0
+        },
+        {
+          "club": "Guangzhou FC",
+          "titles": 2,
+          "runners_up": 0
+        }
+      ]
+    },
+    {
+      "name": "CONMEBOL Copa Libertadores",
+      "confederation": "CONMEBOL (South America)",
+      "top_clubs": [
+        {
+          "club": "Independiente",
+          "titles": 7,
+          "runners_up": 0
+        },
+        {
+          "club": "Boca Juniors",
+          "titles": 6,
+          "runners_up": 6
+        },
+        {
+          "club": "Penarol",
+          "titles": 5,
+          "runners_up": 5
+        },
+        {
+          "club": "River Plate",
+          "titles": 4,
+          "runners_up": 3
+        },
+        {
+          "club": "Palmeiras",
+          "titles": 4,
+          "runners_up": 3
+        },
+        {
+          "club": "Estudiantes",
+          "titles": 4,
+          "runners_up": 2
+        },
+        {
+          "club": "Flamengo",
+          "titles": 4,
+          "runners_up": 1
+        },
+        {
+          "club": "Santos",
+          "titles": 3,
+          "runners_up": 2
+        },
+        {
+          "club": "Sao Paulo",
+          "titles": 3,
+          "runners_up": 3
+        },
+        {
+          "club": "Gremio",
+          "titles": 3,
+          "runners_up": 2
+        }
+      ]
+    }
+  ],
+  "top_scorers_2026_27": {
+    "E0": {
+      "league_code": "E0",
+      "league": "Premier League",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Erling Haaland",
+          "club": "Manchester City",
+          "goals": "16",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Nicolas Jackson",
+          "club": "Aston Villa",
+          "goals": "10",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Dominic Calvert-Lewin",
+          "club": "Leeds United",
+          "goals": "10",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Alysson",
+          "club": "Aston Villa",
+          "goals": "8",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "João Pedro",
+          "club": "Chelsea",
+          "goals": "8",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Harvey Barnes",
+          "club": "Newcastle United",
+          "goals": "8",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Alexander Isak",
+          "club": "Liverpool",
+          "goals": "7",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Thierno Barry",
+          "club": "Everton",
+          "goals": "7",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Bruno Fernandes",
+          "club": "Manchester United",
+          "goals": "7",
+          "league_code": "E0",
+          "league": "Premier League"
+        },
+        {
+          "player": "Oliver McBurnie",
+          "club": "Hull City",
+          "goals": "7",
+          "league_code": "E0",
+          "league": "Premier League"
+        }
+      ]
+    },
+    "SP1": {
+      "league_code": "SP1",
+      "league": "La Liga",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Raphinha",
+          "club": "FC Barcelona",
+          "goals": "24",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Kylian Mbappe",
+          "club": "Real Madrid",
+          "goals": "17",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Yassir Zabiri",
+          "club": "Racing Santander",
+          "goals": "13",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Lamine Yamal",
+          "club": "FC Barcelona",
+          "goals": "12",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Fermín López",
+          "club": "FC Barcelona",
+          "goals": "10",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Ante Budimir",
+          "club": "Osasuna",
+          "goals": "10",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Adrián Niño",
+          "club": "Malaga",
+          "goals": "9",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Roberto Fernández",
+          "club": "Espanyol",
+          "goals": "9",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Georges Mikautadze",
+          "club": "Villarreal",
+          "goals": "8",
+          "league_code": "SP1",
+          "league": "La Liga"
+        },
+        {
+          "player": "Lucas Boyé",
+          "club": "Alaves",
+          "goals": "8",
+          "league_code": "SP1",
+          "league": "La Liga"
+        }
+      ]
+    },
+    "I1": {
+      "league_code": "I1",
+      "league": "Serie A",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Donyell Malen",
+          "club": "AS Roma",
+          "goals": "14",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Gustavo Varela",
+          "club": "Monza",
+          "goals": "13",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Nikola Krstovic",
+          "club": "Atalanta",
+          "goals": "11",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Marcus Thuram",
+          "club": "Inter Milan",
+          "goals": "10",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Pio Esposito",
+          "club": "Inter Milan",
+          "goals": "9",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Antonio Raimondo",
+          "club": "Frosinone",
+          "goals": "9",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Anastasios Douvikas",
+          "club": "Como",
+          "goals": "7",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Christian Pulisic",
+          "club": "AC Milan",
+          "goals": "7",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Lautaro Martinez",
+          "club": "Inter Milan",
+          "goals": "7",
+          "league_code": "I1",
+          "league": "Serie A"
+        },
+        {
+          "player": "Mateo Pellegrino",
+          "club": "Fiorentina",
+          "goals": "7",
+          "league_code": "I1",
+          "league": "Serie A"
+        }
+      ]
+    },
+    "D1": {
+      "league_code": "D1",
+      "league": "Bundesliga",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Patrik Schick",
+          "club": "Bayer Leverkusen",
+          "goals": "14",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Niclas Füllkrug",
+          "club": "Werder Bremen",
+          "goals": "11",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Phillip Tietz",
+          "club": "Mainz 05",
+          "goals": "9",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Igor Matanovic",
+          "club": "Freiburg",
+          "goals": "8",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Younes Ebnoutalib",
+          "club": "Eintracht Frankfurt",
+          "goals": "8",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Christopher Nkunku",
+          "club": "RB Leipzig",
+          "goals": "8",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Michael Gregoritsch",
+          "club": "FC Augsburg",
+          "goals": "8",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Felix Nmecha",
+          "club": "Borussia Dortmund",
+          "goals": "7",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Michael Olise",
+          "club": "Bayern Munich",
+          "goals": "7",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        },
+        {
+          "player": "Yuito Suzuki",
+          "club": "Freiburg",
+          "goals": "7",
+          "league_code": "D1",
+          "league": "Bundesliga"
+        }
+      ]
+    },
+    "F1": {
+      "league_code": "F1",
+      "league": "Ligue 1",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Esteban Lepaul",
+          "club": "Rennes",
+          "goals": "12",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Amine Gouiri",
+          "club": "Olympique de Marseille",
+          "goals": "11",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Elye Wahi",
+          "club": "OGC Nice",
+          "goals": "9",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Lassine Sinayoko",
+          "club": "Paris FC",
+          "goals": "9",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Cameron Archer",
+          "club": "Auxerre",
+          "goals": "7",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Boulaye Dia",
+          "club": "Rennes",
+          "goals": "7",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Abdallah Sima",
+          "club": "Lens",
+          "goals": "6",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Ferran Torres",
+          "club": "PSG",
+          "goals": "6",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Josh Maja",
+          "club": "Le Havre",
+          "goals": "6",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        },
+        {
+          "player": "Louis Mafouta",
+          "club": "Le Mans",
+          "goals": "6",
+          "league_code": "F1",
+          "league": "Ligue 1"
+        }
+      ]
+    },
+    "UCL": {
+      "league_code": "UCL",
+      "league": "UEFA Champions League",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Kylian Mbappe",
+          "club": "Real Madrid",
+          "goals": "8",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Anastasios Douvikas",
+          "club": "Como",
+          "goals": "6",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Erling Haaland",
+          "club": "Manchester City",
+          "goals": "6",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Nicolò Tresoldi",
+          "club": "Club Brugge",
+          "goals": "6",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Luis Suarez",
+          "club": "Sporting CP",
+          "goals": "6",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Raphinha",
+          "club": "FC Barcelona",
+          "goals": "5",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Serhou Guirassy",
+          "club": "Borussia Dortmund",
+          "goals": "5",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Donyell Malen",
+          "club": "AS Roma",
+          "goals": "5",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Aleksey Batrakov",
+          "club": "Galatasaray",
+          "goals": "4",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        },
+        {
+          "player": "Ermedin Demirovic",
+          "club": "Stuttgart",
+          "goals": "4",
+          "league_code": "UCL",
+          "league": "UEFA Champions League"
+        }
+      ]
+    },
+    "EGY": {
+      "league_code": "EGY",
+      "league": "Egyptian Premier League",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Mahmoud Mamdouh",
+          "club": "Modern Sport FC",
+          "goals": "9",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Ahmed Yasser Rayan",
+          "club": "National Bank Of Egypt",
+          "goals": "6",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Salah Mohsen",
+          "club": "Al Masry",
+          "goals": "6",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Achraf Bencharki",
+          "club": "Al Ahly SC",
+          "goals": "5",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Hossam Ghanem",
+          "club": "ENPPI",
+          "goals": "4",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Hossam Hassan",
+          "club": "Al Ittehad",
+          "goals": "4",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Idrissa Thiam",
+          "club": "Al Mokawloon Al Arab",
+          "goals": "4",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Mawuli Wayo",
+          "club": "El Qanah FC",
+          "goals": "4",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Mostafa Ziko",
+          "club": "Pyramids",
+          "goals": "4",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        },
+        {
+          "player": "Ahmed Sayed Zizo",
+          "club": "Al Ahly SC",
+          "goals": "4",
+          "league_code": "EGY",
+          "league": "Egyptian Premier League"
+        }
+      ]
+    },
+    "SAU": {
+      "league_code": "SAU",
+      "league": "Saudi Pro League",
+      "source": "365Scores Live API",
+      "leaders": [
+        {
+          "player": "Ivan Toney",
+          "club": "Al Ahli Jeddah",
+          "goals": "19",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Youssef En-Nesyri",
+          "club": "Ittihad Jeddah",
+          "goals": "13",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Cristiano Ronaldo",
+          "club": "Al Nassr FC Riyadh",
+          "goals": "12",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Ollie Watkins",
+          "club": "Al Hilal Riyadh",
+          "goals": "11",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Julien Domingues",
+          "club": "Al-Kholood",
+          "goals": "10",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Alexandre Mendy",
+          "club": "Al Faysaly",
+          "goals": "9",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Gabriel Martinelli",
+          "club": "Al Hilal Riyadh",
+          "goals": "9",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Julian Quinones",
+          "club": "Qadisiya",
+          "goals": "9",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Mateo Retegui",
+          "club": "Qadisiya",
+          "goals": "9",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        },
+        {
+          "player": "Yannick Carrasco",
+          "club": "Al Shabab Riyadh",
+          "goals": "9",
+          "league_code": "SAU",
+          "league": "Saudi Pro League"
+        }
+      ]
+    }
+  },
+  "fifa_world_ranking": [
+    {
+      "fifa_rank": 1,
+      "nation": "Spain",
+      "fifa_points": 2004.48
+    },
+    {
+      "fifa_rank": 2,
+      "nation": "Argentina",
+      "fifa_points": 1966.13
+    },
+    {
+      "fifa_rank": 3,
+      "nation": "France",
+      "fifa_points": 1950.82
+    },
+    {
+      "fifa_rank": 4,
+      "nation": "England",
+      "fifa_points": 1938.9
+    },
+    {
+      "fifa_rank": 5,
+      "nation": "Portugal",
+      "fifa_points": 1801.28
+    },
+    {
+      "fifa_rank": 6,
+      "nation": "Brazil",
+      "fifa_points": 1800.91
+    },
+    {
+      "fifa_rank": 7,
+      "nation": "Morocco",
+      "fifa_points": 1791.35
+    },
+    {
+      "fifa_rank": 8,
+      "nation": "Belgium",
+      "fifa_points": 1790.37
+    },
+    {
+      "fifa_rank": 9,
+      "nation": "Netherlands",
+      "fifa_points": 1756.4
+    },
+    {
+      "fifa_rank": 10,
+      "nation": "Colombia",
+      "fifa_points": 1738.1
+    },
+    {
+      "fifa_rank": 11,
+      "nation": "Germany",
+      "fifa_points": 1730.22
+    },
+    {
+      "fifa_rank": 12,
+      "nation": "Switzerland",
+      "fifa_points": 1726.15
+    },
+    {
+      "fifa_rank": 13,
+      "nation": "Mexico",
+      "fifa_points": 1723.64
+    },
+    {
+      "fifa_rank": 14,
+      "nation": "Italy",
+      "fifa_points": 1717.2
+    },
+    {
+      "fifa_rank": 15,
+      "nation": "Croatia",
+      "fifa_points": 1714.0
+    },
+    {
+      "fifa_rank": 16,
+      "nation": "United States",
+      "fifa_points": 1714.0
+    },
+    {
+      "fifa_rank": 17,
+      "nation": "Japan",
+      "fifa_points": 1685.0
+    },
+    {
+      "fifa_rank": 18,
+      "nation": "Senegal",
+      "fifa_points": 1655.0
+    },
+    {
+      "fifa_rank": 19,
+      "nation": "Norway",
+      "fifa_points": 1651.0
+    },
+    {
+      "fifa_rank": 20,
+      "nation": "Uruguay",
+      "fifa_points": 1644.0
+    },
+    {
+      "fifa_rank": 21,
+      "nation": "Denmark",
+      "fifa_points": 1622.0
+    },
+    {
+      "fifa_rank": 22,
+      "nation": "South Korea",
+      "fifa_points": 1605.0
+    },
+    {
+      "fifa_rank": 23,
+      "nation": "Iran",
+      "fifa_points": 1598.0
+    },
+    {
+      "fifa_rank": 24,
+      "nation": "Ecuador",
+      "fifa_points": 1593.0
+    },
+    {
+      "fifa_rank": 25,
+      "nation": "Canada",
+      "fifa_points": 1586.0
+    },
+    {
+      "fifa_rank": 26,
+      "nation": "Egypt",
+      "fifa_points": 1580.49
+    },
+    {
+      "fifa_rank": 27,
+      "nation": "Australia",
+      "fifa_points": 1576.9
+    },
+    {
+      "fifa_rank": 28,
+      "nation": "Ivory Coast",
+      "fifa_points": 1566.0
+    },
+    {
+      "fifa_rank": 29,
+      "nation": "Nigeria",
+      "fifa_points": 1564.0
+    },
+    {
+      "fifa_rank": 30,
+      "nation": "Austria",
+      "fifa_points": 1559.0
+    }
+  ]
+}

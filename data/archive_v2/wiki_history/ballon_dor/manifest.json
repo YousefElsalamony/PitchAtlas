@@ -1,0 +1,50 @@
+[
+  {
+    "table": 2,
+    "rows": 283,
+    "cols": [
+      "Year_Ballon d'Or (1956\u20132009)",
+      "Rank_Ballon d'Or (1956\u20132009)",
+      "Player_Ballon d'Or (1956\u20132009)",
+      "Team_Ballon d'Or (1956\u20132009)",
+      "Points_Ballon d'Or (1956\u20132009)"
+    ]
+  },
+  {
+    "table": 3,
+    "rows": 48,
+    "cols": [
+      "Player",
+      "Winner",
+      "Second place",
+      "Third place"
+    ]
+  },
+  {
+    "table": 4,
+    "rows": 20,
+    "cols": [
+      "Country",
+      "Players",
+      "Wins"
+    ]
+  },
+  {
+    "table": 5,
+    "rows": 22,
+    "cols": [
+      "Club",
+      "Players",
+      "Wins"
+    ]
+  },
+  {
+    "table": 8,
+    "rows": 12,
+    "cols": [
+      "Year",
+      "Original winner",
+      "Alternative"
+    ]
+  }
+]

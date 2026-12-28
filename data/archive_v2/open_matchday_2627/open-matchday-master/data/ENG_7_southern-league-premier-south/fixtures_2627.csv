@@ -1,0 +1,121 @@
+gw,date,time,home,away
+25,2026-12-28,16:00,Chichester,Gosport
+25,2026-12-28,16:00,Uxbridge,Chertsey
+26,2027-01-02,16:00,Bath,Frome
+26,2027-01-02,16:00,Bracknell,Basingstoke
+26,2027-01-02,16:00,Chertsey,Hanworth
+26,2027-01-02,16:00,Chippenham,Malvern Town
+26,2027-01-02,16:00,Evesham,Gloucester
+26,2027-01-02,16:00,Gosport,Sholing
+26,2027-01-02,16:00,Hanwell Town,Berkhamsted
+26,2027-01-02,16:00,Havant & W,Chichester
+26,2027-01-02,16:00,Poole,Plymouth Parkway
+26,2027-01-02,16:00,Taunton,Yate Town
+26,2027-01-02,16:00,Wimborne,Uxbridge
+27,2027-01-09,16:00,Berkhamsted,Bath
+27,2027-01-09,16:00,Chichester,Malvern Town
+27,2027-01-09,16:00,Chippenham,Basingstoke
+27,2027-01-09,16:00,Gosport,Evesham
+27,2027-01-09,16:00,Hanworth,Frome
+27,2027-01-09,16:00,Plymouth Parkway,Hanwell Town
+27,2027-01-09,16:00,Sholing,Gloucester
+27,2027-01-09,16:00,Taunton,Poole
+27,2027-01-09,16:00,Uxbridge,Bracknell
+27,2027-01-09,16:00,Wimborne,Chertsey
+27,2027-01-09,16:00,Yate Town,Havant & W
+18,2027-01-12,20:45,Hanworth,Berkhamsted
+28,2027-01-15,20:45,Havant & W,Gosport
+28,2027-01-16,16:00,Basingstoke,Chichester
+28,2027-01-16,16:00,Bath,Wimborne
+28,2027-01-16,16:00,Bracknell,Chippenham
+28,2027-01-16,16:00,Chertsey,Taunton
+28,2027-01-16,16:00,Evesham,Sholing
+28,2027-01-16,16:00,Frome,Berkhamsted
+28,2027-01-16,16:00,Gloucester,Uxbridge
+28,2027-01-16,16:00,Hanwell Town,Yate Town
+28,2027-01-16,16:00,Malvern Town,Plymouth Parkway
+28,2027-01-16,16:00,Poole,Hanworth
+13,2027-01-19,20:45,Hanwell Town,Wimborne
+17,2027-01-19,20:45,Plymouth Parkway,Chertsey
+29,2027-01-22,20:45,Frome,Chippenham
+29,2027-01-23,16:00,Basingstoke,Havant & W
+29,2027-01-23,16:00,Bath,Evesham
+29,2027-01-23,16:00,Chertsey,Hanwell Town
+29,2027-01-23,16:00,Chichester,Sholing
+29,2027-01-23,16:00,Hanworth,Bracknell
+29,2027-01-23,16:00,Poole,Gosport
+29,2027-01-23,16:00,Taunton,Gloucester
+29,2027-01-23,16:00,Uxbridge,Berkhamsted
+29,2027-01-23,16:00,Wimborne,Plymouth Parkway
+29,2027-01-23,16:00,Yate Town,Malvern Town
+18,2027-01-26,20:30,Wimborne,Poole
+10,2027-01-26,20:45,Berkhamsted,Gosport
+19,2027-01-26,20:45,Bracknell,Uxbridge
+17,2027-01-26,20:45,Taunton,Sholing
+30,2027-01-30,16:00,Berkhamsted,Yate Town
+30,2027-01-30,16:00,Bracknell,Poole
+30,2027-01-30,16:00,Chippenham,Chertsey
+30,2027-01-30,16:00,Evesham,Uxbridge
+30,2027-01-30,16:00,Gloucester,Hanworth
+30,2027-01-30,16:00,Gosport,Bath
+30,2027-01-30,16:00,Hanwell Town,Taunton
+30,2027-01-30,16:00,Havant & W,Wimborne
+30,2027-01-30,16:00,Malvern Town,Basingstoke
+30,2027-01-30,16:00,Plymouth Parkway,Chichester
+30,2027-01-30,16:00,Sholing,Frome
+10,2027-02-02,20:45,Taunton,Wimborne
+31,2027-02-06,16:00,Basingstoke,Berkhamsted
+31,2027-02-06,16:00,Bath,Gloucester
+31,2027-02-06,16:00,Chertsey,Gosport
+31,2027-02-06,16:00,Chichester,Bracknell
+31,2027-02-06,16:00,Frome,Malvern Town
+31,2027-02-06,16:00,Hanworth,Havant & W
+31,2027-02-06,16:00,Poole,Chippenham
+31,2027-02-06,16:00,Taunton,Evesham
+31,2027-02-06,16:00,Uxbridge,Sholing
+31,2027-02-06,16:00,Wimborne,Hanwell Town
+31,2027-02-06,16:00,Yate Town,Plymouth Parkway
+32,2027-02-13,16:00,Berkhamsted,Chichester
+32,2027-02-13,16:00,Bracknell,Taunton
+32,2027-02-13,16:00,Chippenham,Hanworth
+32,2027-02-13,16:00,Evesham,Chertsey
+32,2027-02-13,16:00,Gloucester,Frome
+32,2027-02-13,16:00,Gosport,Wimborne
+32,2027-02-13,16:00,Hanwell Town,Poole
+32,2027-02-13,16:00,Havant & W,Bath
+32,2027-02-13,16:00,Malvern Town,Uxbridge
+32,2027-02-13,16:00,Plymouth Parkway,Basingstoke
+32,2027-02-13,16:00,Sholing,Yate Town
+33,2027-02-19,20:45,Gloucester,Yate Town
+33,2027-02-20,16:00,Bath,Chichester
+33,2027-02-20,16:00,Chertsey,Plymouth Parkway
+33,2027-02-20,16:00,Evesham,Hanwell Town
+33,2027-02-20,16:00,Frome,Bracknell
+33,2027-02-20,16:00,Gosport,Chippenham
+33,2027-02-20,16:00,Hanworth,Basingstoke
+33,2027-02-20,16:00,Havant & W,Malvern Town
+33,2027-02-20,16:00,Sholing,Taunton
+33,2027-02-20,16:00,Uxbridge,Poole
+33,2027-02-20,16:00,Wimborne,Berkhamsted
+34,2027-02-27,16:00,Basingstoke,Chertsey
+34,2027-02-27,16:00,Berkhamsted,Gloucester
+34,2027-02-27,16:00,Bracknell,Evesham
+34,2027-02-27,16:00,Chichester,Frome
+34,2027-02-27,16:00,Chippenham,Wimborne
+34,2027-02-27,16:00,Hanwell Town,Gosport
+34,2027-02-27,16:00,Malvern Town,Sholing
+34,2027-02-27,16:00,Plymouth Parkway,Hanworth
+34,2027-02-27,16:00,Poole,Bath
+34,2027-02-27,16:00,Taunton,Havant & W
+34,2027-02-27,16:00,Yate Town,Uxbridge
+35,2027-03-06,16:00,Bath,Sholing
+35,2027-03-06,16:00,Bracknell,Plymouth Parkway
+35,2027-03-06,16:00,Chertsey,Gloucester
+35,2027-03-06,16:00,Chippenham,Uxbridge
+35,2027-03-06,16:00,Evesham,Basingstoke
+35,2027-03-06,16:00,Gosport,Yate Town
+35,2027-03-06,16:00,Hanwell Town,Malvern Town
+35,2027-03-06,16:00,Havant & W,Berkhamsted
+35,2027-03-06,16:00,Poole,Chichester
+35,2027-03-06,16:00,Taunton,Hanworth
+35,2027-03-06,16:00,Wimborne,Frome

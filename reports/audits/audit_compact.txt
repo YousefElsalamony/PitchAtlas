@@ -1,0 +1,192 @@
+[1] LIVE CSV / PARQUET FILES (865 files):
+  folder data\external_harvest\football_data: 82 file(s)
+  folder artifacts\bronze\live_2026_27: 39 file(s)
+  folder artifacts\research: 14 file(s)
+  folder artifacts\models: 13 file(s)
+  folder artifacts\simulation: 13 file(s)
+  folder data\external_harvest\engsoccerdata: 11 file(s)
+  folder artifacts\gold: 10 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ENG_1_premier-league: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ENG_2_championship: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ENG_3_league-one: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ENG_4_league-two: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ENG_5_national-league: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ESP_1_la-liga: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\FRA_1_ligue-1: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\FRA_2_ligue-2: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ITA_1_serie-a: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\ITA_2_serie-b: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\SCO_1_premiership: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\SCO_2_championship: 8 file(s)
+  folder data\archive_v2\open_matchday_2627\open-matchday-master\data\SCO_3_league-one: 7 file(s)
+  --- KEY MATCH/HISTORY/BIG FILES (>=1000 rows or raw/silver/gold) ---
+  artifacts\audit\quarantined_matches.parquet | 4 rows | yrs=2014..2025 | league_code(3): G1:2, BRA:1, F2:1
+  artifacts\bronze\live_2026_27\fd_extra_ARG.csv | 6,490 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_AUT.csv | 2,734 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_BRA.csv | 5,700 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_CHN.csv | 3,048 rows | yrs=2014..2026
+  artifacts\bronze\live_2026_27\fd_extra_DNK.csv | 3,054 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_FIN.csv | 2,723 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_IRL.csv | 2,744 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_JPN.csv | 4,722 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_MEX.csv | 4,822 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_NOR.csv | 3,622 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_POL.csv | 4,244 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_ROU.csv | 4,341 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_RUS.csv | 3,416 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_SWE.csv | 3,624 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_SWZ.csv | 2,782 rows | yrs=2012..2026
+  artifacts\bronze\live_2026_27\fd_extra_USA.csv | 6,354 rows | yrs=2012..2026
+  artifacts\features\features.parquet | 296,196 rows | yrs=1995..2026 | league_code(38): E1:17112, E3:17000, E2:16960, SP2:13778, I2:12302, SP1:11944, E0:11780, F2:11315
+  artifacts\features\targets.parquet | 296,196 rows | yrs=1995..2026 | league_code(38): E1:17112, E3:17000, E2:16960, SP2:13778, I2:12302, SP1:11944, E0:11780, F2:11315
+  artifacts\gold\dc_league_params.parquet | 952 rows | yrs=- | league_code(38): E2:43, E3:40, I2:39, EC:39, SP2:37, F2:35, E1:35, ARG:34
+  artifacts\gold\expansion\all_40_leagues_unified_history.parquet | 508,788 rows | yrs=1888..2026 | league_code(41): E1:69366, E0:55630, I1:39142, SP1:38389, N1:29128, D1:26766, E3:17238, E2:17192
+  artifacts\gold\expansion\mena_club_ratings.parquet | 24 rows | yrs=- | league_code(2): EGY:12, SAU:12
+  artifacts\gold\expansion\mena_hfa_summary.parquet | 2 rows | yrs=- | league_code(2): EGY:1, SAU:1
+  artifacts\gold\expansion\mena_historical_matches.parquet | 18,384 rows | yrs=1948..2026 | league_code(2): SAU:10012, EGY:8372
+  artifacts\gold\glicko_history.parquet | 592,392 rows | yrs=1995..2026 | league_code(38): E1:34224, E3:34000, E2:33920, SP2:27556, I2:24604, SP1:23888, E0:23560, F2:22630
+  artifacts\gold\history\awards_history.parquet | 340 rows | yrs=1956..2026 | award_id(10): BALLON_DOR:213, GOLDEN_SHOE:59, EUROPEAN_GOLDEN_SHOE:20, FIFA_WORLD_PLAYER:17, BALLON_DOR_FEMININ:8, PUSKAS:7, FIFA_BEST_WOMEN:7, UEFA_MEN_POTY:6
+  artifacts\gold\history\competitions_registry.parquet | 23 rows | yrs=- | comp_id(23): E0:1, SC0:1, SP1:1, I1:1, D1:1, F1:1, N1:1, P1:1
+  artifacts\gold\history\player_season_roster.parquet | 986 rows | yrs=1930..2026
+  artifacts\gold\history\season_editions.parquet | 1,203 rows | yrs=1891..2089 | comp_id(18): ARG:139, I1:124, P1:100, SP1:97, F1:92, UCL:88, N1:72, BRA:71
+  artifacts\gold\history\season_standings_day1.parquet | 16,141 rows | yrs=1995..2026 | comp_id(38): E3:744, E1:744, E2:743, SP2:658, SP1:624, E0:620, I2:611, F1:604
+
+[2] GOLD HISTORY TABLES COVERAGE:
+
+  >> awards_history.parquet (340 rows) cols=['award_id', 'award_name', 'year', 'season_label', 'rank', 'player_id', 'player_name', 'player_qid', 'club_name', 'nationality', 'points', 'source', 'gender']
+     BALLON_DOR             seasons= 70 (1955/56 .. 2025/26)
+     BALLON_DOR_FEMININ     seasons=  7 (2017/18 .. 2025/26)
+     EUROPEAN_GOLDEN_SHOE   seasons= 17 (1975/76 .. 2020/21)
+     FIFA_BALLON_DOR        seasons=  2 (2012/13 .. 2013/14)
+     FIFA_BEST_MEN          seasons=  1 (2017/18 .. 2017/18)
+     FIFA_BEST_WOMEN        seasons=  7 (2015/16 .. 2022/23)
+     FIFA_WORLD_PLAYER      seasons= 17 (1991/92 .. 2017/18)
+     GOLDEN_SHOE            seasons= 54 (1967/68 .. 2025/26)
+     PUSKAS                 seasons=  7 (2008/09 .. 2018/19)
+     UEFA_MEN_POTY          seasons=  6 (2013/14 .. 2019/20)
+
+  >> competitions_registry.parquet (23 rows) cols=['comp_id', 'name', 'category', 'confederation', 'country', 'founded_year', 'wikidata_qid', 'espn_slug']
+
+  >> player_season_roster.parquet (986 rows) cols=['player_id', 'player_name', 'player_qid', 'club_name', 'season_label', 'year_start', 'direct_headshot_url', 'gender']
+
+  >> season_editions.parquet (1,203 rows) cols=['edition_id', 'comp_id', 'comp_name', 'edition_qid', 'season_label', 'year_start', 'year_end', 'champion_name', 'source']
+     AFC_CL                 seasons= 43 (1967 .. 2025/26)
+     ARG                    seasons=139 (1891 .. 2025)
+     ASIAN_CUP              seasons= 20 (1956 .. 2027/28)
+     BRA                    seasons= 71 (1958 .. 2025)
+     CAF_CL                 seasons= 59 (1964/65 .. 2024)
+     D1                     seasons= 64 (1963/64 .. 2026/27)
+     E0                     seasons= 36 (1992/93 .. 2026/27)
+     EURO                   seasons= 21 (1960 .. 2036)
+     F1                     seasons= 92 (1932/33 .. 2030)
+     I1                     seasons=124 (1898 .. 2026/27)
+     LIBERTADORES           seasons= 66 (1960 .. 2027)
+     N1                     seasons= 72 (1955 .. 2026/27)
+     P1                     seasons=100 (1935 .. 2089)
+     SAU                    seasons= 52 (1975 .. 2026)
+     SP1                    seasons= 97 (1929 .. 2026/27)
+     UCL                    seasons= 88 (1955 .. 2028)
+     UEL                    seasons= 26 (2009/10 .. 2027)
+     WC                     seasons= 33 (1930 .. 2038)
+
+  >> season_standings_day1.parquet (16,141 rows) cols=['comp_id', 'season_label', 'club_name', 'played', 'won', 'drawn', 'lost', 'gf', 'ga', 'gd', 'year_start', 'points', 'pos', 'edition_id']
+     ARG                    seasons= 16 (2012/13 .. 2026)
+     AUT                    seasons= 15 (2012/13 .. 2026/27)
+     B1                     seasons= 31 (1995/96 .. 2025/26)
+     BRA                    seasons= 15 (2012 .. 2026)
+     CHN                    seasons= 13 (2014 .. 2026)
+     D1                     seasons= 31 (1995/96 .. 2025/26)
+     D2                     seasons= 31 (1995/96 .. 2025/26)
+     DNK                    seasons= 15 (2012/13 .. 2026/27)
+     E0                     seasons= 31 (1995/96 .. 2025/26)
+     E1                     seasons= 31 (1995/96 .. 2025/26)
+     E2                     seasons= 31 (1995/96 .. 2025/26)
+     E3                     seasons= 31 (1995/96 .. 2025/26)
+     EC                     seasons= 21 (2005/06 .. 2025/26)
+     F1                     seasons= 31 (1995/96 .. 2025/26)
+     F2                     seasons= 30 (1996/97 .. 2025/26)
+     FIN                    seasons= 15 (2012 .. 2026)
+     G1                     seasons= 31 (1995/96 .. 2025/26)
+     I1                     seasons= 31 (1995/96 .. 2025/26)
+     I2                     seasons= 29 (1997/98 .. 2025/26)
+     IRL                    seasons= 15 (2012 .. 2026)
+     JPN                    seasons= 15 (2012 .. 2026/27)
+     MEX                    seasons= 15 (2012/13 .. 2026/27)
+     N1                     seasons= 31 (1995/96 .. 2025/26)
+     NOR                    seasons= 15 (2012 .. 2026)
+     P1                     seasons= 31 (1995/96 .. 2025/26)
+     POL                    seasons= 15 (2012/13 .. 2026/27)
+     ROU                    seasons= 15 (2012/13 .. 2026/27)
+     RUS                    seasons= 15 (2012/13 .. 2026/27)
+     SC0                    seasons= 31 (1995/96 .. 2025/26)
+     SC1                    seasons= 31 (1995/96 .. 2025/26)
+     SC2                    seasons= 29 (1997/98 .. 2025/26)
+     SC3                    seasons= 29 (1997/98 .. 2025/26)
+     SP1                    seasons= 31 (1995/96 .. 2025/26)
+     SP2                    seasons= 30 (1996/97 .. 2025/26)
+     SWE                    seasons= 15 (2012 .. 2026)
+     SWZ                    seasons= 15 (2012/13 .. 2026/27)
+     T1                     seasons= 31 (1995/96 .. 2025/26)
+     USA                    seasons= 15 (2012 .. 2026)
+
+  >> season_top_scorers.parquet (804 rows) cols=['edition_id', 'comp_id', 'season_label', 'year_start', 'rank', 'player_id', 'player_name', 'player_qid', 'espn_athlete_id', 'club_name', 'goals', 'penalties', 'assists', 'matches', 'minutes', 'direct_headshot_url', 'source', 'gender']
+     AFC_CL                 seasons= 18 (2002 .. 2020)
+     ASIAN_CUP              seasons= 17 (1956 .. 2019)
+     CAF_CL                 seasons= 10 (1974 .. 2016)
+     D1                     seasons= 49 (1963/64 .. 2026/27)
+     E0                     seasons= 34 (1992/93 .. 2026/27)
+     EGY                    seasons=  4 (2023/24 .. 2026/27)
+     EURO                   seasons= 17 (1960 .. 2024)
+     F1                     seasons=  4 (2023/24 .. 2026/27)
+     I1                     seasons=  5 (2019/20 .. 2026/27)
+     LIBERTADORES           seasons= 32 (1960 .. 2017)
+     N1                     seasons=  4 (2023/24 .. 2026/27)
+     P1                     seasons=  4 (2023/24 .. 2026/27)
+     SAU                    seasons=  4 (2023/24 .. 2026/27)
+     SP1                    seasons=  7 (1999/00 .. 2026/27)
+     UCL                    seasons= 66 (1955/56 .. 2026/27)
+     UEL                    seasons= 10 (2009/10 .. 2018/19)
+     WC                     seasons= 22 (1930 .. 2022)
+
+
+[3] BACKEND & FRONTEND WIRING FILES:
+  _backup_backend\api_20261227_221142.py routes=['/', '/health', '/manifest', '/leagues', '/ratings/summary', '/ratings/top', '/ratings/hfa', '/features/leakage']
+  _master_upgrade_backup_20261227_210033\app__api.py routes=['/', '/health', '/manifest', '/leagues', '/ratings/summary', '/ratings/top', '/ratings/hfa', '/features/leakage']
+  app\__init__.py
+  app\api.py routes=['/', '/health', '/manifest', '/leagues', '/ratings/summary', '/ratings/top', '/ratings/hfa', '/features/leakage']
+  app\expansion_bridge.py routes=['/expansion/status', '/expansion/refresh', '/leagues/dossiers', '/leagues/{league_code}/dossier', '/encyclopedia/summary', '/ucl/summary', '/worldcup/summary', '/international/summary']
+  app\history_routes.py routes=['/history/summary', '/history/competitions', '/history/editions/{comp_id}', '/history/standings/{comp_id}', '/history/scorers/{comp_id}', '/history/awards/{award_id}']
+  scripts\apply_peak_suite.py routes=['/simulation/live/spotlight', '/simulation/live/positions/{league_code}', '/simulation/live/dc-params/{league_code}', '/simulation/live/fixtures/{league_code}', '/simulation/live/{league_code}', '/simulation/live/{league_code}']
+  scripts\backfill_archive_all.py
+  scripts\deep_bug_diagnostic.py
+  scripts\enrich_modern_scorers_and_awards.py
+  scripts\era_audit_and_fix_all.py
+  scripts\finish_audit_fixes.py
+  scripts\fix_500_report_and_audit_badges.py
+  scripts\fix_all_and_verify.py routes=['/history/standings/{comp_id}', '/history/competitions']
+  scripts\fix_audit_findings.py
+  scripts\fix_cors_order.py
+  scripts\fix_elo_fetch_all_tables_and_inspect.py
+  scripts\fix_map_and_palestine.py
+  scripts\fix_stars_and_diagnose_all.py
+  scripts\fix_ts_and_cors.py
+  scripts\full_audit.py
+  scripts\multisource_sync_and_map.py
+  scripts\overkill_rebuild_all.py routes=['/history/standings/{comp_id}', '/history/competitions']
+  scripts\pitchatlas_deep_audit_and_stage.py
+  scripts\pitchatlas_overkill_fix_and_audit.py
+  scripts\rebuild_all_portraits_verified.py
+  scripts\repair_data_and_portraits.py
+  scripts\sync_365scores_full.py
+  src\pitchatlas\cli.py
+  src\pitchatlas\reporting\figures.py
+  tests\conftest.py
+  tests\test_api.py
+  tests\test_report_readme_packaging.py
+  _overkill_1_2_backup_20261227_212615\frontend__src__app__page.tsx
+  frontend\src\app\archive\page.tsx
+  frontend\src\app\page.tsx
+  frontend\src\components\DataTableChartDesk.tsx
+  frontend\src\components\LeagueTwinDesk.tsx
+  frontend\src\components\LiveSpotlightDesk.tsx
+  frontend\src\components\SeasonLeaderboardCard.tsx

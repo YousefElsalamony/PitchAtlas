@@ -1,0 +1,162 @@
+{
+  "generated_at": "2026-12-28T18:53:34.564624+00:00",
+  "n_providers": 14,
+  "n_ok": 14,
+  "providers": [
+    {
+      "provider": "football-data.co.uk",
+      "category": "European Match CSVs",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 1788,
+      "rows_merged": 218,
+      "elapsed_ms": 9103,
+      "details": "leagues=12 (E0(26/27), E1(26/27), SP1(26/27), I1(26/27), D1(26/27), F1(26/27)...)",
+      "checked_at": "2026-12-28T18:31:34.553806+00:00"
+    },
+    {
+      "provider": "engsoccerdata",
+      "category": "Deep Historical CSVs",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 217708,
+      "rows_merged": 1112,
+      "elapsed_ms": 11681,
+      "details": "new_seasons=F1(+55s), P1(+1s), G1(+1s), T1(+1s), SC0(+1s)",
+      "checked_at": "2026-12-28T18:31:46.468765+00:00"
+    },
+    {
+      "provider": "RSSSF",
+      "category": "Historical Archives",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 106,
+      "rows_merged": 106,
+      "elapsed_ms": 3894,
+      "details": "dual-order E0+SAU+CAF_CL+AFC_CL (+22 net rows)",
+      "checked_at": "2026-12-28T18:36:18.143838+00:00"
+    },
+    {
+      "provider": "ESPN",
+      "category": "Live Standings & Scores",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 393,
+      "rows_merged": 393,
+      "elapsed_ms": 9544,
+      "details": "standings=320 across 14 comps | events=73",
+      "checked_at": "2026-12-28T18:31:57.828323+00:00"
+    },
+    {
+      "provider": "365Scores",
+      "category": "Arab/Global Live JSON",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 298,
+      "rows_merged": 298,
+      "elapsed_ms": 5202,
+      "details": "std=184 (EGY(20), SAU(18), UCL(36), E0(20), SP1(20), I1(20)) | events=114",
+      "checked_at": "2026-12-28T18:32:03.031603+00:00"
+    },
+    {
+      "provider": "LiveScore",
+      "category": "Global Match Feed",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 20,
+      "rows_merged": 9,
+      "elapsed_ms": 340,
+      "details": "stages_today=20 | mapped_events=9",
+      "checked_at": "2026-12-28T18:32:03.371978+00:00"
+    },
+    {
+      "provider": "FotMob",
+      "category": "Live Tables & Stats",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 435,
+      "rows_merged": 435,
+      "elapsed_ms": 2189,
+      "details": "curl_tls | allLeagues=435 | std=0() | events=0(+0)",
+      "checked_at": "2026-12-28T18:53:34.564603+00:00"
+    },
+    {
+      "provider": "TheSportsDB",
+      "category": "Club Badges & Events",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 410,
+      "rows_merged": 350,
+      "elapsed_ms": 10439,
+      "details": "tsdb_key=123(90) + espn_teams(320) -> 350 clubs",
+      "checked_at": "2026-12-28T18:36:08.083543+00:00"
+    },
+    {
+      "provider": "Wikipedia",
+      "category": "Encyclopedia & Scorers",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 149,
+      "rows_merged": 149,
+      "elapsed_ms": 4777,
+      "details": "gap_fill=UCL(149)",
+      "checked_at": "2026-12-28T18:32:16.361387+00:00"
+    },
+    {
+      "provider": "UEFA",
+      "category": "Coefficients & Cups",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 40,
+      "rows_merged": 40,
+      "elapsed_ms": 601,
+      "details": "uefa_rankings=40",
+      "checked_at": "2026-12-28T18:32:16.962861+00:00"
+    },
+    {
+      "provider": "FIFA",
+      "category": "World Rankings (M/W)",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 40,
+      "rows_merged": 40,
+      "elapsed_ms": 2725,
+      "details": "men=20 | women=20 | src=fifa_wikipedia_heuristic",
+      "checked_at": "2026-12-28T18:35:57.636342+00:00"
+    },
+    {
+      "provider": "CAF",
+      "category": "Confederation Rankings",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 27,
+      "rows_merged": 27,
+      "elapsed_ms": 866,
+      "details": "ranked_entities=27",
+      "checked_at": "2026-12-28T18:32:18.637083+00:00"
+    },
+    {
+      "provider": "AFC",
+      "category": "Confederation Rankings",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 33,
+      "rows_merged": 33,
+      "elapsed_ms": 807,
+      "details": "ranked_entities=33",
+      "checked_at": "2026-12-28T18:32:19.445291+00:00"
+    },
+    {
+      "provider": "CONMEBOL",
+      "category": "Confederation Rankings",
+      "status": "OK",
+      "http_code": 200,
+      "rows_fetched": 10,
+      "rows_merged": 10,
+      "elapsed_ms": 1744,
+      "details": "ranked_entities=10",
+      "checked_at": "2026-12-28T18:32:21.189690+00:00"
+    }
+  ],
+  "n_fallback_active": 0
+}

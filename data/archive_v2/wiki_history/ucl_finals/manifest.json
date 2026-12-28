@@ -1,0 +1,46 @@
+[
+  {
+    "table": 2,
+    "rows": 72,
+    "cols": [
+      "Season",
+      "Country",
+      "Winners",
+      "Score",
+      "Runners-up",
+      "Country.1",
+      "Venue",
+      "Attendance[15]"
+    ]
+  },
+  {
+    "table": 4,
+    "rows": 42,
+    "cols": [
+      "Club",
+      "Title(s)",
+      "Runners-up",
+      "Seasons won",
+      "Seasons runner-up"
+    ]
+  },
+  {
+    "table": 5,
+    "rows": 13,
+    "cols": [
+      "Nation",
+      "Title(s)",
+      "Runners-up",
+      "Total"
+    ]
+  },
+  {
+    "table": 6,
+    "rows": 10,
+    "cols": [
+      "Nation",
+      "Winning clubs (in order of first win)",
+      "Number of winners"
+    ]
+  }
+]

@@ -391,24 +391,34 @@ export default function ObservatoryMap({
       mapInstance = L.map(el, {
         center: PRESETS.world.center,
         zoom: PRESETS.world.zoom,
-        minZoom: 2,
-        maxZoom: 12,
+        minZoom: 1,
+        maxZoom: 18,
+        zoomSnap: 0.5,
+        zoomDelta: 1,
+        scrollWheelZoom: true,
+        wheelPxPerZoomLevel: 100,
+        wheelDebounceTime: 40,
+        doubleClickZoom: true,
+        boxZoom: true,
+        touchZoom: true,
+        keyboard: true,
         zoomControl: false,
         preferCanvas: true,
         worldCopyJump: false,
         maxBounds: [
-          [-62, -180],
-          [82, 195],
+          [-80, -180],
+          [85, 195],
         ],
-        maxBoundsViscosity: 0.85,
+        maxBoundsViscosity: 0.4,
       });
 
       markersLayerRef.current = L.layerGroup().addTo(mapInstance);
       mapRef.current = mapInstance;
 
       mapInstance.on("zoomend", () => {
-        if (mapInstance) setZoomReadout(mapInstance.getZoom());
+        if (mapInstance) setZoomReadout(Number(mapInstance.getZoom().toFixed(1)));
       });
+      setZoomReadout(Number(mapInstance.getZoom().toFixed(1)));
 
       setMapReady(true);
     });
@@ -458,18 +468,18 @@ export default function ObservatoryMap({
       attr = "Terrain &copy; Esri World Topo";
       labelsUrl = null;
     } else if (basemap === "dark") {
-      baseUrl = "https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png";
-      attr = "&copy; OpenStreetMap &copy; CARTO Dark Matter";
+      baseUrl = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}";
+      attr = "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ";
       labelsUrl = "";
     } else if (basemap === "clean") {
-      baseUrl = "https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png";
-      attr = "&copy; OpenStreetMap &copy; CARTO Positron";
+      baseUrl = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
+      attr = "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ";
       labelsUrl = "";
     } else {
       baseUrl = isDark
-        ? "https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png"
-        : "https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png";
-      attr = "&copy; OpenStreetMap &copy; CARTO";
+        ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}"
+        : "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}";
+      attr = "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ";
       labelsUrl = "";
     }
 
@@ -1006,7 +1016,9 @@ export default function ObservatoryMap({
               <button
                 type="button"
                 onClick={() => mapRef.current?.zoomIn()}
-                className="flex h-8 w-8 items-center justify-center border-b border-border-subtle font-mono text-sm font-bold text-text-primary transition-colors hover:bg-elevated"
+                disabled={zoomReadout >= 18}
+                title="Zoom in (Shift+drag for box zoom)"
+                className="flex h-8 w-8 items-center justify-center border-b border-border-subtle font-mono text-sm font-bold text-text-primary transition-colors hover:bg-elevated disabled:cursor-not-allowed disabled:opacity-40"
                 aria-label="Zoom in"
               >
                 +
@@ -1014,7 +1026,9 @@ export default function ObservatoryMap({
               <button
                 type="button"
                 onClick={() => mapRef.current?.zoomOut()}
-                className="flex h-8 w-8 items-center justify-center border-b border-border-subtle font-mono text-sm font-bold text-text-primary transition-colors hover:bg-elevated"
+                disabled={zoomReadout <= 1}
+                title="Zoom out"
+                className="flex h-8 w-8 items-center justify-center border-b border-border-subtle font-mono text-sm font-bold text-text-primary transition-colors hover:bg-elevated disabled:cursor-not-allowed disabled:opacity-40"
                 aria-label="Zoom out"
               >
                 &minus;
@@ -1061,12 +1075,12 @@ export default function ObservatoryMap({
                 : basemap === "terrain"
                   ? "Esri World Terrain"
                   : basemap === "dark"
-                    ? "CARTO Dark Matter"
+                    ? "Esri Dark Gray Canvas"
                     : basemap === "clean"
-                      ? "CARTO Positron"
+                      ? "Esri Light Gray Canvas"
                   : chartTheme.isDark
-                    ? "CARTO Dark Matter"
-                    : "CARTO Voyager"}{" "}
+                    ? "Esri Dark Gray Canvas"
+                    : "Esri World Topo"}{" "}
               &middot; Antimeridian-Clean 50m Borders &middot; Zoom &ge; 4 expands lower tiers
             </span>
           </div>

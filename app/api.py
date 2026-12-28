@@ -906,13 +906,155 @@ def simulation_live_at_stake(
     return _records(df, limit)
 
 
+@app.get("/simulation/live/spotlight", tags=["Season Twin & Simulation"], summary="Cross-league weekend leverage spotlight")
+def simulation_live_spotlight(
+    per_category: Annotated[int, Query(ge=1, le=10, description="Unique matches per objective bucket")] = 3,
+) -> dict[str, Any]:
+    df = _df("simulation/live_at_stake.parquet")
+    if df.empty:
+        return {
+            "total_rows": 0,
+            "n_leagues": 0,
+            "n_sims": 0,
+            "latest_as_of_date": None,
+            "title": [],
+            "relegation": [],
+            "top_k": [],
+            "overall": [],
+        }
+
+    ranked = df.sort_values("leverage", ascending=False)
+
+    def _top_unique(sub: Any) -> list[dict[str, Any]]:
+        if "match_id" in sub.columns:
+            sub = sub.drop_duplicates(subset=["match_id"], keep="first")
+        return _records(sub.head(per_category))
+
+    obj_series = ranked["objective"].astype(str).str.lower()
+    title_rows = _top_unique(ranked[obj_series == "title"])
+    releg_rows = _top_unique(ranked[obj_series == "relegation"])
+    topk_rows = _top_unique(ranked[obj_series.isin(["top_k", "top_k_alt"])])
+    overall_rows = _top_unique(ranked)
+
+    latest_date = None
+    if "as_of_date" in df.columns:
+        valid_dates = df["as_of_date"].dropna().astype(str)
+        if not valid_dates.empty:
+            latest_date = valid_dates.max()
+
+    n_sims_val = int(df["n_sims"].max()) if "n_sims" in df.columns and not df["n_sims"].dropna().empty else 0
+    return {
+        "total_rows": int(len(df)),
+        "n_leagues": int(df["league_code"].nunique()) if "league_code" in df.columns else 0,
+        "n_sims": n_sims_val,
+        "latest_as_of_date": latest_date,
+        "title": title_rows,
+        "relegation": releg_rows,
+        "top_k": topk_rows,
+        "overall": overall_rows,
+    }
+
+
+@app.get("/simulation/live/positions/{league_code}", tags=["Season Twin & Simulation"], summary="Exact finish-position probabilities for a live league")
+def simulation_live_positions(league_code: str) -> list[dict[str, Any]]:
+    code = league_code.strip().upper()
+    df = _df("simulation/live_position_distributions.parquet")
+    g = df[df["league_code"].astype(str).str.upper() == code]
+    if g.empty:
+        known = sorted(df["league_code"].astype(str).str.upper().unique().tolist())
+        raise HTTPException(
+            status_code=404,
+            detail=f"no position distributions for league '{league_code}'. Available: {', '.join(known)}",
+        )
+    g = g.sort_values(["team", "final_position"], ascending=[True, True])
+    return _records(g)
+
+
+@app.get("/simulation/live/dc-params/{league_code}", tags=["Season Twin & Simulation"], summary="Dixon-Coles attack/defence parameters for a live league")
+def simulation_live_dc_params(league_code: str) -> list[dict[str, Any]]:
+    code = league_code.strip().upper()
+    df = _df("simulation/live_dc_params.parquet")
+    g = df[df["league_code"].astype(str).str.upper() == code].copy()
+    if g.empty:
+        known = sorted(df["league_code"].astype(str).str.upper().unique().tolist())
+        raise HTTPException(
+            status_code=404,
+            detail=f"no Dixon-Coles params for league '{league_code}'. Available: {', '.join(known)}",
+        )
+    if "ref_date" in g.columns:
+        g["ref_date"] = g["ref_date"].astype(str).str.slice(0, 10)
+    g = g.sort_values(["attack", "defence_weakness"], ascending=[False, True])
+    return _records(g)
+
+
+@app.get("/simulation/live/fixtures/{league_code}", tags=["Season Twin & Simulation"], summary="Remaining fixtures with expected goals for a live league")
+def simulation_live_fixtures(
+    league_code: str,
+    team: Annotated[Optional[str], Query(description="Filter fixtures involving this club")] = None,
+) -> list[dict[str, Any]]:
+    code = league_code.strip().upper()
+    df = _df("simulation/live_remaining_fixtures.parquet")
+    g = df[df["league_code"].astype(str).str.upper() == code]
+    if g.empty:
+        known = sorted(df["league_code"].astype(str).str.upper().unique().tolist())
+        raise HTTPException(
+            status_code=404,
+            detail=f"no remaining fixtures for league '{league_code}'. Available: {', '.join(known)}",
+        )
+    if team:
+        t_low = team.strip().lower()
+        g = g[
+            (g["home_team"].astype(str).str.lower() == t_low)
+            | (g["away_team"].astype(str).str.lower() == t_low)
+        ]
+    if "match_id" in g.columns:
+        g = g.sort_values("match_id")
+    return _records(g)
+
+
 @app.get("/simulation/live/{league_code}", tags=["Season Twin & Simulation"], summary="Combined live twin detail for a league")
 def simulation_live_detail(league_code: str) -> dict[str, Any]:
     code = league_code.strip().upper()
     rows = simulation_live_table(code)
+
     at_stake_df = _df("simulation/live_at_stake.parquet")
     at_stake_col = "league_code" if "league_code" in at_stake_df.columns else "league"
-    at_stake_rows = _records(at_stake_df[at_stake_df[at_stake_col].astype(str).str.upper() == code].head(40))
+    as_g = at_stake_df[at_stake_df[at_stake_col].astype(str).str.upper() == code]
+    if "leverage" in as_g.columns:
+        as_g = as_g.sort_values("leverage", ascending=False)
+    at_stake_rows = _records(as_g.head(60))
+
+    pos_rows: list[dict[str, Any]] = []
+    try:
+        pos_df = _df("simulation/live_position_distributions.parquet")
+        pg = pos_df[pos_df["league_code"].astype(str).str.upper() == code]
+        if not pg.empty:
+            pos_rows = _records(pg.sort_values(["team", "final_position"]))
+    except Exception:
+        pos_rows = []
+
+    dc_rows: list[dict[str, Any]] = []
+    try:
+        dc_df = _df("simulation/live_dc_params.parquet")
+        dg = dc_df[dc_df["league_code"].astype(str).str.upper() == code].copy()
+        if not dg.empty:
+            if "ref_date" in dg.columns:
+                dg["ref_date"] = dg["ref_date"].astype(str).str.slice(0, 10)
+            dc_rows = _records(dg.sort_values(["attack", "defence_weakness"], ascending=[False, True]))
+    except Exception:
+        dc_rows = []
+
+    fix_rows: list[dict[str, Any]] = []
+    try:
+        fx_df = _df("simulation/live_remaining_fixtures.parquet")
+        fg = fx_df[fx_df["league_code"].astype(str).str.upper() == code]
+        if not fg.empty:
+            if "match_id" in fg.columns:
+                fg = fg.sort_values("match_id")
+            fix_rows = _records(fg)
+    except Exception:
+        fix_rows = []
+
     meta = next((r for r in _live_leagues() if str(r.get("league_code", "")).upper() == code), {})
     return {
         **meta,
@@ -921,6 +1063,9 @@ def simulation_live_detail(league_code: str) -> dict[str, Any]:
         "standings": rows,
         "rows": rows,
         "at_stake": at_stake_rows,
+        "positions": pos_rows,
+        "dc_params": dc_rows,
+        "remaining_fixtures": fix_rows,
     }
 
 

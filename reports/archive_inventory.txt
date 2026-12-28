@@ -1,0 +1,855 @@
+=== ARCHIVE CODE FILES ===
+_badges_backup_20261227_203847\SportsBadges.tsx
+_fix_backup2_20261227_202136\AtlasGlobe.tsx
+_master_upgrade_backup_20261227_210033\app__api.py
+_master_upgrade_backup_20261227_210033\frontend__src__components__PitchAtlasLogo.tsx
+_master_upgrade_backup_20261227_210033\frontend__src__components__SportsBadges.tsx
+_master_upgrade_backup_20261227_210033\frontend__src__lib__badgeManifest.ts
+_obsidian_badges_backup_20261227_204331\PitchAtlasLogo.tsx
+_obsidian_badges_backup_20261227_204331\SportsBadges.tsx
+_obsidian_badges_backup_20261227_204331\chartTheme.ts
+_obsidian_badges_backup_20261227_204331\layout.tsx
+_pre_fix_backup_20261228\app\api.py
+_pre_fix_backup_20261228\frontend\src\app\archive\page.tsx
+_pre_fix_backup_20261228\frontend\src\components\AtlasGlobe.tsx
+_pre_fix_backup_20261228\frontend\src\components\AtlasSvgFallback.tsx
+_pre_fix_backup_20261228\frontend\src\components\PlayerPortrait.tsx
+_pre_fix_backup_20261228\frontend\src\lib\clubBadgeLookup.ts
+_pre_fix_backup_20261228\src\pitchatlas\ingest\contracts.py
+_pre_fix_backup_20261228\tests\test_api.py
+_violet_palette_backup_20261227_203508\PitchAtlasLogo.tsx
+app\api.py
+artifacts\backups\app\api.py
+artifacts\backups\frontend\src\app\archive\page.tsx
+artifacts\backups\frontend\src\components\SportsBadges.tsx
+artifacts\backups\src\pitchatlas\reporting\report.py
+download_badges.py
+frontend\src\app\archive\page.tsx
+frontend\src\components\AtlasGlobe.tsx
+frontend\src\components\AtlasSvgFallback.tsx
+frontend\src\components\PitchAtlasLogo.tsx
+frontend\src\components\PlayerPortrait.tsx
+frontend\src\components\SportsBadges.tsx
+frontend\src\lib\atlasData.ts
+frontend\src\lib\badgeManifest.ts
+frontend\src\lib\clubBadgeLookup.ts
+scripts\audit_archive_and_portraits.py
+scripts\enrich_modern_scorers_and_awards.py
+scripts\fetch_season_portraits.py
+scripts\fix_500_report_and_audit_badges.py
+scripts\pitchatlas_overkill_fix_and_audit.py
+scripts\polish_badges_report_twins.py
+scripts\repair_data_and_portraits.py
+src\pitchatlas\__init__.py
+src\pitchatlas\cli.py
+src\pitchatlas\config.py
+src\pitchatlas\features\__init__.py
+src\pitchatlas\features\causal_store.py
+src\pitchatlas\features\leakage_guard.py
+src\pitchatlas\features\pipeline.py
+src\pitchatlas\ingest\__init__.py
+src\pitchatlas\ingest\contracts.py
+src\pitchatlas\ingest\entity_resolution.py
+src\pitchatlas\ingest\euro_loader.py
+src\pitchatlas\ingest\extra_loader.py
+src\pitchatlas\ingest\lakehouse.py
+src\pitchatlas\logging.py
+src\pitchatlas\models\__init__.py
+src\pitchatlas\models\arena.py
+src\pitchatlas\models\calibration.py
+src\pitchatlas\models\explainability.py
+src\pitchatlas\models\metrics.py
+src\pitchatlas\ratings\__init__.py
+src\pitchatlas\ratings\dixon_coles.py
+src\pitchatlas\ratings\glicko2.py
+src\pitchatlas\ratings\global_elo_golo.py
+src\pitchatlas\ratings\pi_ratings.py
+src\pitchatlas\ratings\pipeline.py
+src\pitchatlas\reporting\__init__.py
+src\pitchatlas\reporting\figures.py
+src\pitchatlas\reporting\handoff.py
+src\pitchatlas\reporting\report.py
+src\pitchatlas\research\__init__.py
+src\pitchatlas\research\data.py
+src\pitchatlas\research\pipeline.py
+src\pitchatlas\research\stats_utils.py
+src\pitchatlas\research\study_covid.py
+src\pitchatlas\research\study_home_advantage.py
+src\pitchatlas\research\study_promotion.py
+src\pitchatlas\research\study_referee.py
+src\pitchatlas\research\study_rules.py
+src\pitchatlas\simulation\__init__.py
+src\pitchatlas\simulation\at_stake_engine.py
+src\pitchatlas\simulation\counterfactual.py
+src\pitchatlas\simulation\pipeline.py
+src\pitchatlas\simulation\season_twin.py
+src\pitchatlas\utils.py
+tests\test_api.py
+
+=== DATA FILES (top 120 by size) ===
+   14.69 MB  data\external_harvest\engsoccerdata\england.csv
+   14.69 MB  data\external_harvest\founding_era\england.csv
+    7.22 MB  .mypy_cache\3.13\numpy\__init__.data.json
+    5.34 MB  .mypy_cache\3.13\altair\vegalite\v6\schema\channels.data.json
+    3.65 MB  data\external_harvest\international\results.csv
+    3.60 MB  _pre_fix_backup_20261228\data\external_harvest\international\results.csv
+    3.33 MB  data\external_harvest\international\goalscorers.csv
+    3.28 MB  _pre_fix_backup_20261228\data\external_harvest\international\goalscorers.csv
+    2.61 MB  data\external_harvest\engsoccerdata\germany.csv
+    2.61 MB  data\external_harvest\founding_era\germany.csv
+    2.57 MB  data\external_harvest\extended_matches_1888_2026.parquet
+    2.12 MB  data\external_harvest\engsoccerdata\spain.csv
+    2.12 MB  data\external_harvest\founding_era\spain.csv
+    2.06 MB  data\external_harvest\engsoccerdata\france.csv
+    1.90 MB  data\external_harvest\engsoccerdata\italy.csv
+    1.90 MB  data\external_harvest\founding_era\italy.csv
+    1.87 MB  .mypy_cache\3.13\altair\vegalite\v6\schema\core.data.json
+    1.81 MB  .mypy_cache\3.13\builtins.data.json
+    1.43 MB  data\external_harvest\engsoccerdata\scotland.csv
+    1.16 MB  data\external_harvest\engsoccerdata\holland.csv
+    1.16 MB  data\external_harvest\founding_era\holland.csv
+    1.13 MB  .mypy_cache\3.13\numpy\_core\fromnumeric.data.json
+    1.06 MB  .mypy_cache\3.13\narwhals\_compliant\expr.data.json
+    0.92 MB  .mypy_cache\3.13\numpy\ma\core.data.json
+    0.89 MB  data\external_harvest\football_data\ARG_new.csv
+    0.89 MB  frontend\public\data\analytics_lab_payload.json
+    0.84 MB  .mypy_cache\3.13\numpy\_typing\_ufunc.data.json
+    0.81 MB  .mypy_cache\3.13\collections\__init__.data.json
+    0.76 MB  data\external_harvest\football_data\USA_new.csv
+    0.73 MB  .mypy_cache\3.13\numpy\_core\multiarray.data.json
+    0.72 MB  data\external_harvest\live_feeds\livescore_E0.json
+    0.67 MB  .mypy_cache\3.13\itertools.data.json
+    0.66 MB  data\external_harvest\football_data\BRA_new.csv
+    0.66 MB  data\external_harvest\engsoccerdata\turkey.csv
+    0.64 MB  .mypy_cache\3.13\numpy\_core\defchararray.data.json
+    0.64 MB  .mypy_cache\3.13\traitlets\traitlets.data.json
+    0.63 MB  data\external_harvest\live_feeds\livescore_SP1.json
+    0.60 MB  .mypy_cache\3.13\typing.data.json
+    0.60 MB  .mypy_cache\3.13\numpy\lib\_function_base_impl.data.json
+    0.59 MB  data\external_harvest\football_data\JPN_new.csv
+    0.59 MB  data\external_harvest\football_data\MEX_new.csv
+    0.58 MB  _pre_fix_backup_20261228\data\external_harvest\live_feeds\livescore_SP1.json
+    0.57 MB  .mypy_cache\3.13\fastapi\openapi\models.data.json
+    0.57 MB  data\external_harvest\engsoccerdata\portugal.csv
+    0.55 MB  data\external_harvest\football_data\ROU_new.csv
+    0.55 MB  _pre_fix_backup_20261228\data\external_harvest\international\international_matches_1872_2026.parquet
+    0.55 MB  data\external_harvest\international\international_matches_1872_2026.parquet
+    0.54 MB  data\external_harvest\football_data\POL_new.csv
+    0.54 MB  .mypy_cache\3.13\duckdb\_relation.data.json
+    0.53 MB  data\external_harvest\engsoccerdata\belgium.csv
+    0.53 MB  .mypy_cache\3.13\numpy\lib\_arraysetops_impl.data.json
+    0.52 MB  data\external_harvest\live_feeds\livescore_I1.json
+    0.50 MB  .mypy_cache\3.13\ast.data.json
+    0.50 MB  .mypy_cache\3.13\narwhals\_compliant\dataframe.data.json
+    0.49 MB  data\external_harvest\engsoccerdata\greece.csv
+    0.49 MB  .mypy_cache\3.13\inspect.data.json
+    0.46 MB  .mypy_cache\3.13\numpy\_core\numeric.data.json
+    0.46 MB  .mypy_cache\3.13\numpy\polynomial\_polytypes.data.json
+    0.45 MB  .mypy_cache\3.13\numpy\random\mtrand.data.json
+    0.44 MB  .mypy_cache\3.13\narwhals\stable\v1\__init__.data.json
+    0.44 MB  .mypy_cache\3.13\narwhals\_sql\expr.data.json
+    0.43 MB  data\external_harvest\football_data\NOR_new.csv
+    0.43 MB  data\external_harvest\football_data\SWE_new.csv
+    0.42 MB  .mypy_cache\3.13\fastapi\routing.data.json
+    0.42 MB  .mypy_cache\3.13\pyparsing\core.data.json
+    0.42 MB  .mypy_cache\3.13\narwhals\dataframe.data.json
+    0.40 MB  data\external_harvest\football_data\CHN_new.csv
+    0.39 MB  data\external_harvest\football_data\RUS_new.csv
+    0.38 MB  .mypy_cache\3.13\altair\vegalite\v6\api.data.json
+    0.38 MB  data\external_harvest\football_data\DNK_new.csv
+    0.36 MB  data\external_harvest\live_feeds\livescore_D1.json
+    0.36 MB  .mypy_cache\3.13\pydantic_core\core_schema.data.json
+    0.36 MB  .mypy_cache\3.13\numpy\random\_generator.data.json
+    0.36 MB  .mypy_cache\3.13\types.data.json
+    0.35 MB  .mypy_cache\3.13\numpy\linalg\_linalg.data.json
+    0.35 MB  data\external_harvest\football_data\SWZ_new.csv
+    0.35 MB  data\external_harvest\football_data\IRL_new.csv
+    0.35 MB  data\external_harvest\live_feeds\livescore_F1.json
+    0.34 MB  data\external_harvest\football_data\AUT_new.csv
+    0.33 MB  _pre_fix_backup_20261228\data\external_harvest\continental_cups\fte_raw_scores_only_corrupt_html.csv
+    0.33 MB  .mypy_cache\3.13\matplotlib\_mathtext.data.json
+    0.33 MB  .mypy_cache\3.13\numpy\_core\strings.data.json
+    0.32 MB  .mypy_cache\3.13\duckdb\_expression.data.json
+    0.32 MB  .mypy_cache\3.13\narwhals\_utils.data.json
+    0.32 MB  .mypy_cache\3.13\narwhals\series.data.json
+    0.32 MB  .mypy_cache\3.13\weakref.data.json
+    0.32 MB  data\external_harvest\football_data\FIN_new.csv
+    0.31 MB  .mypy_cache\3.13\narwhals\_compliant\series.data.json
+    0.30 MB  .mypy_cache\3.13\os\__init__.data.json
+    0.29 MB  .mypy_cache\3.13\streamlit\__init__.data.json
+    0.29 MB  .mypy_cache\3.13\numpy\lib\_twodim_base_impl.data.json
+    0.29 MB  .mypy_cache\3.13\streamlit\proto\NewSession_pb2.data.json
+    0.29 MB  .mypy_cache\3.13\pydantic\fields.data.json
+    0.28 MB  data\external_harvest\football_data\E1_2526.csv
+    0.28 MB  .mypy_cache\3.13\altair\expr\__init__.data.json
+    0.28 MB  .mypy_cache\3.13\_duckdb\__init__.data.json
+    0.28 MB  .mypy_cache\3.13\numpy\dtypes.data.json
+    0.28 MB  data\external_harvest\live_feeds\livescore_P1.json
+    0.28 MB  data\external_harvest\football_data\E3_2526.csv
+    0.28 MB  data\external_harvest\football_data\E2_2526.csv
+    0.27 MB  data\external_harvest\football_data\E3_2425.csv
+    0.27 MB  data\external_harvest\football_data\E1_2425.csv
+    0.27 MB  .mypy_cache\3.13\narwhals\stable\v2\__init__.data.json
+    0.27 MB  data\external_harvest\football_data\E2_2425.csv
+    0.27 MB  data\external_harvest\live_feeds\livescore_T1.json
+    0.26 MB  .mypy_cache\3.13\matplotlib\backend_bases.data.json
+    0.26 MB  data\external_harvest\football_data\EC_2425.csv
+    0.26 MB  data\external_harvest\football_data\EC_2526.csv
+    0.26 MB  .mypy_cache\3.13\urllib\parse.data.json
+    0.25 MB  .mypy_cache\3.13\multiprocessing\managers.data.json
+    0.25 MB  .mypy_cache\3.13\matplotlib\patches.data.json
+    0.25 MB  .mypy_cache\3.13\narwhals\_compliant\selectors.data.json
+    0.25 MB  .mypy_cache\3.13\unittest\case.data.json
+    0.25 MB  .mypy_cache\3.13\re.data.json
+    0.25 MB  .mypy_cache\3.13\asyncio\events.data.json
+    0.25 MB  .mypy_cache\3.13\tornado\web.data.json
+    0.25 MB  .mypy_cache\3.13\subprocess.data.json
+    0.25 MB  frontend\public\data\live_tables_2026_27.json
+    0.25 MB  .mypy_cache\3.13\numpy\lib\_type_check_impl.data.json
+    0.24 MB  data\external_harvest\egypt_saudi\livescore_SAU.json
+
+=== PORTRAIT DIRECTORIES ===
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\ballon-d-or-1956-2009
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\ballon-d-or-2016-present
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\cristiano-ronaldo-2
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\fifa-ballon-d-or-2010-2015
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\harry-kane-2
+    2 imgs  _pre_fix_backup_20261228\removed_player_folders\lionel-messi-1
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\lionel-messi-2
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\winners-awarded-by-european-sports-media-1997-present
+    1 imgs  _pre_fix_backup_20261228\removed_player_folders\winners-awarded-by-l-quipe-1968-1991
+    1 imgs  frontend\public\players\a-ala-hubail
+    1 imgs  frontend\public\players\a-lton-gon-alves-da-silva
+    2 imgs  frontend\public\players\abdallah-sima
+    2 imgs  frontend\public\players\abderrazak-hamdallah
+    2 imgs  frontend\public\players\achraf-bencharki
+    1 imgs  frontend\public\players\ademir-de-menezes
+    2 imgs  frontend\public\players\ademola-lookman
+    2 imgs  frontend\public\players\adham-hamed
+    1 imgs  frontend\public\players\adri-n-ni-o
+    1 imgs  frontend\public\players\adrian-nino
+    1 imgs  frontend\public\players\ahmed-sayed
+    1 imgs  frontend\public\players\ahmed-sayed-zizo
+    1 imgs  frontend\public\players\ahmed-sherif
+    1 imgs  frontend\public\players\ahmed-yasser-rayan
+    2 imgs  frontend\public\players\aitana-bonmat
+    1 imgs  frontend\public\players\alain-giresse
+    1 imgs  frontend\public\players\alan-carvalho
+    3 imgs  frontend\public\players\alan-dzagoev
+    3 imgs  frontend\public\players\alan-shearer
+    2 imgs  frontend\public\players\albert-gu-mundsson
+    1 imgs  frontend\public\players\alberto-spencer
+    1 imgs  frontend\public\players\alejandro-marqu-s
+    2 imgs  frontend\public\players\aleksandar-mitrovi
+    2 imgs  frontend\public\players\aleksey-batrakov
+    1 imgs  frontend\public\players\alessandro-del-piero
+    4 imgs  frontend\public\players\alexander-isak
+    2 imgs  frontend\public\players\alexander-s-rloth
+    3 imgs  frontend\public\players\alexandre-lacazette
+    2 imgs  frontend\public\players\alexandre-mendy
+    1 imgs  frontend\public\players\alexis-kada
+    2 imgs  frontend\public\players\alfredo-di-st-fano
+    1 imgs  frontend\public\players\ali-daei
+    2 imgs  frontend\public\players\ali-mabkhout
+    2 imgs  frontend\public\players\ali-sulieman
+    3 imgs  frontend\public\players\allan-simonsen
+    1 imgs  frontend\public\players\ally-mccoist
+    1 imgs  frontend\public\players\almoez-ali
+    1 imgs  frontend\public\players\alysson
+    1 imgs  frontend\public\players\amancio
+    3 imgs  frontend\public\players\amine-gouiri
+    2 imgs  frontend\public\players\anastasios-douvikas
+    2 imgs  frontend\public\players\andr-cl-vis
+    3 imgs  frontend\public\players\andr-s-iniesta
+    1 imgs  frontend\public\players\andreas-brehme
+    2 imgs  frontend\public\players\andrej-kramari
+    3 imgs  frontend\public\players\andriy-shevchenko
+    1 imgs  frontend\public\players\andy-cole
+    2 imgs  frontend\public\players\anis-hadj-moussa
+    2 imgs  frontend\public\players\ansu-fati
+    1 imgs  frontend\public\players\antal-dunai
+    4 imgs  frontend\public\players\ante-budimir
+    2 imgs  frontend\public\players\anthony-gordon
+    4 imgs  frontend\public\players\antoine-griezmann
+    2 imgs  frontend\public\players\antoine-semenyo
+    2 imgs  frontend\public\players\antonio-raimondo
+    1 imgs  frontend\public\players\antonis-antoniadis
+    4 imgs  frontend\public\players\aritz-aduriz
+    2 imgs  frontend\public\players\arnaud-kalimuendo
+    3 imgs  frontend\public\players\artem-dovbyk
+    1 imgs  frontend\public\players\artem-stepanov
+    1 imgs  frontend\public\players\asamoah-gyan
+    2 imgs  frontend\public\players\ayase-ueda
+    2 imgs  frontend\public\players\ayoze-p-rez
+    3 imgs  frontend\public\players\baf-timbi-gomis
+    1 imgs  frontend\public\players\behtash-fariba
+    3 imgs  frontend\public\players\benjamin-e-ko
+    2 imgs  frontend\public\players\bernard-mensah
+    1 imgs  frontend\public\players\bernd-schuster
+    1 imgs  frontend\public\players\billy-wright
+    4 imgs  frontend\public\players\bobby-charlton
+    1 imgs  frontend\public\players\bobby-moore
+    2 imgs  frontend\public\players\borja-iglesias
+    2 imgs  frontend\public\players\borja-mayoral
+    2 imgs  frontend\public\players\borja-sainz
+    2 imgs  frontend\public\players\boulaye-dia
+    3 imgs  frontend\public\players\bradley-barcola
+    1 imgs  frontend\public\players\brian-brobbey
+    2 imgs  frontend\public\players\bruno-duarte
+    2 imgs  frontend\public\players\bruno-fernandes
+    2 imgs  frontend\public\players\bryan-mbeumo
+    1 imgs  frontend\public\players\brynj-lfur-willumsson
+    1 imgs  frontend\public\players\bukayo-saka
+    2 imgs  frontend\public\players\cameron-archer
+    1 imgs  frontend\public\players\carlos-adriano-sousa-cruz
+    3 imgs  frontend\public\players\carlos-tevez
+    1 imgs  frontend\public\players\casper-tengstedt
+    2 imgs  frontend\public\players\cassiano
+    1 imgs  frontend\public\players\chris-sutton
+    2 imgs  frontend\public\players\chris-wood
+    2 imgs  frontend\public\players\christian-pulisic
+    2 imgs  frontend\public\players\christoph-baumgartner
+    2 imgs  frontend\public\players\christopher-nkunku
+    3 imgs  frontend\public\players\ciro-immobile
+    3 imgs  frontend\public\players\claudio-pizarro
+    3 imgs  frontend\public\players\clayton
+    3 imgs  frontend\public\players\cole-palmer
+    2 imgs  frontend\public\players\corentin-tolisso
+    1 imgs  frontend\public\players\coutinho
+   17 imgs  frontend\public\players\cristiano-ronaldo
+    1 imgs  frontend\public\players\cristo-gonz-lez
+    2 imgs  frontend\public\players\d-niel-zs-ri
+    2 imgs  frontend\public\players\d-sir-dou
+    1 imgs  frontend\public\players\daniel-onega
+    2 imgs  frontend\public\players\danny-welbeck
+    1 imgs  frontend\public\players\darko-pan-ev
+    1 imgs  frontend\public\players\david-beckham
+    4 imgs  frontend\public\players\david-villa
+    1 imgs  frontend\public\players\davor-uker
+    1 imgs  frontend\public\players\dawda-camara
+    3 imgs  frontend\public\players\deco
+    1 imgs  frontend\public\players\dejan-savi-evi
+    1 imgs  frontend\public\players\denis-law
+    3 imgs  frontend\public\players\deniz-undav
+    1 imgs  frontend\public\players\dennis-bergkamp
+    1 imgs  frontend\public\players\dennis-viollet
+    1 imgs  frontend\public\players\dezs-nov-k
+    1 imgs  frontend\public\players\didier-drogba
+    3 imgs  frontend\public\players\diego-forl-n
+    1 imgs  frontend\public\players\diego-maradona
+    3 imgs  frontend\public\players\dieter-m-ller
+    1 imgs  frontend\public\players\dimitar-berbatov
+    1 imgs  frontend\public\players\dino-zoff
+    1 imgs  frontend\public\players\dion-dublin
+    3 imgs  frontend\public\players\dominic-calvert-lewin
+    2 imgs  frontend\public\players\dominic-solanke
+    4 imgs  frontend\public\players\donyell-malen
+    1 imgs  frontend\public\players\dorin-mateu
+    1 imgs  frontend\public\players\douard-mendy
+    2 imgs  frontend\public\players\dragan-d-aji
+    2 imgs  frontend\public\players\du-an-vlahovi
+    1 imgs  frontend\public\players\dudu-georgescu
+    1 imgs  frontend\public\players\duncan-edwards
+    2 imgs  frontend\public\players\duv-n-zapata
+    1 imgs  frontend\public\players\dwight-yorke
+    2 imgs  frontend\public\players\dylan-vente
+    1 imgs  frontend\public\players\ebbe-sand
+    3 imgs  frontend\public\players\eden-hazard
+    2 imgs  frontend\public\players\edin-d-eko
+    1 imgs  frontend\public\players\eli-junior-kroupi
+    2 imgs  frontend\public\players\elye-wahi
+    1 imgs  frontend\public\players\emam-ashour
+    1 imgs  frontend\public\players\emanuel-emegha
+    2 imgs  frontend\public\players\emiliano-mart-nez
+    1 imgs  frontend\public\players\emilio-butrague-o
+    1 imgs  frontend\public\players\emmanuel-clottey
+    2 imgs  frontend\public\players\enzo-fern-ndez
+    1 imgs  frontend\public\players\eric-cantona
+    7 imgs  frontend\public\players\erling-haaland
+    1 imgs  frontend\public\players\ermedin-demirovi
+    1 imgs  frontend\public\players\ermedin-demirovic
+    1 imgs  frontend\public\players\erwin-vandenbergh
+    2 imgs  frontend\public\players\esteban-lepaul
+    3 imgs  frontend\public\players\eus-bio
+    2 imgs  frontend\public\players\evanilson
+    1 imgs  frontend\public\players\fabi-n-ruiz
+    1 imgs  frontend\public\players\fabien-barthez
+    3 imgs  frontend\public\players\fabio-cannavaro
+    2 imgs  frontend\public\players\fagrie-lakay
+    2 imgs  frontend\public\players\fashion-sakala
+    2 imgs  frontend\public\players\federico-bonazzoli
+    2 imgs  frontend\public\players\felix-nmecha
+    1 imgs  frontend\public\players\ferenc-bene
+    1 imgs  frontend\public\players\ferenc-pusk-s
+    1 imgs  frontend\public\players\ferm-n-l-pez
+    1 imgs  frontend\public\players\fermin-lopez
+    3 imgs  frontend\public\players\fernando-morientes
+    4 imgs  frontend\public\players\fernando-torres
+    2 imgs  frontend\public\players\ferran-torres
+    1 imgs  frontend\public\players\firas-al-buraikan
+    1 imgs  frontend\public\players\fiston-mayele
+    2 imgs  frontend\public\players\fl-ri-n-albert
+    2 imgs  frontend\public\players\florian-thauvin
+    2 imgs  frontend\public\players\folarin-balogun
+    1 imgs  frontend\public\players\francesco-totti
+    2 imgs  frontend\public\players\franck-boli
+    3 imgs  frontend\public\players\franck-rib-ry
+    1 imgs  frontend\public\players\franco-baresi
+    1 imgs  frontend\public\players\franco-cucinotta
+    2 imgs  frontend\public\players\frank-lampard
+    1 imgs  frontend\public\players\frank-rijkaard
+    1 imgs  frontend\public\players\franz-beckenbauer
+    2 imgs  frontend\public\players\franz-beckenbauer-1
+    1 imgs  frontend\public\players\franz-beckenbauer-2
+    1 imgs  frontend\public\players\fredi-bobic
+    1 imgs  frontend\public\players\fritz-walter
+    1 imgs  frontend\public\players\g-nter-netzer
+    1 imgs  frontend\public\players\gabri-veiga
+    2 imgs  frontend\public\players\gabriel-martinelli
+    1 imgs  frontend\public\players\galeno
+    1 imgs  frontend\public\players\garrincha
+    2 imgs  frontend\public\players\gary-lineker
+    2 imgs  frontend\public\players\george-best
+    2 imgs  frontend\public\players\george-weah
+    1 imgs  frontend\public\players\georges-k-vin-nkoudou
+    2 imgs  frontend\public\players\georges-mikautadze
+    2 imgs  frontend\public\players\georginio-wijnaldum
+    1 imgs  frontend\public\players\georgios-koutsias
+    4 imgs  frontend\public\players\gerd-m-ller
+    1 imgs  frontend\public\players\gheorghe-hagi
+    1 imgs  frontend\public\players\gholam-hossein-mazloumi
+    1 imgs  frontend\public\players\giacinto-facchetti
+    1 imgs  frontend\public\players\gianluca-prestianni
+    2 imgs  frontend\public\players\gianluca-scamacca
+    3 imgs  frontend\public\players\gianluigi-buffon
+    1 imgs  frontend\public\players\gianluigi-donnarumma
+    1 imgs  frontend\public\players\gianni-rivera
+    2 imgs  frontend\public\players\gigi-riva
+    1 imgs  frontend\public\players\giovane-lber
+    1 imgs  frontend\public\players\giovanni-simeone
+    2 imgs  frontend\public\players\giuliano
+    1 imgs  frontend\public\players\gon-alo-ramos
+    1 imgs  frontend\public\players\grzegorz-lato
+    1 imgs  frontend\public\players\guillermo-st-bile
+    2 imgs  frontend\public\players\gustavo-bou
+    2 imgs  frontend\public\players\gustavo-varela
+    2 imgs  frontend\public\players\guus-til
+    1 imgs  frontend\public\players\h-ctor-hern-ndez
+    1 imgs  frontend\public\players\h-ctor-yazalde
+    2 imgs  frontend\public\players\hakan-alhano-lu
+    1 imgs  frontend\public\players\hannes-l-hr
+    1 imgs  frontend\public\players\hans-krankl
+    2 imgs  frontend\public\players\haris-tabakovi
+    7 imgs  frontend\public\players\harry-kane
+    1 imgs  frontend\public\players\harry-kane-1
+    2 imgs  frontend\public\players\harvey-barnes
+    1 imgs  frontend\public\players\heiko-herrlich
+    1 imgs  frontend\public\players\helmut-rahn
+    2 imgs  frontend\public\players\henrik-larsson
+    1 imgs  frontend\public\players\homayoun-behzadi
+    1 imgs  frontend\public\players\horst-hrubesch
+    2 imgs  frontend\public\players\hossam-ashraf
+    1 imgs  frontend\public\players\hossam-ghanem
+    2 imgs  frontend\public\players\hossam-hassan
+    4 imgs  frontend\public\players\hristo-stoichkov
+    2 imgs  frontend\public\players\hugo-ekitike
+    1 imgs  frontend\public\players\hugo-s-nchez
+    1 imgs  frontend\public\players\ian-rush
+    1 imgs  frontend\public\players\idrissa-thiam
+    1 imgs  frontend\public\players\igor-belanov
+    1 imgs  frontend\public\players\igor-matanovi
+    1 imgs  frontend\public\players\igor-matanovic
+    2 imgs  frontend\public\players\igor-paix-o
+    2 imgs  frontend\public\players\igor-thiago
+    2 imgs  frontend\public\players\ismael-saibari
+    1 imgs  frontend\public\players\iv-n-barbero
+    4 imgs  frontend\public\players\ivan-toney
+    1 imgs  frontend\public\players\ivo-viktor
+    1 imgs  frontend\public\players\j
+    3 imgs  frontend\public\players\j-rgen-klinsmann
+    2 imgs  frontend\public\players\j-rgen-strand-larsen
+    1 imgs  frontend\public\players\j-rn-andersen
+    1 imgs  frontend\public\players\jacob-trenskow
+    2 imgs  frontend\public\players\jamal-musiala
+    2 imgs  frontend\public\players\james-rodr-guez
+    2 imgs  frontend\public\players\jamie-vardy
+    1 imgs  frontend\public\players\jari-litmanen
+    2 imgs  frontend\public\players\jarrod-bowen
+    1 imgs  frontend\public\players\javi-puado
+    2 imgs  frontend\public\players\jean-philippe-mateta
+    2 imgs  frontend\public\players\jean-pierre-papin
+    1 imgs  frontend\public\players\jean-tigana
+    1 imgs  frontend\public\players\jes-s-mar-a-pereda
+    1 imgs  frontend\public\players\jes-s-ram-rez
+    1 imgs  frontend\public\players\jhonder-c-diz
+    1 imgs  frontend\public\players\jimmy-floyd-hasselbaink
+    1 imgs  frontend\public\players\jimmy-greaves
+    1 imgs  frontend\public\players\jimmy-johnstone
+    2 imgs  frontend\public\players\jo-o-f-lix
+    2 imgs  frontend\public\players\jo-o-pedro
+    1 imgs  frontend\public\players\joao-pedro
+    2 imgs  frontend\public\players\joaqu-n-panichelli
+    1 imgs  frontend\public\players\johan-bakayoko
+    4 imgs  frontend\public\players\johan-cruyff
+    1 imgs  frontend\public\players\john-charles
+    2 imgs  frontend\public\players\jonathan-burkardt
+    2 imgs  frontend\public\players\jonathan-calleri
+    2 imgs  frontend\public\players\jonathan-david
+    1 imgs  frontend\public\players\jonathan-soriano
+    2 imgs  frontend\public\players\jorginho
+    1 imgs  frontend\public\players\jos-altafini
+    1 imgs  frontend\public\players\jos-augusto-torres
+    1 imgs  frontend\public\players\jos-ern-ni-da-rosa
+    1 imgs  frontend\public\players\jos-guas
+    1 imgs  frontend\public\players\jos-nasazzi
+    1 imgs  frontend\public\players\jos-sanfilippo
+    1 imgs  frontend\public\players\josef-masopust
+    2 imgs  frontend\public\players\joselu
+    1 imgs  frontend\public\players\josh-maja
+    1 imgs  frontend\public\players\joshua-king
+    1 imgs  frontend\public\players\josip-skoblar
+    2 imgs  frontend\public\players\jude-bellingham
+    2 imgs  frontend\public\players\juli-n-alvarez
+    2 imgs  frontend\public\players\juli-n-lvarez
+    1 imgs  frontend\public\players\juli-n-qui-ones
+    1 imgs  frontend\public\players\julian-brandt
+    1 imgs  frontend\public\players\julian-quinones
+    1 imgs  frontend\public\players\julien-domingues
+    2 imgs  frontend\public\players\julio-dos-santos
+    3 imgs  frontend\public\players\jupp-heynckes
+    1 imgs  frontend\public\players\just-fontaine
+    2 imgs  frontend\public\players\kai-havertz
+    2 imgs  frontend\public\players\kaj-sierhuis
+    2 imgs  frontend\public\players\kak
+    4 imgs  frontend\public\players\karim-benzema
+    1 imgs  frontend\public\players\karl-heinz-riedle
+    3 imgs  frontend\public\players\karl-heinz-rummenigge
+    1 imgs  frontend\public\players\karl-heinz-schnellinger
+    1 imgs  frontend\public\players\kazimierz-deyna
+    1 imgs  frontend\public\players\kees-kist
+    1 imgs  frontend\public\players\keinan-davis
+    2 imgs  frontend\public\players\kenan-y-ld-z
+    1 imgs  frontend\public\players\kenny-dalglish
+    2 imgs  frontend\public\players\kerem-akt-rko-lu
+    2 imgs  frontend\public\players\kevin-de-bruyne
+    1 imgs  frontend\public\players\kevin-keegan
+    1 imgs  frontend\public\players\kevin-phillips
+    2 imgs  frontend\public\players\keylor-navas
+    3 imgs  frontend\public\players\khvicha-kvaratskhelia
+    2 imgs  frontend\public\players\kike-garc-a
+    2 imgs  frontend\public\players\kim-do-hoon
+    1 imgs  frontend\public\players\klaus-allofs
+    1 imgs  frontend\public\players\klaus-fischer
+    2 imgs  frontend\public\players\koo-ja-cheol
+    7 imgs  frontend\public\players\kylian-mbapp
+    1 imgs  frontend\public\players\kylian-mbappe
+    5 imgs  frontend\public\players\lamine-yamal
+    3 imgs  frontend\public\players\lassine-sinayoko
+    4 imgs  frontend\public\players\lautaro-mart-nez
+    1 imgs  frontend\public\players\lautaro-martinez
+    1 imgs  frontend\public\players\le-nidas
+    2 imgs  frontend\public\players\leandro-antonetti
+    1 imgs  frontend\public\players\leandro-montera-da-silva
+    2 imgs  frontend\public\players\lee-dong-gook
+    1 imgs  frontend\public\players\lee-tae-ho
+    2 imgs  frontend\public\players\lennart-thy
+    1 imgs  frontend\public\players\leonel-s-nchez
+    1 imgs  frontend\public\players\lev-yashin
+    2 imgs  frontend\public\players\lex-grimaldo
+    2 imgs  frontend\public\players\libor-koz-k
+   14 imgs  frontend\public\players\lionel-messi
+    1 imgs  frontend\public\players\lionel-messi-3
+    2 imgs  frontend\public\players\lo-s-openda
+    2 imgs  frontend\public\players\lorenzo-lucca
+    1 imgs  frontend\public\players\lothar-emmerich
+    1 imgs  frontend\public\players\lothar-kobluhn
+    2 imgs  frontend\public\players\lothar-matth-us
+    1 imgs  frontend\public\players\louis-mafouta
+    2 imgs  frontend\public\players\lu-s-fabiano
+    2 imgs  frontend\public\players\lu-s-figo
+    2 imgs  frontend\public\players\luca-toni
+    1 imgs  frontend\public\players\lucas-boy
+    1 imgs  frontend\public\players\lucas-boye
+    2 imgs  frontend\public\players\ludovic-ajorque
+    1 imgs  frontend\public\players\luis-artime
+    1 imgs  frontend\public\players\luis-d-az
+    5 imgs  frontend\public\players\luis-su-rez
+    1 imgs  frontend\public\players\luis-suarez-miramontes-1935
+    1 imgs  frontend\public\players\luis-suarez-sporting
+    1 imgs  frontend\public\players\luis-suarez-sporting-1997
+    1 imgs  frontend\public\players\luis-suarez-uruguay-1987
+    1 imgs  frontend\public\players\luiz-guilherme-da-concei-o-silva
+    2 imgs  frontend\public\players\luiz-o
+    2 imgs  frontend\public\players\luka-modri
+    2 imgs  frontend\public\players\luuk-de-jong
+    2 imgs  frontend\public\players\lvaro-morata
+    1 imgs  frontend\public\players\m-chel
+    1 imgs  frontend\public\players\m-rcio-amoroso
+    1 imgs  frontend\public\players\m-rio-jardel
+    2 imgs  frontend\public\players\mabululu
+    1 imgs  frontend\public\players\magno-alves
+    1 imgs  frontend\public\players\mahmoud-mamdouh
+    2 imgs  frontend\public\players\mahmoud-tr-z-guet
+    1 imgs  frontend\public\players\malcom
+    1 imgs  frontend\public\players\malik-tillman
+    3 imgs  frontend\public\players\manuel-neuer
+    1 imgs  frontend\public\players\marc-overmars
+    1 imgs  frontend\public\players\marcelo-delgado
+    3 imgs  frontend\public\players\marco-van-basten
+    2 imgs  frontend\public\players\marcos-leonardo
+    4 imgs  frontend\public\players\marcus-thuram
+    1 imgs  frontend\public\players\marek-mint-l
+    2 imgs  frontend\public\players\mario-balotelli
+    1 imgs  frontend\public\players\mario-basler
+    2 imgs  frontend\public\players\mario-gomez
+    1 imgs  frontend\public\players\mario-kempes
+    2 imgs  frontend\public\players\mario-mand-uki
+    1 imgs  frontend\public\players\mario-rodr-guez
+    1 imgs  frontend\public\players\martin-max
+    2 imgs  frontend\public\players\mason-greenwood
+    2 imgs  frontend\public\players\mat-as-alustiza
+    2 imgs  frontend\public\players\mateo-pellegrino
+    4 imgs  frontend\public\players\mateo-retegui
+    1 imgs  frontend\public\players\matheus-cunha
+    1 imgs  frontend\public\players\mathis-suray
+    2 imgs  frontend\public\players\matthias-sammer
+    1 imgs  frontend\public\players\mauro-boselli
+    1 imgs  frontend\public\players\mawuli-wayo
+    2 imgs  frontend\public\players\maximilian-beier
+    1 imgs  frontend\public\players\mexx-meerdink
+    2 imgs  frontend\public\players\michael-gregoritsch
+    2 imgs  frontend\public\players\michael-olise
+    2 imgs  frontend\public\players\michael-owen
+    1 imgs  frontend\public\players\michael-preetz
+    5 imgs  frontend\public\players\michel-platini
+    1 imgs  frontend\public\players\michel-preud-homme
+    1 imgs  frontend\public\players\mick-jones
+    2 imgs  frontend\public\players\mika-biereth
+    1 imgs  frontend\public\players\mika-godts
+    2 imgs  frontend\public\players\mikel-oyarzabal
+    1 imgs  frontend\public\players\milan-baro
+    1 imgs  frontend\public\players\milan-gali
+    2 imgs  frontend\public\players\milan-zonneveld
+    1 imgs  frontend\public\players\milo-milutinovi
+    2 imgs  frontend\public\players\miroslav-klose
+    2 imgs  frontend\public\players\mohamed-ali-ben-hammouda
+    1 imgs  frontend\public\players\mohamed-hamdy-zaki
+    1 imgs  frontend\public\players\mohamed-kallon
+    1 imgs  frontend\public\players\mohamed-reda
+    5 imgs  frontend\public\players\mohamed-salah
+    2 imgs  frontend\public\players\mohamed-salem
+    1 imgs  frontend\public\players\mohd-faiz-subri
+    2 imgs  frontend\public\players\moise-kean
+    1 imgs  frontend\public\players\morgan-gibbs-white
+    1 imgs  frontend\public\players\mostafa-el-badry
+    4 imgs  frontend\public\players\mostafa-ziko
+    1 imgs  frontend\public\players\mota
+    2 imgs  frontend\public\players\myziane-maolida
+    1 imgs  frontend\public\players\nahum-stelmach
+    1 imgs  frontend\public\players\nasser-mansi
+    3 imgs  frontend\public\players\neymar
+    2 imgs  frontend\public\players\nick-woltemade
+    1 imgs  frontend\public\players\niclas-f-llkrug
+    1 imgs  frontend\public\players\niclas-fullkrug
+    2 imgs  frontend\public\players\nico-paz
+    1 imgs  frontend\public\players\nicol-s-olivera
+    1 imgs  frontend\public\players\nicolas-anelka
+    2 imgs  frontend\public\players\nicolas-jackson
+    1 imgs  frontend\public\players\nicolo-tresoldi
+    1 imgs  frontend\public\players\nikola-krstovi
+    1 imgs  frontend\public\players\nikola-krstovic
+    1 imgs  frontend\public\players\nikos-machlas
+    2 imgs  frontend\public\players\noa-lang
+    1 imgs  frontend\public\players\norberto-raffo
+    1 imgs  frontend\public\players\oday-dabbagh
+    2 imgs  frontend\public\players\odion-ighalo
+    2 imgs  frontend\public\players\odsonne-douard
+    2 imgs  frontend\public\players\oihan-sancet
+    1 imgs  frontend\public\players\old-ich-nejedl
+    1 imgs  frontend\public\players\oleg-blokhin
+    1 imgs  frontend\public\players\oleg-salenko
+    1 imgs  frontend\public\players\oleh-blokhin
+    2 imgs  frontend\public\players\oli-mcburnie
+    2 imgs  frontend\public\players\oliver-edvardsen
+    1 imgs  frontend\public\players\oliver-kahn
+    1 imgs  frontend\public\players\oliver-mcburnie
+    3 imgs  frontend\public\players\olivier-giroud
+    2 imgs  frontend\public\players\ollie-watkins
+    1 imgs  frontend\public\players\omar-marmoush
+    1 imgs  frontend\public\players\omar-s-vori
+    3 imgs  frontend\public\players\osama-faisal
+    1 imgs  frontend\public\players\oswaldo-ram-rez
+    4 imgs  frontend\public\players\ousmane-demb-l
+    2 imgs  frontend\public\players\pablo
+    1 imgs  frontend\public\players\palhinha
+    1 imgs  frontend\public\players\paolo-maldini
+    2 imgs  frontend\public\players\paolo-rossi
+    2 imgs  frontend\public\players\patrick-kluivert
+    2 imgs  frontend\public\players\patrik-schick
+    2 imgs  frontend\public\players\pau-v-ctor
+    1 imgs  frontend\public\players\paul-breitner
+    2 imgs  frontend\public\players\paul-pogba
+    1 imgs  frontend\public\players\paul-van-himst
+    2 imgs  frontend\public\players\paulinho
+    2 imgs  frontend\public\players\paulo-dybala
+    1 imgs  frontend\public\players\paulo-futre
+    2 imgs  frontend\public\players\pavel-nedv-d
+    2 imgs  frontend\public\players\pavel-ulc
+    1 imgs  frontend\public\players\pedro-gon-alves
+    1 imgs  frontend\public\players\pel
+    1 imgs  frontend\public\players\petar-nov-k
+    1 imgs  frontend\public\players\petar-zhekov
+    1 imgs  frontend\public\players\peter-pacult
+    2 imgs  frontend\public\players\phil-foden
+    2 imgs  frontend\public\players\phillip-tietz
+    2 imgs  frontend\public\players\pierre-emerick-aubameyang
+    2 imgs  frontend\public\players\pio-esposito
+    1 imgs  frontend\public\players\preben-elkj-r
+    1 imgs  frontend\public\players\predrag-mijatovi
+    4 imgs  frontend\public\players\ra-l
+    1 imgs  frontend\public\players\rabah-madjer
+    3 imgs  frontend\public\players\radamel-falcao
+    1 imgs  frontend\public\players\rafa-m-jica
+    1 imgs  frontend\public\players\rafa-silva
+    1 imgs  frontend\public\players\rafik-el-arguioui
+    3 imgs  frontend\public\players\raphinha
+    1 imgs  frontend\public\players\rasmus-h-jlund
+    1 imgs  frontend\public\players\raymond-kopa
+    1 imgs  frontend\public\players\rda-g-ler
+    1 imgs  frontend\public\players\ren-van-der-gijp
+    2 imgs  frontend\public\players\ricardo-goulart
+    2 imgs  frontend\public\players\ricardo-horta
+    1 imgs  frontend\public\players\ricardo-oliveira
+    2 imgs  frontend\public\players\ricardo-pepi
+    2 imgs  frontend\public\players\riccardo-orsolini
+    2 imgs  frontend\public\players\ricky-van-wolfswinkel
+    2 imgs  frontend\public\players\rivaldo
+    1 imgs  frontend\public\players\rob-rensenbrink
+    5 imgs  frontend\public\players\robert-lewandowski
+    1 imgs  frontend\public\players\robert-prosine-ki
+    3 imgs  frontend\public\players\roberto-baggio
+    1 imgs  frontend\public\players\roberto-carlos
+    1 imgs  frontend\public\players\roberto-fern-ndez
+    1 imgs  frontend\public\players\roberto-fernandez
+    1 imgs  frontend\public\players\roberto-nanni
+    3 imgs  frontend\public\players\robin-van-persie
+    2 imgs  frontend\public\players\rodri
+    2 imgs  frontend\public\players\rodrigo-mora
+    1 imgs  frontend\public\players\rodrigo-zalazar
+    2 imgs  frontend\public\players\rodrygo
+    2 imgs  frontend\public\players\roger-mart-nez
+    1 imgs  frontend\public\players\roland-wohlfarth
+    3 imgs  frontend\public\players\rom-rio
+    3 imgs  frontend\public\players\romelu-lukaku
+    1 imgs  frontend\public\players\ronald-koeman
+    3 imgs  frontend\public\players\ronaldinho
+    8 imgs  frontend\public\players\ronaldo
+    1 imgs  frontend\public\players\ronaldo-1
+    1 imgs  frontend\public\players\ronaldo-2
+    1 imgs  frontend\public\players\roy-makaay
+    1 imgs  frontend\public\players\rudi-v-ller
+    1 imgs  frontend\public\players\rudolf-brunnenmeier
+    1 imgs  frontend\public\players\rui-guas
+    2 imgs  frontend\public\players\ruud-gullit
+    1 imgs  frontend\public\players\ruud-krol
+    2 imgs  frontend\public\players\ruud-van-nistelrooy
+    1 imgs  frontend\public\players\s-ndor-kocsis
+    1 imgs  frontend\public\players\s-ren-lerby
+    1 imgs  frontend\public\players\s-ren-tengstedt
+    3 imgs  frontend\public\players\sadio-man
+    1 imgs  frontend\public\players\said-el-mala
+    1 imgs  frontend\public\players\salah-mohsen
+    2 imgs  frontend\public\players\salem-al-dawsari
+    1 imgs  frontend\public\players\salva-ballesta
+    1 imgs  frontend\public\players\salvador-caba-as
+    2 imgs  frontend\public\players\salvatore-schillaci
+    2 imgs  frontend\public\players\samu-aghehowa
+    2 imgs  frontend\public\players\samuel-essende
+    1 imgs  frontend\public\players\sandro-mazzola
+    2 imgs  frontend\public\players\santiago-gim-nez
+    2 imgs  frontend\public\players\santiago-salcedo
+    2 imgs  frontend\public\players\savo-milo-evi
+    2 imgs  frontend\public\players\scar-cardozo
+    3 imgs  frontend\public\players\scott-mctominay
+    2 imgs  frontend\public\players\sem-steijn
+    1 imgs  frontend\public\players\sergei-yuran
+    1 imgs  frontend\public\players\sergej-barbarez
+    2 imgs  frontend\public\players\serhou-guirassy
+    1 imgs  frontend\public\players\seven-players
+    1 imgs  frontend\public\players\shady-hussein
+    2 imgs  frontend\public\players\simon-banza
+    1 imgs  frontend\public\players\sodiq-awujoola
+    2 imgs  frontend\public\players\son-heung-min
+    1 imgs  frontend\public\players\sotiris-kaiafas
+    1 imgs  frontend\public\players\stefan-kuntz
+    1 imgs  frontend\public\players\stephen-worgu
+    2 imgs  frontend\public\players\steven-bergwijn
+    3 imgs  frontend\public\players\steven-gerrard
+    2 imgs  frontend\public\players\sven-mijnans
+    2 imgs  frontend\public\players\talisca
+    1 imgs  frontend\public\players\teddy-sheringham
+    2 imgs  frontend\public\players\terem-moffi
+    1 imgs  frontend\public\players\terry-mcdermott
+    1 imgs  frontend\public\players\theodoros-zagorakis
+    1 imgs  frontend\public\players\theofanis-gekas
+    2 imgs  frontend\public\players\thiago-ribeiro
+    2 imgs  frontend\public\players\thibaut-courtois
+    2 imgs  frontend\public\players\thierno-barry
+    3 imgs  frontend\public\players\thierry-henry
+    1 imgs  frontend\public\players\thierry-henry-1
+    1 imgs  frontend\public\players\thierry-henry-2
+    2 imgs  frontend\public\players\thijs-dallinga
+    2 imgs  frontend\public\players\thom-van-bergen
+    1 imgs  frontend\public\players\thomas-allofs
+    2 imgs  frontend\public\players\thomas-christiansen
+    2 imgs  frontend\public\players\thomas-m-ller
+    2 imgs  frontend\public\players\tijjani-noslin
+    2 imgs  frontend\public\players\tim-kleindienst
+    2 imgs  frontend\public\players\tobias-lauritsen
+    2 imgs  frontend\public\players\tolu-arokodare
+    1 imgs  frontend\public\players\tomas-brolin
+    2 imgs  frontend\public\players\toni-mart-nez
+    1 imgs  frontend\public\players\toni-polster
+    1 imgs  frontend\public\players\torbj-rn-nilsson
+    1 imgs  frontend\public\players\tr-sor-mputu
+    3 imgs  frontend\public\players\troy-parrott
+    1 imgs  frontend\public\players\ulf-kirsten
+    1 imgs  frontend\public\players\uwe-seeler
+    1 imgs  frontend\public\players\valentin-ivanov
+    3 imgs  frontend\public\players\vangelis-pavlidis
+    2 imgs  frontend\public\players\vedat-muriqi
+    2 imgs  frontend\public\players\victor-boniface
+    2 imgs  frontend\public\players\victor-osimhen
+    2 imgs  frontend\public\players\viktor-gy-keres
+    1 imgs  frontend\public\players\viktor-ponedelnik
+    4 imgs  frontend\public\players\vin-cius-j-nior
+    2 imgs  frontend\public\players\virgil-van-dijk
+    2 imgs  frontend\public\players\vitinha
+    1 imgs  frontend\public\players\vladica-kova-evi
+    2 imgs  frontend\public\players\wallyson
+    1 imgs  frontend\public\players\wendell-silva-lira
+    2 imgs  frontend\public\players\wesley-sa-d
+    2 imgs  frontend\public\players\wesley-sneijder
+    2 imgs  frontend\public\players\wessam-abou-ali
+    1 imgs  frontend\public\players\wim-kieft
+    2 imgs  frontend\public\players\wissam-ben-yedder
+    1 imgs  frontend\public\players\wout-weghorst
+    1 imgs  frontend\public\players\wynton-rufer
+    3 imgs  frontend\public\players\xavi
+    2 imgs  frontend\public\players\yanis-begraoui
+    2 imgs  frontend\public\players\yannick-carrasco
+    2 imgs  frontend\public\players\yassir-zabiri
+    2 imgs  frontend\public\players\yaw-annor
+    2 imgs  frontend\public\players\yoane-wissa
+    2 imgs  frontend\public\players\yoon-bit-garam
+    1 imgs  frontend\public\players\yosuke-kashiwagi
+    1 imgs  frontend\public\players\younes-ebnoutalib
+    1 imgs  frontend\public\players\younis-mahmoud
+    2 imgs  frontend\public\players\youssef-en-nesyri
+    2 imgs  frontend\public\players\yuito-suzuki
+    2 imgs  frontend\public\players\yuma-suzuki
+    1 imgs  frontend\public\players\zbigniew-boniek
+    1 imgs  frontend\public\players\zico
+    4 imgs  frontend\public\players\zinedine-zidane
+    2 imgs  frontend\public\players\zizo
+    2 imgs  frontend\public\players\zlatan-ibrahimovi

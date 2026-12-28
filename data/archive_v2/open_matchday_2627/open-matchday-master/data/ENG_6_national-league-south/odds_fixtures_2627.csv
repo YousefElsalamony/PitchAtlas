@@ -1,0 +1,25 @@
+gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
+25,2027-01-02,16:00,Weston-super-Mare,Slough,ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Torquay,Farnborough,ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Maidenhead,Salisbury,ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Horsham FC,Hemel Hempstead,ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Hampton & Richmond,Tonbridge,ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Farnham,Walton & Hersham,ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Dover,Maidstone,ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Dag & Red,Chelmsford,ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Chesham,Dorking,ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Braintree,Ebbsfleet,ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,Billericay,Folkestone,ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+25,2027-01-02,16:00,AFC Totton,Truro,ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,2027-01-02T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Weston-super-Mare,Truro,ENG_20261228T1500_weston-super-mare_vs_truro,zXYoRK36,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Torquay,Salisbury,ENG_20261228T1500_torquay_vs_salisbury,G2xWU24s,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Maidenhead,Walton & Hersham,ENG_20261228T1500_maidenhead_vs_walton-hersham,pKo0zPtK,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Horsham FC,Tonbridge,ENG_20261228T1500_horsham-fc_vs_tonbridge,IDgECLlD,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Hampton & Richmond,Hemel Hempstead,ENG_20261228T1500_hampton-richmond_vs_hemel-hempstead,p0e6EsK0,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Farnham,Dorking,ENG_20261228T1500_farnham_vs_dorking-wanderers,v3hbG3kl,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Dover,Ebbsfleet,ENG_20261228T1500_dover-ath_vs_ebbsfleet,Y3QQYB5F,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Dag & Red,Maidstone,ENG_20261228T1500_dagenham-red_vs_maidstone,0jSIzYz3,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Chesham,Slough,ENG_20261228T1500_chesham_vs_slough-town,WGmZSLHd,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Braintree,Folkestone,ENG_20261228T1500_braintree_vs_folkestone,bkzSUsmp,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,Billericay,Chelmsford,ENG_20261228T1500_billericay_vs_chelmsford,2Jldz4PM,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+24,2026-12-28,16:00,AFC Totton,Farnborough,ENG_20261228T1500_afc-totton_vs_farnborough,fgolxQfA,2026-12-28T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z

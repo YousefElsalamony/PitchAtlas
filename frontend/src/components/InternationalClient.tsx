@@ -1,4 +1,6 @@
 "use client";
+
+import { NationFlag, resolveNationBadgeUrl } from "@/components/SportsBadges";
 /* eslint-disable @next/next/no-img-element */
 
 import { useMemo, useState } from "react";
@@ -54,6 +56,8 @@ const NATION_ISO2: Record<string, string> = {
 };
 
 function nationFlag(name: string): string | null {
+  const local = resolveNationBadgeUrl(name);
+  if (local) return local;
   const code = NATION_ISO2[name];
   return code ? `https://flagcdn.com/w40/${code}.png` : null;
 }
@@ -220,7 +224,7 @@ export default function InternationalClient({
             <div className="mt-4 space-y-4">
               <div className="grid grid-cols-3 gap-2 text-center font-mono">
                 <div className="rounded-lg border border-border-subtle bg-canvas p-2.5">
-                  <div className="text-[10px] text-text-muted">{rowA.team} Win</div>
+                  <div className="inline-flex items-center gap-1.5 text-[10px] text-text-muted"><NationFlag name={rowA.team} size={14} /><span>{rowA.team} Win</span></div>
                   <div className="num text-lg font-bold text-text-primary">{sim.pH.toFixed(1)}%</div>
                   <div className="text-[10px] text-text-muted">xG {sim.lamA.toFixed(2)}</div>
                 </div>
@@ -230,7 +234,7 @@ export default function InternationalClient({
                   <div className="text-[10px] text-text-muted">&Delta;Elo {(rowA.elo - rowB.elo).toFixed(0)}</div>
                 </div>
                 <div className="rounded-lg border border-border-subtle bg-canvas p-2.5">
-                  <div className="text-[10px] text-text-muted">{rowB.team} Win</div>
+                  <div className="inline-flex items-center gap-1.5 text-[10px] text-text-muted"><NationFlag name={rowB.team} size={14} /><span>{rowB.team} Win</span></div>
                   <div className="num text-lg font-bold text-text-primary">{sim.pA.toFixed(1)}%</div>
                   <div className="text-[10px] text-text-muted">xG {sim.lamB.toFixed(2)}</div>
                 </div>

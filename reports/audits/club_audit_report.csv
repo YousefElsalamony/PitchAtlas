@@ -1,0 +1,173 @@
+﻿status,reason,player,qid,comp,edition,season,old_club,new_club,candidates
+AUTO_FIX,fill_blank_club,Bafétimbi Gomis,Q11966,AFC_CL,AFC_CL_2019,2019,,Al Hilal SFC,Al Hilal SFC
+AUTO_FIX,wrong_club_champion,Carlos Adriano Sousa Cruz,Q5041674,AFC_CL,AFC_CL_2016,2016,Jeonbuk Hyundai Motors FC,FC Seoul,FC Seoul
+AUTO_FIX,wrong_club_champion,Asamoah Gyan,Q222746,AFC_CL,AFC_CL_2014,2014,Western Sydney Wanderers FC,Al Ain FC,Al Ain FC
+AUTO_FIX,wrong_club_champion,Ricardo Oliveira,Q315079,AFC_CL,AFC_CL_2012,2012,Ulsan HD FC,Al Jazira Club,Al Jazira Club
+AUTO_FIX,wrong_club_champion,Lee Dong-gook,Q347423,AFC_CL,AFC_CL_2011,2011,Al Sadd Sports Club,Jeonbuk Hyundai Motors FC,Jeonbuk Hyundai Motors FC
+AUTO_FIX,verified_override,José Roberto Rodrigues Mota,Q488971,AFC_CL,AFC_CL_2010,2010,Seongnam FC,Suwon Samsung Bluewings FC,
+AUTO_FIX,verified_override,Leandro Montera da Silva,Q180977,AFC_CL,AFC_CL_2009,2009,FC Pohang Steelers,Gamba Osaka,
+AUTO_FIX,verified_override,Nantawat Tansopa,Q1964759,AFC_CL,AFC_CL_2008,2008,Gamba Osaka,Krung Thai Bank F.C.,
+AUTO_FIX,wrong_club_champion,Mota,Q489966,AFC_CL,AFC_CL_2007,2007,Urawa Red Diamonds,Seongnam FC,Seongnam FC
+AUTO_FIX,wrong_club_champion,Magno Alves,Q483457,AFC_CL,AFC_CL_2006,2006,Jeonbuk Hyundai Motors FC,Gamba Osaka,Gamba Osaka
+AUTO_FIX,wrong_club_champion,Kim Do-hoon,Q302129,AFC_CL,AFC_CL_2004,2004,Al Ittihad FC,Seongnam FC,Seongnam FC
+AUTO_FIX,wrong_club_champion,Hao Haidong,Q380269,AFC_CL,AFC_CL_2002,2002,Al Ain FC,Dalian Shide F.C.,Dalian Shide F.C.
+AUTO_FIX,strip_verbose_nat_suffix,Almoez Ali,Q21011188,ASIAN_CUP,ASIAN_CUP_2019,2019,Qatar men's national football team,Qatar,Qatar
+AUTO_FIX,wrong_nat_champion,Ali Mabkhout,Q1089907,ASIAN_CUP,ASIAN_CUP_2015,2015,Australia men's national soccer team,United Arab Emirates,United Arab Emirates
+AUTO_FIX,strip_verbose_nat_suffix,Koo Ja-cheol,Q348543,ASIAN_CUP,ASIAN_CUP_2011,2011,South Korea men's national football team,South Korea,South Korea
+AUTO_FIX,strip_verbose_nat_suffix,Younis Mahmoud,Q318780,ASIAN_CUP,ASIAN_CUP_2007,2007,Iraq men's national football team,Iraq,Iraq
+AUTO_FIX,wrong_nat_champion,A'ala Hubail,Q277652,ASIAN_CUP,ASIAN_CUP_2004,2004,Japan men's national football team,Bahrain,Bahrain
+AUTO_FIX,wrong_nat_champion,Lee Dong-gook,Q347423,ASIAN_CUP,ASIAN_CUP_2000,2000,Japan men's national football team,South Korea,South Korea
+AUTO_FIX,wrong_nat_champion,Ali Daei,Q159622,ASIAN_CUP,ASIAN_CUP_1996,1996,Saudi Arabia men's national football team,Iran,Iran
+AUTO_FIX,wrong_nat_champion,Fahad Al-Bishi,Q1381515,ASIAN_CUP,ASIAN_CUP_1992,1992,Japan men's national football team,Saudi Arabia,Saudi Arabia
+AUTO_FIX,wrong_nat_champion,Lee Tae-ho,Q495913,ASIAN_CUP,ASIAN_CUP_1988,1988,Saudi Arabia men's national football team,South Korea,South Korea
+AUTO_FIX,wrong_nat_champion,Jia Xiuquan,Q167154,ASIAN_CUP,ASIAN_CUP_1984,1984,Saudi Arabia men's national football team,China,China
+AUTO_FIX,wrong_nat_champion,Behtash Fariba,Q2639014,ASIAN_CUP,ASIAN_CUP_1980,1980,Kuwait national football team,Iran,Iran
+AUTO_FIX,strip_verbose_nat_suffix,Gholam Hossein Mazloumi,Q3052433,ASIAN_CUP,ASIAN_CUP_1976,1976,Iran men's national football team,Iran,Iran
+AUTO_FIX,strip_verbose_nat_suffix,Hossein Kalani,Q3058080,ASIAN_CUP,ASIAN_CUP_1972,1972,Iran men's national football team,Iran,Iran
+AUTO_FIX,strip_verbose_nat_suffix,Homayoun Behzadi,Q3043530,ASIAN_CUP,ASIAN_CUP_1968,1968,Iran men's national football team,Iran,Iran
+AUTO_FIX,wrong_nat_champion,Inder Singh,Q3150040,ASIAN_CUP,ASIAN_CUP_1964,1964,Palestine men's national football team,India,India
+AUTO_FIX,strip_verbose_nat_suffix,Cho Yoon-ok,Q486349,ASIAN_CUP,ASIAN_CUP_1960,1960,South Korea men's national football team,South Korea,South Korea
+AUTO_FIX,wrong_nat_champion,Nahum Stelmach,Q2704548,ASIAN_CUP,ASIAN_CUP_1956,1956,South Korea men's national football team,Israel,Israel
+AUTO_FIX,wrong_club_champion,Mfon Udoh,Q18638125,CAF_CL,CAF_CL_2016,2016,Mamelodi Sundowns F.C.,Enyimba International F.C.,Enyimba International F.C.
+AUTO_FIX,verified_override,Emmanuel Clottey,Q743518,CAF_CL,CAF_CL_2012,2012,Al Ahly SC,Berekum Chelsea F.C.,
+AUTO_FIX,wrong_club_champion,Edward Sadomba,Q3048664,CAF_CL,CAF_CL_2011,2011,Espérance Sportive de Tunis,Al-Hilal Club,Al-Hilal Club
+AUTO_FIX,wrong_club_champion,Stephen Worgu,Q1747773,CAF_CL,CAF_CL_2008,2008,Al Ahly SC,Enyimba International F.C.,Enyimba International F.C.
+AUTO_FIX,wrong_club_champion,Trésor Mputu,Q1370148,CAF_CL,CAF_CL_2007,2007,Étoile Sportive du Sahel,TP Mazembe,TP Mazembe
+AUTO_FIX,egy_al_ittihad_disambig,Mabululu,,EGY,EGY_2023-24,2023/24,Al Ittihad,Al Ittihad Alexandria,
+AUTO_FIX,strip_verbose_nat_suffix,Rodri,Q20994118,EURO,EURO_2024,2024,Spain men's national football team,Spain,Spain
+AUTO_FIX,strip_verbose_nat_suffix,Lamine Yamal,Q113704154,EURO,EURO_2024,2024,Spain men's national football team,Spain,Spain
+AUTO_FIX,strip_verbose_nat_suffix,Cristiano Ronaldo,Q11571,EURO,EURO_2021,2021,Portugal men's national football team,Portugal,Portugal
+AUTO_FIX,strip_verbose_nat_suffix,Patrik Schick,Q16910257,EURO,EURO_2021,2021,Czechia men's national football team,Czechia,Czechia
+AUTO_FIX,strip_verbose_nat_suffix,Gianluigi Donnarumma,Q20830808,EURO,EURO_2021,2021,Italy men's national association football team,Italy,Italy
+AUTO_FIX,strip_verbose_nat_suffix,Antoine Griezmann,Q455462,EURO,EURO_2016,2016,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Mario Mandžukić,Q187171,EURO,EURO_2012,2012,Croatia men's national football team,Croatia,Croatia
+AUTO_FIX,strip_verbose_nat_suffix,Mario Gomez,Q45766,EURO,EURO_2012,2012,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Alan Dzagoev,Q20469,EURO,EURO_2012,2012,Russia men's national football team,Russia,Russia
+AUTO_FIX,strip_verbose_nat_suffix,Cristiano Ronaldo,Q11571,EURO,EURO_2012,2012,Portugal men's national football team,Portugal,Portugal
+AUTO_FIX,strip_verbose_nat_suffix,Mario Balotelli,Q129700,EURO,EURO_2012,2012,Italy men's national association football team,Italy,Italy
+AUTO_FIX,strip_verbose_nat_suffix,Fernando Torres,Q42731,EURO,EURO_2012,2012,Spain men's national football team,Spain,Spain
+AUTO_FIX,strip_verbose_nat_suffix,Andrés Iniesta,Q43729,EURO,EURO_2012,2012,Spain men's national football team,Spain,Spain
+AUTO_FIX,strip_verbose_nat_suffix,David Villa,Q83006,EURO,EURO_2008,2008,Spain men's national football team,Spain,Spain
+AUTO_FIX,strip_verbose_nat_suffix,Milan Baroš,Q180581,EURO,EURO_2004,2004,Czechia men's national football team,Czechia,Czechia
+AUTO_FIX,strip_verbose_nat_suffix,Theodoros Zagorakis,Q296452,EURO,EURO_2004,2004,Greece men's national football team,Greece,Greece
+AUTO_FIX,strip_verbose_nat_suffix,Savo Milošević,Q240456,EURO,EURO_2000,2000,Serbia and Montenegro national football team,Serbia and Montenegro,Serbia; Serbia and Montenegro
+AUTO_FIX,strip_verbose_nat_suffix,Patrick Kluivert,Q189686,EURO,EURO_2000,2000,Netherlands national association football team,Netherlands,Netherlands
+AUTO_FIX,strip_verbose_nat_suffix,Zinedine Zidane,Q1835,EURO,EURO_2000,2000,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Alan Shearer,Q483583,EURO,EURO_1996,1996,England men's national association football team,England,England
+AUTO_FIX,strip_verbose_nat_suffix,Matthias Sammer,Q57183,EURO,EURO_1996,1996,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Tomas Brolin,Q361435,EURO,EURO_1992,1992,Sweden men's national football team,Sweden,Sweden
+AUTO_FIX,strip_verbose_nat_suffix,Karl-Heinz Riedle,Q159951,EURO,EURO_1992,1992,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Henrik Larsen,Q718900,EURO,EURO_1992,1992,Denmark men's national football team,Denmark,Denmark
+AUTO_FIX,strip_verbose_nat_suffix,Dennis Bergkamp,Q185389,EURO,EURO_1992,1992,Netherlands national association football team,Netherlands,Netherlands
+AUTO_FIX,strip_verbose_nat_suffix,Marco van Basten,Q483629,EURO,EURO_1988,1988,Netherlands national association football team,Netherlands,Netherlands
+AUTO_FIX,strip_verbose_nat_suffix,Michel Platini,Q4261,EURO,EURO_1984,1984,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Klaus Allofs,Q166336,EURO,EURO_1980,1980,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Dieter Müller,Q60417,EURO,EURO_1976,1976,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Gerd Müller,Q43744,EURO,EURO_1972,1972,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Dragan Džajić,Q297357,EURO,EURO_1968,1968,Yugoslavia men's national football team,Yugoslavia,Yugoslavia
+AUTO_FIX,strip_verbose_nat_suffix,Ferenc Bene,Q361244,EURO,EURO_1964,1964,Hungary men's national football team,Hungary,Hungary
+AUTO_FIX,strip_verbose_nat_suffix,Dezső Novák,Q1059109,EURO,EURO_1964,1964,Hungary men's national football team,Hungary,Hungary
+AUTO_FIX,strip_verbose_nat_suffix,Jesús María Pereda,Q630966,EURO,EURO_1964,1964,Spain men's national football team,Spain,Spain
+AUTO_FIX,strip_verbose_nat_suffix,Milan Galić,Q2318901,EURO,EURO_1960,1960,Yugoslavia men's national football team,Yugoslavia,Yugoslavia
+AUTO_FIX,strip_verbose_nat_suffix,Dražan Jerković,Q314764,EURO,EURO_1960,1960,Yugoslavia men's national football team,Yugoslavia,Yugoslavia
+AUTO_FIX,strip_verbose_nat_suffix,François Heutte,Q1377343,EURO,EURO_1960,1960,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Viktor Ponedelnik,Q175695,EURO,EURO_1960,1960,Soviet Union national association football team,Soviet Union,Soviet Union
+AUTO_FIX,strip_verbose_nat_suffix,Valentin Ivanov,Q313309,EURO,EURO_1960,1960,Soviet Union national association football team,Soviet Union,Soviet Union
+AUTO_FIX,verified_override,Jonathan Calleri,Q16298050,LIBERTADORES,LIBERTADORES_2016,2016,Atlético Nacional,São Paulo FC,
+MANUAL_REVIEW,skipped_suspicious_wd_row,Rodrigo Mendes,Q1185466,LIBERTADORES,LIBERTADORES_2012,2012,S.C. Corinthians Paulista,,Verify player/year (Rodrigo Mendes won 2002 Libertadores w/ Gremio)
+AUTO_FIX,verified_override,Thiago Ribeiro,Q1031999,LIBERTADORES,LIBERTADORES_2010,2010,S.C. Internacional,Cruzeiro E.C.,
+AUTO_FIX,wrong_club_champion,Salvador Cabañas,Q343080,LIBERTADORES,LIBERTADORES_2008,2008,Liga Deportiva Universitaria de Quito,Club América,Club América
+AUTO_FIX,verified_override,Santiago Salcedo,Q197728,LIBERTADORES,LIBERTADORES_2005,2005,São Paulo FC,Cerro Porteño,
+AUTO_FIX,verified_override,Luís Fabiano,Q192963,LIBERTADORES,LIBERTADORES_2004,2004,Once Caldas,São Paulo FC,
+AUTO_FIX,wrong_club_champion,Lopes Tigrão,Q210125,LIBERTADORES,LIBERTADORES_2001,2001,Boca Juniors,Sociedade Esportiva Palmeiras,Sociedade Esportiva Palmeiras
+AUTO_FIX,wrong_club_champion,Luizão,Q350756,LIBERTADORES,LIBERTADORES_2000,2000,Boca Juniors,S.C. Corinthians Paulista,S.C. Corinthians Paulista
+AUTO_FIX,wrong_club_champion,Arnoldo Iguarán,Q696868,LIBERTADORES,LIBERTADORES_1988,1988,Club Nacional de Football,Millonarios,Millonarios
+AUTO_FIX,wrong_club_champion,Oswaldo Ramírez,Q1120675,LIBERTADORES,LIBERTADORES_1972,1972,Club Atlético Independiente,Club Universitario de Deportes,Club Universitario de Deportes
+AUTO_FIX,verified_override,Francisco Bertocchi,Q4085233,LIBERTADORES,LIBERTADORES_1970,1970,Estudiantes de La Plata,Liga Deportiva Universitaria de Quito,
+AUTO_FIX,wrong_club_champion,Alberto Ferrero,Q15711392,LIBERTADORES,LIBERTADORES_1969,1969,Estudiantes de La Plata,Santiago Wanderers,Santiago Wanderers
+AUTO_FIX,wrong_club_champion,Daniel Onega,Q3014514,LIBERTADORES,LIBERTADORES_1966,1966,Club Atlético Peñarol,Club Atlético River Plate,Club Atlético River Plate
+AUTO_FIX,wrong_club_champion,Pelé,Q12897,LIBERTADORES,LIBERTADORES_1965,1965,Club Atlético Independiente,Santos F.C.,Santos F.C.
+AUTO_FIX,wrong_club_champion,José Sanfilippo,Q552610,LIBERTADORES,LIBERTADORES_1963,1963,Santos F.C.,Boca Juniors,Boca Juniors
+AUTO_FIX,wrong_club_champion,Osvaldo Panzutto,Q16013484,LIBERTADORES,LIBERTADORES_1961,1961,Club Atlético Peñarol,Club Independiente Santa Fe,Club Independiente Santa Fe
+AUTO_FIX,verified_override,Salva Ballesta,Q703661,SP1,SP1_1999-00,1999/00,Deportivo de A Coruña,Racing de Santander,
+AUTO_FIX,wrong_club_champion,Dieter Hoeneß,Q60414,UCL,UCL_1981-82,1981/82,Aston Villa F.C.,FC Bayern Munich,FC Bayern Munich
+AUTO_FIX,wrong_club_champion,Søren Lerby,Q435337,UCL,UCL_1979-80,1979/80,Nottingham Forest F.C.,AFC Ajax,AFC Ajax
+AUTO_FIX,wrong_club_champion,Claudio Sulser,Q322455,UCL,UCL_1978-79,1978/79,Nottingham Forest F.C.,Grasshopper Club Zürich,Grasshopper Club Zürich
+AUTO_FIX,verified_override,Franco Cucinotta,Q3082363,UCL,UCL_1976-77,1976/77,Liverpool F.C.,FC Zürich,
+AUTO_FIX,wrong_club_champion,Jupp Heynckes,Q152107,UCL,UCL_1975-76,1975/76,FC Bayern Munich,Borussia Mönchengladbach,Borussia Mönchengladbach
+AUTO_FIX,wrong_club_champion,Eduard Markarov,Q960137,UCL,UCL_1974-75,1974/75,FC Bayern Munich,FC Ararat Yerevan,FC Ararat Yerevan
+AUTO_FIX,wrong_club_champion,Gerd Müller,Q43744,UCL,UCL_1972-73,1972/73,AFC Ajax,FC Bayern Munich,FC Bayern Munich
+AUTO_FIX,wrong_club_champion,Antal Dunai,Q507018,UCL,UCL_1971-72,1971/72,AFC Ajax,Újpest FC,Újpest FC
+AUTO_FIX,wrong_club_champion,Antonis Antoniadis,Q606403,UCL,UCL_1970-71,1970/71,AFC Ajax,Panathinaikos F.C.,Panathinaikos F.C.
+AUTO_FIX,wrong_club_champion,Mick Jones,Q404518,UCL,UCL_1969-70,1969/70,Feyenoord Rotterdam,Leeds United F.C.,Leeds United F.C.
+AUTO_FIX,wrong_club_champion,Denis Law,Q233565,UCL,UCL_1968-69,1968/69,AC Milan,Manchester United F.C.,Manchester United F.C.
+AUTO_FIX,wrong_club_champion,Eusébio,Q162043,UCL,UCL_1967-68,1967/68,Manchester United F.C.,S.L. Benfica,S.L. Benfica
+AUTO_FIX,wrong_club_champion,Paul Van Himst,Q362322,UCL,UCL_1966-67,1966/67,Celtic F.C.,R.S.C. Anderlecht,R.S.C. Anderlecht
+AUTO_FIX,wrong_club_champion,Flórián Albert,Q201534,UCL,UCL_1965-66,1965/66,Real Madrid Club de Fútbol,Ferencvárosi TC,Ferencvárosi TC
+AUTO_FIX,wrong_club_champion,Eusébio,Q162043,UCL,UCL_1964-65,1964/65,Inter Milan,S.L. Benfica,S.L. Benfica
+AUTO_FIX,wrong_club_champion,José Augusto Torres,Q508897,UCL,UCL_1964-65,1964/65,Inter Milan,S.L. Benfica,S.L. Benfica
+AUTO_FIX,wrong_club_champion,Vladica Kovačević,Q941181,UCL,UCL_1963-64,1963/64,Inter Milan,FK Partizan,FK Partizan
+AUTO_FIX,wrong_club_champion,Ferenc Puskás,Q482931,UCL,UCL_1961-62,1961/62,S.L. Benfica,Real Madrid Club de Fútbol,Real Madrid Club de Fútbol
+AUTO_FIX,wrong_club_champion,Just Fontaine,Q192749,UCL,UCL_1958-59,1958/59,Real Madrid Club de Fútbol,Stade de Reims,Stade de Reims
+AUTO_FIX,wrong_club_champion,Dennis Viollet,Q462141,UCL,UCL_1956-57,1956/57,Real Madrid Club de Fútbol,Manchester United F.C.,Manchester United F.C.
+AUTO_FIX,wrong_club_champion,Miloš Milutinović,Q957107,UCL,UCL_1955-56,1955/56,Real Madrid Club de Fútbol,FK Partizan,FK Partizan
+AUTO_FIX,wrong_club_champion,Óscar Cardozo,Q213437,UEL,UEL_2009-10,2009/10,Atlético Madrid,S.L. Benfica,S.L. Benfica
+AUTO_FIX,verified_override,Claudio Pizarro,Q109397,UEL,UEL_2009-10,2009/10,Atlético Madrid,SV Werder Bremen,
+AUTO_FIX,strip_verbose_nat_suffix,Kylian Mbappé,Q21621995,WC,WC_2022,2022,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Enzo Fernández,Q96105248,WC,WC_2022,2022,Argentina national football team,Argentina,Argentina
+AUTO_FIX,strip_verbose_nat_suffix,Emiliano Martínez,Q3275904,WC,WC_2022,2022,Argentina national football team,Argentina,Argentina
+AUTO_FIX,strip_verbose_nat_suffix,Harry Kane,Q969725,WC,WC_2018,2018,England men's national association football team,England,England
+AUTO_FIX,strip_verbose_nat_suffix,Kylian Mbappé,Q21621995,WC,WC_2018,2018,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Luka Modrić,Q483837,WC,WC_2018,2018,Croatia men's national football team,Croatia,Croatia
+AUTO_FIX,strip_verbose_nat_suffix,Thibaut Courtois,Q73360,WC,WC_2018,2018,Belgium men's national football team,Belgium,Belgium
+AUTO_FIX,wrong_nat_champion,James Rodríguez,Q368441,WC,WC_2014,2014,Germany men's national association football team,Colombia,Colombia
+AUTO_FIX,strip_verbose_nat_suffix,Manuel Neuer,Q107365,WC,WC_2014,2014,Germany men's national association football team,Germany,Germany
+AUTO_FIX,wrong_nat_champion,Paul Pogba,Q129027,WC,WC_2014,2014,Germany men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Wesley Sneijder,Q124086,WC,WC_2010,2010,Netherlands national association football team,Netherlands,Netherlands
+AUTO_FIX,strip_verbose_nat_suffix,Diego Forlán,Q261534,WC,WC_2010,2010,Uruguay men's national football team,Uruguay,Uruguay
+AUTO_FIX,strip_verbose_nat_suffix,David Villa,Q83006,WC,WC_2010,2010,Spain men's national football team,Spain,Spain
+AUTO_FIX,strip_verbose_nat_suffix,Thomas Müller,Q43666,WC,WC_2010,2010,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Miroslav Klose,Q80471,WC,WC_2006,2006,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Ronaldo,Q529207,WC,WC_2002,2002,Brazil men's national football team,Brazil,Brazil
+AUTO_FIX,strip_verbose_nat_suffix,Davor Šuker,Q189217,WC,WC_1998,1998,Croatia men's national football team,Croatia,Croatia
+AUTO_FIX,strip_verbose_nat_suffix,Ronaldo,Q529207,WC,WC_1998,1998,Brazil men's national football team,Brazil,Brazil
+AUTO_FIX,strip_verbose_nat_suffix,Fabien Barthez,Q191139,WC,WC_1998,1998,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Michael Owen,Q128829,WC,WC_1998,1998,England men's national association football team,England,England
+AUTO_FIX,strip_verbose_nat_suffix,Hristo Stoichkov,Q187125,WC,WC_1994,1994,Bulgaria men's national football team,Bulgaria,Bulgaria
+AUTO_FIX,strip_verbose_nat_suffix,Oleg Salenko,Q295746,WC,WC_1994,1994,Russia men's national football team,Russia,Russia
+AUTO_FIX,strip_verbose_nat_suffix,Romário,Q178649,WC,WC_1994,1994,Brazil men's national football team,Brazil,Brazil
+AUTO_FIX,strip_verbose_nat_suffix,Michel Preud'homme,Q315992,WC,WC_1994,1994,Belgium men's national football team,Belgium,Belgium
+AUTO_FIX,strip_verbose_nat_suffix,Marc Overmars,Q219248,WC,WC_1994,1994,Netherlands national association football team,Netherlands,Netherlands
+AUTO_FIX,strip_verbose_nat_suffix,Salvatore Schillaci,Q295307,WC,WC_1990,1990,Italy men's national association football team,Italy,Italy
+AUTO_FIX,strip_verbose_nat_suffix,Robert Prosinečki,Q298190,WC,WC_1990,1990,Yugoslavia men's national football team,Yugoslavia,Yugoslavia
+AUTO_FIX,strip_verbose_nat_suffix,Gary Lineker,Q47778,WC,WC_1986,1986,England men's national association football team,England,England
+AUTO_FIX,strip_verbose_nat_suffix,Diego Maradona,Q17515,WC,WC_1986,1986,Argentina national football team,Argentina,Argentina
+AUTO_FIX,strip_verbose_nat_suffix,Paolo Rossi,Q178628,WC,WC_1982,1982,Italy men's national association football team,Italy,Italy
+AUTO_FIX,strip_verbose_nat_suffix,Mario Kempes,Q180649,WC,WC_1978,1978,Argentina national football team,Argentina,Argentina
+AUTO_FIX,strip_verbose_nat_suffix,Grzegorz Lato,Q271557,WC,WC_1974,1974,Poland men's national football team,Poland,Poland
+AUTO_FIX,strip_verbose_nat_suffix,Władysław Żmuda,Q727926,WC,WC_1974,1974,Poland men's national football team,Poland,Poland
+AUTO_FIX,strip_verbose_nat_suffix,Gerd Müller,Q43744,WC,WC_1970,1970,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Eusébio,Q162043,WC,WC_1966,1966,Portugal men's national football team,Portugal,Portugal
+AUTO_FIX,strip_verbose_nat_suffix,Bobby Charlton,Q171583,WC,WC_1966,1966,England men's national association football team,England,England
+AUTO_FIX,strip_verbose_nat_suffix,Franz Beckenbauer,Q4457,WC,WC_1966,1966,Germany men's national association football team,Germany,Germany
+AUTO_FIX,strip_verbose_nat_suffix,Flórián Albert,Q201534,WC,WC_1962,1962,Hungary men's national football team,Hungary,Hungary
+AUTO_FIX,strip_verbose_nat_suffix,Vavá,Q311445,WC,WC_1962,1962,Brazil men's national football team,Brazil,Brazil
+AUTO_FIX,strip_verbose_nat_suffix,Dražan Jerković,Q314764,WC,WC_1962,1962,Yugoslavia men's national football team,Yugoslavia,Yugoslavia
+AUTO_FIX,strip_verbose_nat_suffix,Valentin Ivanov,Q313309,WC,WC_1962,1962,Soviet Union national association football team,Soviet Union,Soviet Union
+AUTO_FIX,strip_verbose_nat_suffix,Leonel Sánchez,Q314630,WC,WC_1962,1962,Chile men's national football team,Chile,Chile
+AUTO_FIX,strip_verbose_nat_suffix,Garrincha,Q180642,WC,WC_1962,1962,Brazil men's national football team,Brazil,Brazil
+AUTO_FIX,strip_verbose_nat_suffix,Just Fontaine,Q192749,WC,WC_1958,1958,France men's national association football team,France,France
+AUTO_FIX,strip_verbose_nat_suffix,Sándor Kocsis,Q295265,WC,WC_1954,1954,Hungary men's national football team,Hungary,Hungary
+AUTO_FIX,strip_verbose_nat_suffix,Ademir de Menezes,Q332012,WC,WC_1950,1950,Brazil men's national football team,Brazil,Brazil
+AUTO_FIX,strip_verbose_nat_suffix,Leônidas,Q311739,WC,WC_1938,1938,Brazil men's national football team,Brazil,Brazil
+AUTO_FIX,strip_verbose_nat_suffix,Oldřich Nejedlý,Q266489,WC,WC_1934,1934,Czechoslovakia men's national association football team,Czechoslovakia,Czechoslovakia
+AUTO_FIX,strip_verbose_nat_suffix,Guillermo Stábile,Q309645,WC,WC_1930,1930,Argentina national football team,Argentina,Argentina
+AUTO_FIX,strip_verbose_nat_suffix,José Nasazzi,Q312164,WC,WC_1930,1930,Uruguay men's national football team,Uruguay,Uruguay
+MANUAL_REVIEW,skipped_suspicious_wd_row,Rodrigo Mendes,Q1185466,,,2012,S.C. Corinthians Paulista,,Verify player/year (Rodrigo Mendes won 2002 Libertadores w/ Gremio)
+AUTO_FIX,fill_blank_club,Oleh Blokhin,Q186691,,,1974/75,,FC Dynamo Kyiv,FC Dynamo Kyiv
+AUTO_FIX,fill_blank_club,Thomas Müller,Q43666,,,2009/10,,FC Bayern Munich,FC Bayern Munich
+AUTO_FIX,verified_override,Dániel Zsóri,Q61744559,,,2018/19,,Debreceni VSC,
+AUTO_FIX,fill_blank_club,Mohd Faiz Subri,Q68785,,,2015/16,,Penang F.C.,Penang F.C.
+AUTO_FIX,verified_override,Wendell Silva Lira,Q7982480,,,2014/15,,Goianésia Esporte Clube,
+MANUAL_REVIEW,multi_club_season_mismatch,James Rodríguez,Q368441,,,2013/14,,,FC Porto; AS Monaco FC; Real Madrid Club de Fútbol
+MANUAL_REVIEW,multi_club_season_mismatch,Zlatan Ibrahimović,Q46896,,,2012/13,,,AC Milan; Paris Saint-Germain FC

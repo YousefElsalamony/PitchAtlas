@@ -6,6 +6,11 @@ import LiveLeaguesGrid, {
   type ContenderRow,
   type LiveLeagueCardData,
 } from "@/components/LiveLeaguesGrid";
+import LiveSpotlightDesk, {
+  type SpotlightFixtureRow,
+  type SpotlightPayload,
+  type SummaryLeagueRow,
+} from "@/components/LiveSpotlightDesk";
 
 export const dynamic = "force-dynamic";
 
@@ -110,7 +115,11 @@ function extractContenders(detailPayload: unknown): ContenderRow[] {
 }
 
 export default async function LiveSimulationPage() {
-  const payload = await fetchFirstJson(["/simulation/live"]);
+  const [payload, spotlightRaw, atStakeRaw] = await Promise.all([
+    fetchFirstJson(["/simulation/live"]),
+    fetchFirstJson(["/simulation/live/spotlight"]),
+    fetchFirstJson(["/simulation/live/at-stake?limit=240"]),
+  ]);
   const rec = asRecord(payload);
   const rawList: RowObj[] = extractRows(payload, ["leagues", "simulations", "items", "rows"]);
 
@@ -242,7 +251,31 @@ export default async function LiveSimulationPage() {
       />
 
       <StudioContainer>
-        <LiveLeaguesGrid leagues={hydrated} />
+        <div className="space-y-8">
+          <LiveSpotlightDesk
+            leagues={rawList.map((item): SummaryLeagueRow => ({
+              league_code: pickStr(item, ["league_code", "code", "league"]).toUpperCase(),
+              as_of_date: pickStr(item, ["as_of_date", "as_of"]) || null,
+              played_matches: asNum(item.played_matches) ?? 0,
+              n_remaining: asNum(item.n_remaining ?? item.n_remaining_fixtures) ?? 0,
+              teams: asNum(item.teams ?? item.n_teams) ?? 20,
+              title_favourite: pickStr(item, ["title_favourite", "title_favorite", "leader"]) || "-",
+              title_favourite_prob: normalizeProb(asNum(item.title_favourite_prob ?? item.title_prob)) ?? 0,
+              second_favourite: pickStr(item, ["second_favourite", "runner_up"]) || null,
+              second_favourite_prob: normalizeProb(asNum(item.second_favourite_prob)),
+              n_sims: asNum(item.n_sims) ?? asNum(rec?.n_sims) ?? 10000,
+            })).filter((r) => Boolean(r.league_code))}
+            initialSpotlight={
+              spotlightRaw && typeof spotlightRaw === "object" && "title" in spotlightRaw
+                ? (spotlightRaw as SpotlightPayload)
+                : null
+            }
+            initialAtStake={
+              Array.isArray(atStakeRaw) ? (atStakeRaw as SpotlightFixtureRow[]) : []
+            }
+          />
+          <LiveLeaguesGrid leagues={hydrated} />
+        </div>
       </StudioContainer>
     </main>
   );

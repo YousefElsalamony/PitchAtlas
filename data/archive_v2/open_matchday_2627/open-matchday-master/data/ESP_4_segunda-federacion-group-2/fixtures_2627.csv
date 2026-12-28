@@ -1,0 +1,118 @@
+gw,date,time,home,away
+17,2027-01-09,16:30,Naxara,Tudelano
+17,2027-01-09,17:00,Barcelona B,Osasuna B
+17,2027-01-09,17:30,Pena,Arnedo
+17,2027-01-09,18:00,Espanyol B,Terrassa
+17,2027-01-10,12:00,Manresa,Calamocha
+17,2027-01-10,12:00,UD Logrones B,Ebro
+17,2027-01-10,12:00,Utebo FC,Girona B
+17,2027-01-10,16:00,Barbastro,Olot
+17,2027-01-10,17:00,Reus FCR,SD Logrones
+18,2027-01-17,12:00,Manresa,Barbastro
+18,2027-01-17,16:30,Arnedo,Utebo FC
+18,2027-01-17,16:30,Calamocha,Espanyol B
+18,2027-01-17,17:00,Olot,UD Logrones B
+18,2027-01-17,17:00,Osasuna B,Reus FCR
+18,2027-01-17,17:00,Pena,Naxara
+18,2027-01-17,17:00,Terrassa,Ebro
+18,2027-01-17,17:00,Tudelano,Girona B
+18,2027-01-17,17:30,SD Logrones,Barcelona B
+19,2027-01-24,17:00,Barbastro,Tudelano
+19,2027-01-24,17:00,Barcelona B,Manresa
+19,2027-01-24,17:00,Ebro,Osasuna B
+19,2027-01-24,17:00,Espanyol B,Olot
+19,2027-01-24,17:00,Girona B,SD Logrones
+19,2027-01-24,17:00,Naxara,Arnedo
+19,2027-01-24,17:00,Reus FCR,Calamocha
+19,2027-01-24,17:00,UD Logrones B,Terrassa
+19,2027-01-24,17:00,Utebo FC,Pena
+20,2027-01-31,16:30,Calamocha,SD Logrones
+20,2027-01-31,17:00,Arnedo,Espanyol B
+20,2027-01-31,17:00,Barbastro,Naxara
+20,2027-01-31,17:00,Girona B,Ebro
+20,2027-01-31,17:00,Manresa,Reus FCR
+20,2027-01-31,17:00,Pena,Barcelona B
+20,2027-01-31,17:00,Terrassa,Olot
+20,2027-01-31,17:00,Tudelano,Osasuna B
+20,2027-01-31,17:00,UD Logrones B,Utebo FC
+21,2027-02-06,17:00,Barcelona B,Barbastro
+21,2027-02-06,17:00,Ebro,Arnedo
+21,2027-02-06,17:00,Espanyol B,Girona B
+21,2027-02-06,17:00,Naxara,UD Logrones B
+21,2027-02-06,17:00,Olot,Calamocha
+21,2027-02-06,17:00,Osasuna B,Manresa
+21,2027-02-06,17:00,Reus FCR,Terrassa
+21,2027-02-06,17:00,SD Logrones,Pena
+21,2027-02-06,17:00,Utebo FC,Tudelano
+22,2027-02-14,17:00,Arnedo,Barcelona B
+22,2027-02-14,17:00,Calamocha,Naxara
+22,2027-02-14,17:00,Girona B,Barbastro
+22,2027-02-14,17:00,Olot,Osasuna B
+22,2027-02-14,17:00,Pena,Manresa
+22,2027-02-14,17:00,Terrassa,SD Logrones
+22,2027-02-14,17:00,Tudelano,Espanyol B
+22,2027-02-14,17:00,UD Logrones B,Reus FCR
+22,2027-02-14,17:00,Utebo FC,Ebro
+23,2027-02-21,17:00,Barbastro,Terrassa
+23,2027-02-21,17:00,Calamocha,Arnedo
+23,2027-02-21,17:00,Espanyol B,UD Logrones B
+23,2027-02-21,17:00,Manresa,Olot
+23,2027-02-21,17:00,Naxara,Girona B
+23,2027-02-21,17:00,Osasuna B,Utebo FC
+23,2027-02-21,17:00,Pena,Tudelano
+23,2027-02-21,17:00,Reus FCR,Barcelona B
+23,2027-02-21,17:00,SD Logrones,Ebro
+24,2027-02-28,17:00,Arnedo,SD Logrones
+24,2027-02-28,17:00,Barcelona B,Espanyol B
+24,2027-02-28,17:00,Ebro,Tudelano
+24,2027-02-28,17:00,Girona B,Manresa
+24,2027-02-28,17:00,Olot,Naxara
+24,2027-02-28,17:00,Reus FCR,Pena
+24,2027-02-28,17:00,Terrassa,Osasuna B
+24,2027-02-28,17:00,UD Logrones B,Calamocha
+24,2027-02-28,17:00,Utebo FC,Barbastro
+25,2027-03-07,17:00,Barbastro,UD Logrones B
+25,2027-03-07,17:00,Barcelona B,Ebro
+25,2027-03-07,17:00,Espanyol B,Utebo FC
+25,2027-03-07,17:00,Girona B,Arnedo
+25,2027-03-07,17:00,Manresa,Terrassa
+25,2027-03-07,17:00,Naxara,Reus FCR
+25,2027-03-07,17:00,Pena,Olot
+25,2027-03-07,17:00,SD Logrones,Osasuna B
+25,2027-03-07,17:00,Tudelano,Calamocha
+26,2027-03-14,17:00,Calamocha,Barbastro
+26,2027-03-14,17:00,Ebro,Pena
+26,2027-03-14,17:00,Manresa,Espanyol B
+26,2027-03-14,17:00,Naxara,SD Logrones
+26,2027-03-14,17:00,Olot,Girona B
+26,2027-03-14,17:00,Osasuna B,Barcelona B
+26,2027-03-14,17:00,Reus FCR,Utebo FC
+26,2027-03-14,17:00,Terrassa,Arnedo
+26,2027-03-14,17:00,UD Logrones B,Tudelano
+27,2027-03-21,17:00,Arnedo,Osasuna B
+27,2027-03-21,17:00,Barcelona B,Calamocha
+27,2027-03-21,17:00,Ebro,Manresa
+27,2027-03-21,17:00,Espanyol B,Reus FCR
+27,2027-03-21,17:00,Girona B,Terrassa
+27,2027-03-21,17:00,Pena,UD Logrones B
+27,2027-03-21,17:00,SD Logrones,Barbastro
+27,2027-03-21,17:00,Tudelano,Naxara
+27,2027-03-21,17:00,Utebo FC,Olot
+28,2027-03-28,16:00,Barbastro,Ebro
+28,2027-03-28,16:00,Calamocha,Utebo FC
+28,2027-03-28,16:00,Manresa,Arnedo
+28,2027-03-28,16:00,Naxara,Espanyol B
+28,2027-03-28,16:00,Olot,Tudelano
+28,2027-03-28,16:00,Osasuna B,Pena
+28,2027-03-28,16:00,Reus FCR,Girona B
+28,2027-03-28,16:00,Terrassa,Barcelona B
+28,2027-03-28,16:00,UD Logrones B,SD Logrones
+29,2027-04-04,16:00,Arnedo,Barbastro
+29,2027-04-04,16:00,Barcelona B,Olot
+29,2027-04-04,16:00,Ebro,UD Logrones B
+29,2027-04-04,16:00,Osasuna B,Girona B
+29,2027-04-04,16:00,Pena,Calamocha
+29,2027-04-04,16:00,Reus FCR,Tudelano
+29,2027-04-04,16:00,SD Logrones,Manresa
+29,2027-04-04,16:00,Terrassa,Espanyol B
+29,2027-04-04,16:00,Utebo FC,Naxara

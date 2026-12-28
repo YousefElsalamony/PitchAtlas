@@ -38,20 +38,24 @@ export default async function ReportPage() {
         return {
           id: `fig-${idx}`,
           title: cleanName.replace(/\.png$/i, "").replace(/[_-]+/g, " "),
-          url: item.startsWith("/") ? item : `/report/figures/${encodeURIComponent(item)}`,
+          url: `/report-figures/${encodeURIComponent(cleanName)}`,
         };
       }
       const f = asRecord(item);
       if (!f) return null;
-      const url =
+      const rawUrl =
         typeof f.url === "string"
           ? f.url
           : typeof f.path === "string"
             ? f.path
             : typeof f.filename === "string"
-              ? `/report/figures/${encodeURIComponent(f.filename)}`
-              : null;
-      if (!url) return null;
+              ? f.filename
+              : typeof f.file === "string"
+                ? f.file
+                : null;
+      if (!rawUrl) return null;
+      const figFile = rawUrl.split("?")[0].split("/").pop() ?? rawUrl;
+      const url = `/report-figures/${encodeURIComponent(figFile)}`;
       return {
         id: String(f.id ?? `fig-${idx}`),
         title: String(f.title ?? f.name ?? `Figure ${idx + 1}`),
@@ -69,7 +73,7 @@ export default async function ReportPage() {
         kpis={[
           { label: "Format", value: "72ch Editorial", sub: "Print & PDF ready" },
           { label: "Publication Figures", value: fmtInt(figures.length), sub: "Click to inspect" },
-          { label: "Scope", value: "38 Leagues", sub: "1993 to 2026/27" },
+          { label: "Scope", value: "40 Leagues", sub: "38 core + EGY & SAU (1995–2026/27)" },
           { label: "Data Policy", value: "Results Only", sub: "Leakage-audited" },
         ]}
       />

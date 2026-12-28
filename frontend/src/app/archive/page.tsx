@@ -1,8 +1,10 @@
 "use client";
+/* eslint-disable @next/next/no-img-element */
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { PlayerPortrait } from "@/components/PlayerPortrait";
+import { CLUB_BADGE_MAP } from "@/lib/badgeManifest";
 import { SeasonLeaderboardCard } from "@/components/SeasonLeaderboardCard";
 import { API_BASE_URL as API_BASE } from "@/lib/config";
 
@@ -51,14 +53,40 @@ interface AwardRow {
 
 const AWARDS_LIST = [
   { id: "BALLON_DOR", label: "Ballon d'Or (1956–2026)" },
-  { id: "GOLDEN_SHOE", label: "European Golden Shoe (1968–2026)" },
-  { id: "FIFA_THE_BEST", label: "FIFA The Best (1991–2026)" },
-  { id: "CAF_POTY", label: "African Player of the Year" },
-  { id: "AFC_POTY", label: "Asian Player of the Year" },
-  { id: "PUSKAS", label: "FIFA Puskas Award" },
-  { id: "KOPA", label: "Kopa Trophy" },
-  { id: "YASHIN", label: "Yashin Trophy" },
+  { id: "EUROPEAN_GOLDEN_SHOE", label: "European Golden Shoe (1968–2026)" },
+  { id: "FIFA_THE_BEST", label: "FIFA World / The Best (1991–2025)" },
+  { id: "UEFA_MEN_POTY", label: "UEFA Men's POTY (2011–2023)" },
+  { id: "PUSKAS", label: "FIFA Puskás Award (2009–2025)" },
+  { id: "CAF_POTY", label: "African Player of the Year (1970–2026)" },
+  { id: "AFC_POTY", label: "Asian Player of the Year (1988–2026)" },
+  { id: "KOPA", label: "Kopa Trophy (2018–2026)" },
+  { id: "YASHIN", label: "Yashin Trophy (2019–2026)" },
+  { id: "BALLON_DOR_FEMININ", label: "Ballon d'Or Féminin (2018–2026)" },
+  { id: "FIFA_BEST_WOMEN", label: "The Best FIFA Women (2016–2025)" },
+  { id: "FIFA_WOMEN_POTY", label: "FIFA Women's World Player (2001–2015)" },
+  { id: "UEFA_WOMEN_POTY", label: "UEFA Women's POTY (2013–2023)" },
 ];
+
+
+function normalizeClubBadgeKey(name: string): string {
+  return name
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+function lookupClubBadge(name?: string | null): string | null {
+  if (!name) return null;
+  const k = normalizeClubBadgeKey(name);
+  return (
+    CLUB_BADGE_MAP[k] ??
+    CLUB_BADGE_MAP[k.replace(/\b(fc|sc|cf|ac|afc|club)\b/g, "").replace(/\s+/g, " ").trim()] ??
+    null
+  );
+}
 
 function ZoneBar({ pos, total }: { pos: number; total: number }) {
   let color = "bg-transparent";
@@ -120,10 +148,10 @@ export default function HistoricalArchivePage() {
   const activeComp = comps.find((c) => c.comp_id === compId);
 
   const renderStandingsTable = () => (
-    <section className="overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616] shadow-2xl">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+    <section className="overflow-hidden rounded-xl border border-border-subtle bg-surface shadow-sm">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle bg-subtle px-5 py-4">
         <div>
-          <div className="font-mono text-[10px] uppercase tracking-[0.15em] text-neutral-400">
+          <div className="font-mono text-[10px] uppercase tracking-[0.15em] text-text-muted">
             {activeComp?.name ?? compId}
           </div>
           <h2 className="mt-0.5 text-lg font-bold">Table &middot; {standings?.season_label || "—"}</h2>
@@ -132,7 +160,7 @@ export default function HistoricalArchivePage() {
           <select
             value={standings.season_label}
             onChange={(e) => setStandingsSeason(e.target.value)}
-            className="rounded-lg border border-[#383838] bg-[#111111] px-3 py-1.5 font-mono text-xs text-white"
+            className="rounded-lg border border-border-subtle bg-subtle px-3 py-1.5 font-mono text-xs text-text-primary"
           >
             {standings.available_seasons.map((s) => (
               <option key={s} value={s}>{s}</option>
@@ -141,13 +169,13 @@ export default function HistoricalArchivePage() {
         )}
       </div>
       {!standings || standings.rows.length === 0 ? (
-        <div className="px-5 py-12 text-center font-mono text-xs text-neutral-400">
-          League table available for domestic leagues (E0, SP1, I1, D1, F1, N1, P1, SC0, EGY, SAU).
+        <div className="px-5 py-12 text-center font-mono text-xs text-text-muted">
+          No table recorded for this competition yet. All 40 domestic leagues and continental cups (UCL, UEL, UECL, CAF, AFC, Libertadores, Sudamericana) are selectable above.
         </div>
       ) : (
         <div className="overflow-x-auto">
           <table className="w-full text-left font-mono text-xs">
-            <thead className="border-b border-[#232323] bg-[#131313] text-[10px] uppercase text-neutral-500">
+            <thead className="border-b border-border-subtle bg-subtle text-[10px] uppercase text-text-muted">
               <tr>
                 <th className="w-10 px-3 py-2.5 text-center">#</th>
                 <th className="px-3 py-2.5">Team</th>
@@ -159,24 +187,24 @@ export default function HistoricalArchivePage() {
                 <th className="px-4 py-2.5 text-right">PTS</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#222222]">
+            <tbody className="divide-y divide-border-subtle">
               {standings.rows.map((r) => (
-                <tr key={r.club_name} className={r.pos === 1 ? "bg-[#1e1e1e] font-semibold" : "hover:bg-[#1c1c1c]"}>
+                <tr key={`${(r as { group?: string }).group ?? ""}-${r.pos}-${r.club_name}`} className={r.pos === 1 ? "bg-subtle font-semibold" : "hover:bg-subtle"}>
                   <td className="px-2 py-2.5">
                     <div className="flex items-center gap-2">
                       <ZoneBar pos={r.pos} total={standings.rows.length} />
-                      <span className="tabular-nums text-neutral-300">{r.pos}</span>
+                      <span className="tabular-nums text-text-secondary">{r.pos}</span>
                     </div>
                   </td>
-                  <td className="px-3 py-2.5 font-sans text-[13.5px] font-medium text-white">{r.club_name}</td>
-                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-300">{r.played}</td>
-                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-300">{r.won}</td>
-                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-400">{r.drawn}</td>
-                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-400">{r.lost}</td>
-                  <td className="px-2.5 py-2.5 text-right tabular-nums text-neutral-300">
+                  <td className="px-3 py-2.5 font-sans text-[13.5px] font-medium text-text-primary"><span className="inline-flex items-center gap-2">{lookupClubBadge(r.club_name) && (<img src={lookupClubBadge(r.club_name)!} alt={r.club_name} loading="lazy" className="h-4 w-4 shrink-0 object-contain" />)}<span>{r.club_name}</span>{(r as { group?: string }).group ? (<span className="rounded bg-subtle px-1.5 py-0.5 font-mono text-[9px] text-text-muted">{(r as { group?: string }).group}</span>) : null}</span></td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-text-secondary">{r.played}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-text-secondary">{r.won}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-text-muted">{r.drawn}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-text-muted">{r.lost}</td>
+                  <td className="px-2.5 py-2.5 text-right tabular-nums text-text-secondary">
                     {r.gd > 0 ? `+${r.gd}` : r.gd}
                   </td>
-                  <td className="px-4 py-2.5 text-right font-bold tabular-nums text-white">{r.points}</td>
+                  <td className="px-4 py-2.5 text-right font-bold tabular-nums text-text-primary">{r.points}</td>
                 </tr>
               ))}
             </tbody>
@@ -187,11 +215,11 @@ export default function HistoricalArchivePage() {
   );
 
   return (
-    <main className="min-h-screen bg-[#0b0b0b] text-white">
+    <main className="min-h-screen bg-canvas text-text-primary">
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#242424] pb-6">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border-subtle pb-6">
           <div>
-            <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-neutral-400">
+            <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-text-muted">
               PitchAtlas Historical Archive &middot; Day 1 (1888) &rarr; 2026/27
             </div>
             <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
@@ -200,7 +228,7 @@ export default function HistoricalArchivePage() {
           </div>
           <Link
             href="/"
-            className="rounded-lg border border-[#333] bg-[#161616] px-3.5 py-2 font-mono text-xs text-neutral-200 hover:border-white"
+            className="rounded-lg border border-border-subtle bg-surface px-3.5 py-2 font-mono text-xs text-text-secondary hover:border-text-primary"
           >
             &larr; World Atlas
           </Link>
@@ -214,9 +242,9 @@ export default function HistoricalArchivePage() {
             ["Standings Rows", summary.n_standings_rows ?? "—"],
             ["Verified Portraits", summary.n_portraits_indexed ?? "—"],
           ].map(([k, v]) => (
-            <div key={String(k)} className="rounded-xl border border-[#242424] bg-[#141414] px-4 py-3">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-neutral-500">{k}</div>
-              <div className="mt-1 font-mono text-lg font-bold tabular-nums text-white">{String(v)}</div>
+            <div key={String(k)} className="rounded-xl border border-border-subtle bg-surface px-4 py-3">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-text-muted">{k}</div>
+              <div className="mt-1 font-mono text-lg font-bold tabular-nums text-text-primary">{String(v)}</div>
             </div>
           ))}
         </div>
@@ -237,8 +265,8 @@ export default function HistoricalArchivePage() {
               onClick={() => setTab(id)}
               className={`rounded-lg px-4 py-2 font-mono text-xs font-semibold transition-colors ${
                 tab === id
-                  ? "bg-white text-black"
-                  : "border border-[#2e2e2e] bg-[#151515] text-neutral-300 hover:border-neutral-500"
+                  ? "bg-text-primary text-text-inverse"
+                  : "border border-border-subtle bg-surface text-text-secondary hover:border-border-strong"
               }`}
             >
               {label}
@@ -268,7 +296,7 @@ export default function HistoricalArchivePage() {
                 className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors ${
                   compId === id
                     ? "bg-emerald-500 text-black font-bold"
-                    : "border border-[#2e2e2e] bg-[#161616] text-neutral-300 hover:border-neutral-500"
+                    : "border border-border-subtle bg-surface text-text-secondary hover:border-border-strong"
                 }`}
               >
                 {lbl}
@@ -281,7 +309,7 @@ export default function HistoricalArchivePage() {
                 setCompId(e.target.value);
                 setStandingsSeason("");
               }}
-              className="ml-auto rounded-lg border border-[#333] bg-[#151515] px-3 py-1.5 font-mono text-xs text-white focus:border-white focus:outline-none"
+              className="ml-auto rounded-lg border border-border-subtle bg-surface px-3 py-1.5 font-mono text-xs text-text-primary focus:border-text-primary focus:outline-none"
             >
               {comps.map((c) => (
                 <option key={c.comp_id} value={c.comp_id}>
@@ -319,17 +347,17 @@ export default function HistoricalArchivePage() {
         {tab === "standings" && <div className="mt-5">{renderStandingsTable()}</div>}
 
         {tab === "champions" && (
-          <section className="mt-5 overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616]">
-            <div className="border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+          <section className="mt-5 overflow-hidden rounded-xl border border-border-subtle bg-surface">
+            <div className="border-b border-border-subtle bg-subtle px-5 py-4">
               <h2 className="text-lg font-bold">
                 {activeComp?.name ?? compId} &middot; Champions ({editions.length} Seasons)
               </h2>
             </div>
-            <div className="divide-y divide-[#222]">
+            <div className="divide-y divide-border-subtle">
               {editions.map((ed) => (
-                <div key={ed.edition_id} className="flex items-center justify-between px-5 py-3 hover:bg-[#1c1c1c]">
-                  <span className="font-mono text-xs font-semibold text-neutral-400">{ed.season_label}</span>
-                  <span className="text-sm font-semibold text-white">{ed.champion_name || "—"}</span>
+                <div key={ed.edition_id} className="flex items-center justify-between px-5 py-3 hover:bg-subtle">
+                  <span className="font-mono text-xs font-semibold text-text-muted">{ed.season_label}</span>
+                  <span className="text-sm font-semibold text-text-primary">{ed.champion_name || "—"}</span>
                 </div>
               ))}
             </div>
@@ -337,24 +365,24 @@ export default function HistoricalArchivePage() {
         )}
 
         {tab === "awards" && (
-          <section className="mt-5 overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#161616]">
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#252525] bg-[#1c1c1c] px-5 py-4">
+          <section className="mt-5 overflow-hidden rounded-xl border border-border-subtle bg-surface">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle bg-subtle px-5 py-4">
               <h2 className="text-lg font-bold">Individual Awards Archive</h2>
               <select
                 value={awardId}
                 onChange={(e) => setAwardId(e.target.value)}
-                className="rounded-lg border border-[#383838] bg-[#111111] px-3 py-1.5 font-mono text-xs text-white"
+                className="rounded-lg border border-border-subtle bg-subtle px-3 py-1.5 font-mono text-xs text-text-primary"
               >
                 {AWARDS_LIST.map((a) => (
                   <option key={a.id} value={a.id}>{a.label}</option>
                 ))}
               </select>
             </div>
-            <div className="divide-y divide-[#222]">
+            <div className="divide-y divide-border-subtle">
               {awards.map((a) => (
-                <div key={`${a.award_id}-${a.year}-${a.player_id}`} className="flex items-center justify-between gap-4 px-5 py-3 hover:bg-[#1c1c1c]">
+                <div key={`${a.award_id}-${a.year}-${a.player_id}`} className="flex items-center justify-between gap-4 px-5 py-3 hover:bg-subtle">
                   <div className="flex min-w-0 items-center gap-3.5">
-                    <span className="w-12 shrink-0 font-mono text-sm font-bold tabular-nums text-neutral-400">
+                    <span className="w-12 shrink-0 font-mono text-sm font-bold tabular-nums text-text-muted">
                       {a.year}
                     </span>
                     <PlayerPortrait
@@ -366,12 +394,12 @@ export default function HistoricalArchivePage() {
                       highlight={a.rank === 1}
                     />
                     <div className="min-w-0">
-                      <div className="truncate text-[14.5px] font-semibold text-white">{a.player_name}</div>
-                      <div className="truncate text-xs text-neutral-400">{a.club_name || "—"}</div>
+                      <div className="truncate text-[14.5px] font-semibold text-text-primary">{a.player_name}</div>
+                      <div className="truncate text-xs text-text-muted">{a.club_name || "—"}</div>
                     </div>
                   </div>
                   {a.points != null && (
-                    <span className="rounded-full bg-[#242424] px-3 py-0.5 font-mono text-xs font-bold tabular-nums text-white">
+                    <span className="rounded-full bg-subtle px-3 py-0.5 font-mono text-xs font-bold tabular-nums text-text-primary">
                       {a.points}
                     </span>
                   )}

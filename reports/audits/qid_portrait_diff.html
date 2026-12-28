@@ -1,0 +1,235 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PitchAtlas Portrait Diff</title>
+<style>
+body{background:#0f1115;color:#e6e8ec;font-family:system-ui,sans-serif;margin:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+.card{background:#181c24;border:1px solid #2b3240;border-radius:10px;padding:12px}
+.card.fill_missing{border-color:#2ea043}.card.upgrade_candidate{border-color:#388bfd}
+.card.true_miss{border-color:#f85149}.card.keep_existing{border-color:#6e7681}
+.hdr{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.qid{color:#8b949e;font-size:12px}.badge{margin-left:auto;font-size:11px;padding:2px 8px;border-radius:99px;background:#262d3d}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.col{background:#11141a;border-radius:8px;padding:8px;text-align:center}
+.lbl{font-size:11px;color:#9da7b3;margin-bottom:6px}.path{font-size:10px;color:#6e7681;margin-top:4px;word-break:break-all}
+img{max-width:100%;height:150px;object-fit:contain;border-radius:6px}
+.empty{height:150px;display:flex;align-items:center;justify-content:center;color:#6e7681;font-size:12px}
+</style></head><body>
+<h2>PitchAtlas Deduplicated Portrait Diff (12 probed)</h2>
+<div class="grid">
+        <div class="card keep_existing">
+          <div class="hdr">
+            <strong>Anastasios Douvikas</strong>
+            <span class="qid">no-QID</span>
+            <span class="badge">KEEP_EXISTING</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/anastasios-douvikas/studio_365.jpg" alt="current" />
+              <div class="path">/players/anastasios-douvikas/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: MISS</div>
+              <div class="empty">MISS (kept existing)</div>
+            </div>
+          </div>
+        </div>
+        <div class="card upgrade_candidate">
+          <div class="hdr">
+            <strong>Cristiano Ronaldo</strong>
+            <span class="qid">Q11571</span>
+            <span class="badge">UPGRADE_CANDIDATE</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: portrait_verified</div>
+              <img src="frontend/public/players/cristiano-ronaldo/portrait_verified.jpg" alt="current" />
+              <div class="path">/players/cristiano-ronaldo/portrait_verified.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: TSDB_CUTOUT (274 KB)</div>
+              <img src="https://r2.thesportsdb.com/images/media/player/cutout/a19jje1761592498.png" alt="candidate" />
+            </div>
+          </div>
+        </div>
+        <div class="card upgrade_candidate">
+          <div class="hdr">
+            <strong>Erling Haaland</strong>
+            <span class="qid">Q28967995</span>
+            <span class="badge">UPGRADE_CANDIDATE</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/erling-haaland/studio_365.jpg" alt="current" />
+              <div class="path">/players/erling-haaland/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: TSDB_CUTOUT (223 KB)</div>
+              <img src="https://r2.thesportsdb.com/images/media/player/cutout/e8cart1789115621.png" alt="candidate" />
+            </div>
+          </div>
+        </div>
+        <div class="card upgrade_candidate">
+          <div class="hdr">
+            <strong>Harry Kane</strong>
+            <span class="qid">Q969725</span>
+            <span class="badge">UPGRADE_CANDIDATE</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/harry-kane/studio_365.jpg" alt="current" />
+              <div class="path">/players/harry-kane/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: TSDB_CUTOUT (248 KB)</div>
+              <img src="https://r2.thesportsdb.com/images/media/player/cutout/j4ouvd1756408895.png" alt="candidate" />
+            </div>
+          </div>
+        </div>
+        <div class="card upgrade_candidate">
+          <div class="hdr">
+            <strong>Ivan Toney</strong>
+            <span class="qid">no-QID</span>
+            <span class="badge">UPGRADE_CANDIDATE</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/ivan-toney/studio_365.jpg" alt="current" />
+              <div class="path">/players/ivan-toney/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: TSDB_CUTOUT (269 KB)</div>
+              <img src="https://r2.thesportsdb.com/images/media/player/cutout/ozy92w1771663597.png" alt="candidate" />
+            </div>
+          </div>
+        </div>
+        <div class="card upgrade_candidate">
+          <div class="hdr">
+            <strong>Lionel Messi</strong>
+            <span class="qid">no-QID</span>
+            <span class="badge">UPGRADE_CANDIDATE</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/lionel-messi/studio_365.jpg" alt="current" />
+              <div class="path">/players/lionel-messi/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: TSDB_CUTOUT (297 KB)</div>
+              <img src="https://r2.thesportsdb.com/images/media/player/cutout/e0i2051750317027.png" alt="candidate" />
+            </div>
+          </div>
+        </div>
+        <div class="card keep_existing">
+          <div class="hdr">
+            <strong>Mahmoud Mamdouh</strong>
+            <span class="qid">no-QID</span>
+            <span class="badge">KEEP_EXISTING</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/mahmoud-mamdouh/studio_365.jpg" alt="current" />
+              <div class="path">/players/mahmoud-mamdouh/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: MISS</div>
+              <div class="empty">MISS (kept existing)</div>
+            </div>
+          </div>
+        </div>
+        <div class="card upgrade_candidate">
+          <div class="hdr">
+            <strong>Neymar</strong>
+            <span class="qid">Q142794</span>
+            <span class="badge">UPGRADE_CANDIDATE</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: exact_season_webp</div>
+              <img src="frontend/public/players/neymar/2016-17.webp" alt="current" />
+              <div class="path">/players/neymar/2016-17.webp</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: TSDB_CUTOUT (175 KB)</div>
+              <img src="https://r2.thesportsdb.com/images/media/player/cutout/av4ar01767782947.png" alt="candidate" />
+            </div>
+          </div>
+        </div>
+        <div class="card keep_existing">
+          <div class="hdr">
+            <strong>Ronaldo</strong>
+            <span class="qid">Q529207</span>
+            <span class="badge">KEEP_EXISTING</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: portrait_verified</div>
+              <img src="frontend/public/players/ronaldo/portrait_verified.jpg" alt="current" />
+              <div class="path">/players/ronaldo/portrait_verified.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: MISS</div>
+              <div class="empty">MISS (kept existing)</div>
+            </div>
+          </div>
+        </div>
+        <div class="card keep_existing">
+          <div class="hdr">
+            <strong>Salah Mohsen</strong>
+            <span class="qid">no-QID</span>
+            <span class="badge">KEEP_EXISTING</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/salah-mohsen/studio_365.jpg" alt="current" />
+              <div class="path">/players/salah-mohsen/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: MISS</div>
+              <div class="empty">MISS (kept existing)</div>
+            </div>
+          </div>
+        </div>
+        <div class="card upgrade_candidate">
+          <div class="hdr">
+            <strong>Youssef En-Nesyri</strong>
+            <span class="qid">no-QID</span>
+            <span class="badge">UPGRADE_CANDIDATE</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/youssef-en-nesyri/studio_365.jpg" alt="current" />
+              <div class="path">/players/youssef-en-nesyri/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: TSDB_CUTOUT (274 KB)</div>
+              <img src="https://r2.thesportsdb.com/images/media/player/cutout/c0oe3i1769179774.png" alt="candidate" />
+            </div>
+          </div>
+        </div>
+        <div class="card keep_existing">
+          <div class="hdr">
+            <strong>Zizo</strong>
+            <span class="qid">no-QID</span>
+            <span class="badge">KEEP_EXISTING</span>
+          </div>
+          <div class="pair">
+            <div class="col">
+              <div class="lbl">Current: studio_365</div>
+              <img src="frontend/public/players/ahmed-sayed-zizo/studio_365.jpg" alt="current" />
+              <div class="path">/players/ahmed-sayed-zizo/studio_365.jpg</div>
+            </div>
+            <div class="col">
+              <div class="lbl">Probe: MISS</div>
+              <div class="empty">MISS (kept existing)</div>
+            </div>
+          </div>
+        </div></div>
+</body></html>

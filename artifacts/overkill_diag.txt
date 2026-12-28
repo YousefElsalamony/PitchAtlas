@@ -1,0 +1,146 @@
+=== FASTAPI ENDPOINT PROBES ===
+  [200] /simulation/live                   (  4,712 B) | keys=['generated_at', 'season_label', 'n_sims', 'seed', 'leagues', 'fixture_construction', 'fixture_construction_note'] | leagues=10
+  [ERR] /simulation/live/SP1               -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/E0                -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/D1                -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/I1                -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/F1                -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/N1                -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/P1                -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/T1                -> HTTP Error 404: Not Found
+  [ERR] /simulation/live/E1                -> HTTP Error 404: Not Found
+  [200] /simulation/live/EGY               ( 30,369 B) | keys=['league_code', 'as_of_date', 'played_matches', 'n_remaining', 'teams', 'title_favourite', 'title_favourite_prob', 'second_favourite', 'second_favourite_prob', 'top4_favourite'] | standings=20, table=20, rows=20
+  [200] /simulation/live/SAU               ( 27,663 B) | keys=['league_code', 'as_of_date', 'played_matches', 'n_remaining', 'teams', 'title_favourite', 'title_favourite_prob', 'second_favourite', 'second_favourite_prob', 'top4_favourite'] | standings=18, table=18, rows=18
+  [200] /arena/summary                     (  4,580 B) | keys=['generated_at', 'n_matches_total', 'n_oos_matches', 'oos_years', 'burnin_year', 'oos_years_note', 'models', 'n_features', 'leaderboard', 'winner_by_rps'] | 
+  [200] /research/summary                  ( 16,534 B) | keys=['generated_at', 'studies', 'home_advantage', 'covid', 'rules', 'referee', 'promotion', 'runtime_seconds', 'sources'] | 
+  [200] /report                            ( 36,962 B) | keys=['path', 'bytes', 'sha256', 'markdown'] | 
+  [ERR] /history/awards                    -> HTTP Error 404: Not Found
+  [200] /history/awards/ballon-dor         (      2 B) | list len=0
+  [200] /history/awards/ballon_dor         ( 75,478 B) | list len=214
+
+=== SCRIPTS INVENTORY ===
+  scripts/build_day1_history.py                           (  20,454 B, 2026-12-28 00:11)
+  scripts/fetch_all_missing_logos.py                      (  26,336 B, 2026-12-28 04:26)
+  scripts/fetch_season_portraits.py                       (   7,935 B, 2026-12-28 00:12)
+  scripts/sync_365scores_full.py                          (  35,311 B, 2026-12-28 05:41)
+
+=== ARTIFACTS DIRECTORY (TOP 2 LEVELS + LIVE TWINS) ===
+  artifacts/audit/forensic_remediation_report.json                     (     4,854 B, 2026-12-28 04:51)
+  artifacts/audit/quarantined_matches.json                             (     1,190 B, 2026-12-28 04:51)
+  artifacts/audit/quarantined_matches.parquet                          (    17,574 B, 2026-12-25 05:08)
+  artifacts/bronze/ingest_audit.json                                   (    14,845 B, 2026-12-28 04:51)
+  artifacts/bronze/ingest_audit.parquet                                (    20,408 B, 2026-12-25 05:08)
+  artifacts/features/feature_manifest.json                             (     3,805 B, 2026-12-28 04:51)
+  artifacts/features/features.parquet                                  (104,264,521 B, 2026-12-25 05:24)
+  artifacts/features/leakage_guard_report.json                         (     2,687 B, 2026-12-28 04:51)
+  artifacts/features/targets.parquet                                   ( 4,338,214 B, 2026-12-25 05:24)
+  artifacts/frontend_deep_audit.txt                                    (     1,875 B, 2026-12-28 06:05)
+  artifacts/frontend_full_audit.txt                                    (     4,670 B, 2026-12-28 06:01)
+  artifacts/gold/dc_league_params.parquet                              (    36,238 B, 2026-12-25 05:20)
+  artifacts/gold/dc_matrices/leagues.json                              (   786,958 B, 2026-12-28 04:51)
+  artifacts/gold/expansion/all_40_leagues_unified_history.parquet      ( 2,769,116 B, 2026-12-27 22:46)
+  artifacts/gold/expansion/all_league_dossiers.json                    (   227,145 B, 2026-12-27 22:47)
+  artifacts/gold/expansion/analytics_lab_payload.json                  (   928,177 B, 2026-12-27 23:31)
+  artifacts/gold/expansion/expansion_payloads.json                     (   152,039 B, 2026-12-28 04:51)
+  artifacts/gold/expansion/mena_club_ratings.parquet                   (    21,201 B, 2026-12-27 22:11)
+  artifacts/gold/expansion/mena_hfa_summary.parquet                    (     9,805 B, 2026-12-27 22:11)
+  artifacts/gold/expansion/mena_historical_matches.parquet             (   144,363 B, 2026-12-27 22:11)
+  artifacts/gold/expansion/world_football_encyclopedia.json            (    54,548 B, 2026-12-27 23:40)
+  artifacts/gold/glicko_history.parquet                                (29,641,135 B, 2026-12-25 05:20)
+  artifacts/gold/history/awards_history.parquet                        (    14,669 B, 2026-12-28 02:31)
+  artifacts/gold/history/competitions_registry.parquet                 (     6,379 B, 2026-12-28 02:08)
+  artifacts/gold/history/history_summary.json                          (       326 B, 2026-12-28 04:51)
+  artifacts/gold/history/player_season_roster.parquet                  (    35,094 B, 2026-12-28 02:31)
+  artifacts/gold/history/player_season_roster.parquet.bak              (    36,829 B, 2026-12-28 00:58)
+  artifacts/gold/history/season_editions.parquet                       (    33,056 B, 2026-12-28 02:08)
+  artifacts/gold/history/season_editions.parquet.bak                   (    33,051 B, 2026-12-28 00:22)
+  artifacts/gold/history/season_standings_day1.parquet                 (   152,304 B, 2026-12-28 02:08)
+  artifacts/gold/history/season_top_scorers.parquet                    (    40,488 B, 2026-12-28 02:08)
+  artifacts/gold/history/season_top_scorers.parquet.bak                (    40,779 B, 2026-12-28 00:58)
+  artifacts/gold/league_hfa_history.parquet                            (    86,694 B, 2026-12-25 05:20)
+  artifacts/gold/league_hfa_latest.parquet                             (    16,279 B, 2026-12-25 05:20)
+  artifacts/gold/league_season_ratings.parquet                         (   203,147 B, 2026-12-25 05:20)
+  artifacts/gold/match_rating_diagnostics.parquet                      (58,130,451 B, 2026-12-25 05:20)
+  artifacts/gold/matches_enriched.parquet                              (144,829,278 B, 2026-12-25 05:20)
+  artifacts/gold/pi_history.parquet                                    (34,765,194 B, 2026-12-25 05:20)
+  artifacts/gold/ratings_history.parquet                               (56,868,026 B, 2026-12-25 05:20)
+  artifacts/gold/ratings_summary.json                                  (    12,409 B, 2026-12-28 04:51)
+  artifacts/gold/team_ratings_latest.parquet                           (   222,581 B, 2026-12-25 05:20)
+  artifacts/handoff_manifest.json                                      (    61,251 B, 2026-12-28 04:54)
+  artifacts/models/arena_leaderboard.parquet                           (    20,260 B, 2026-12-25 05:28)
+  artifacts/models/arena_league_metrics.parquet                        (    35,066 B, 2026-12-25 05:28)
+  artifacts/models/arena_predictions.parquet                           (28,367,078 B, 2026-12-25 05:28)
+  artifacts/models/arena_reliability.parquet                           (     6,085 B, 2026-12-25 05:28)
+  artifacts/models/arena_season_metrics.parquet                        (    11,827 B, 2026-12-25 05:28)
+  artifacts/models/arena_summary.json                                  (     5,773 B, 2026-12-28 04:51)
+  artifacts/models/calibration_params.json                             (    26,430 B, 2026-12-28 04:51)
+  artifacts/models/calibration_report.json                             (    36,936 B, 2026-12-28 04:51)
+  artifacts/models/calibration_variants.parquet                        (     8,603 B, 2026-12-25 05:28)
+  artifacts/models/conformal_report.json                               (     8,560 B, 2026-12-28 04:51)
+  artifacts/models/conformal_sets.parquet                              (     7,175 B, 2026-12-25 05:29)
+  artifacts/models/dm_tests.parquet                                    (    12,332 B, 2026-12-25 05:29)
+  artifacts/models/feature_importance.parquet                          (     4,727 B, 2026-12-25 05:30)
+  artifacts/models/gbdt_final.txt                                      ( 3,709,566 B, 2026-12-28 04:51)
+  artifacts/models/gbdt_final_meta.json                                (     1,477 B, 2026-12-28 04:51)
+  artifacts/models/goal_metrics.parquet                                (     6,771 B, 2026-12-25 05:28)
+  artifacts/models/permutation_importance.parquet                      (     2,978 B, 2026-12-25 05:31)
+  artifacts/models/shap_global.parquet                                 (     9,788 B, 2026-12-25 05:31)
+  artifacts/models/shap_report.json                                    (     5,242 B, 2026-12-28 04:51)
+  artifacts/models/shap_sample.parquet                                 (   888,329 B, 2026-12-25 05:31)
+  artifacts/pitchatlas.duckdb                                          (   274,432 B, 2026-12-25 05:52)
+  artifacts/research/covid_forest.parquet                              (    24,629 B, 2026-12-25 05:34)
+  artifacts/research/covid_summary.json                                (    11,138 B, 2026-12-28 04:51)
+  artifacts/research/five_subs_did.parquet                             (    11,922 B, 2026-12-25 05:34)
+  artifacts/research/five_subs_event_study.parquet                     (     8,263 B, 2026-12-25 05:34)
+  artifacts/research/home_advantage_league_trends.parquet              (    13,189 B, 2026-12-25 05:34)
+  artifacts/research/home_advantage_season.parquet                     (    10,558 B, 2026-12-25 05:34)
+  artifacts/research/home_advantage_summary.json                       (     9,448 B, 2026-12-28 04:51)
+  artifacts/research/home_advantage_trends.parquet                     (     7,600 B, 2026-12-25 05:34)
+  artifacts/research/promotion_by_target_league.parquet                (     4,626 B, 2026-12-25 05:34)
+  artifacts/research/promotion_event_coefficients.parquet              (     6,416 B, 2026-12-25 05:34)
+  artifacts/research/promotion_event_records.parquet                   (   100,084 B, 2026-12-25 05:34)
+  artifacts/research/promotion_event_study.parquet                     (     7,031 B, 2026-12-25 05:34)
+  artifacts/research/promotion_event_study_by_tier.parquet             (     4,848 B, 2026-12-25 05:34)
+  artifacts/research/promotion_summary.json                            (     8,594 B, 2026-12-28 04:51)
+  artifacts/research/referee_lab_referees.parquet                      (    91,237 B, 2026-12-25 05:34)
+  artifacts/research/referee_lab_summary.json                          (     8,297 B, 2026-12-28 04:51)
+  artifacts/research/research_summary.json                             (    23,092 B, 2026-12-28 04:54)
+  artifacts/research/rules_summary.json                                (     6,852 B, 2026-12-28 04:51)
+  artifacts/research/var_adoption_did.parquet                          (    10,784 B, 2026-12-25 05:34)
+  artifacts/research/var_event_study.parquet                           (     8,959 B, 2026-12-25 05:34)
+  artifacts/run_manifest.json                                          (    51,512 B, 2026-12-28 04:54)
+  artifacts/silver/data_quality_report.json                            (     4,854 B, 2026-12-28 04:51)
+  artifacts/silver/matches.parquet                                     ( 4,402,343 B, 2026-12-25 05:08)
+  artifacts/silver/reconciliation.parquet                              (    15,984 B, 2026-12-25 05:08)
+  artifacts/silver/team_season_lineage.parquet                         (    93,148 B, 2026-12-25 05:08)
+  artifacts/silver/teams.parquet                                       (    56,201 B, 2026-12-25 05:08)
+  artifacts/simulation/backvalidation.parquet                          (     8,936 B, 2026-12-25 05:47)
+  artifacts/simulation/backvalidation_by_objective.parquet             (     4,594 B, 2026-12-25 05:47)
+  artifacts/simulation/backvalidation_overall.parquet                  (     4,507 B, 2026-12-25 05:47)
+  artifacts/simulation/counterfactual_aggregate.parquet                (     4,485 B, 2026-12-25 05:47)
+  artifacts/simulation/counterfactual_effects.parquet                  (    21,467 B, 2026-12-25 05:47)
+  artifacts/simulation/counterfactual_summary.json                     (    10,832 B, 2026-12-28 04:51)
+  artifacts/simulation/historical_at_stake.parquet                     (    49,137 B, 2026-12-25 05:47)
+  artifacts/simulation/historical_position_distributions.parquet       (    11,644 B, 2026-12-25 05:47)
+  artifacts/simulation/historical_season_simulations.parquet           (    20,902 B, 2026-12-25 05:47)
+  artifacts/simulation/historical_summary.json                         (     8,007 B, 2026-12-28 04:51)
+  artifacts/simulation/live_at_stake.parquet                           (   174,058 B, 2026-12-25 05:47)
+  artifacts/simulation/live_dc_params.parquet                          (    13,250 B, 2026-12-25 05:47)
+  artifacts/simulation/live_position_distributions.parquet             (    12,926 B, 2026-12-25 05:47)
+  artifacts/simulation/live_remaining_fixtures.parquet                 (    30,374 B, 2026-12-25 05:47)
+  artifacts/simulation/live_season_simulations.parquet                 (    22,480 B, 2026-12-25 05:47)
+  artifacts/simulation/live_summary.json                               (     5,574 B, 2026-12-28 04:51)
+  artifacts/simulation/simulation_summary.json                         (    23,136 B, 2026-12-28 04:51)
+  ROUTES app/api.py: ['/', '/health', '/manifest', '/leagues', '/ratings/summary', '/ratings/top', '/ratings/hfa', '/features/leakage', '/arena/summary', '/arena/leaderboard', '/arena/dm', '/arena/conformal', '/arena/goal-metrics', '/explain/shap', '/simulation/live', '/simulation/live/table/{league_code}', '/simulation/live/at-stake', '/simulation/live/{league_code}', '/simulation/historical', '/simulation/backvalidation', '/simulation/counterfactuals', '/simulation/counterfactuals/effects', '/research/summary', '/research/home-advantage', '/research/covid', '/research/rules', '/research/referee', '/research/promotion', '/report', '/report/figures', '/report/figures/{filename}']
+  ROUTES app/expansion_bridge.py: ['/expansion/status', '/expansion/refresh', '/leagues/dossiers', '/leagues/{league_code}/dossier', '/encyclopedia/summary', '/ucl/summary', '/worldcup/summary', '/international/summary', '/international/rankings', '/cups/summary']
+  ROUTES app/history_routes.py: ['/history/summary', '/history/competitions', '/history/editions/{comp_id}', '/history/standings/{comp_id}', '/history/scorers/{comp_id}', '/history/awards/{award_id}']
+
+FILE src/app/simulation/live/page.tsx (249 lines) -> endpoints=['"/simulation/counterfactuals"', '"/simulation/historical"', '"/simulation/live"', '`/simulation/live/${code}`', '`/simulation/live/table/${code}`']
+
+FILE src/app/simulation/live/[league]/page.tsx (202 lines) -> endpoints=['"/simulation/counterfactuals"', '"/simulation/historical"', '"/simulation/live"', '`/simulation/live/${code}`', '`/simulation/live/${c}`', '`/simulation/live/at-stake/${enc}`', '`/simulation/live/at-stake?league_code=${enc}`', '`/simulation/live/at_stake?league_code=${enc}`', '`/simulation/live/table/${encodeURIComponent(code)}`']
+
+FILE src/app/arena/page.tsx (247 lines) -> endpoints=['"/arena/conformal"', '"/arena/diebold-mariano"', '"/arena/dm"', '"/arena/goal-metrics"', '"/arena/leaderboard"', '"/arena/metrics"', '"/arena/shap"', '"/arena/summary"']
+
+FILE src/app/research/page.tsx (221 lines) -> endpoints=['"/research"', '"/research/covid"', '"/research/home-advantage"', '"/research/promotion"', '"/research/referee"', '"/research/rules"', '"/research/summary"']
+
+FILE src/app/report/page.tsx (82 lines) -> endpoints=['"/report"', '"/report/figures"', '"/report/markdown"', '"/report/summary"', '`/report/figures/${encodeURIComponent(f.filename)}`', '`/report/figures/${encodeURIComponent(item)}`']

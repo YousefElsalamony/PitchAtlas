@@ -680,7 +680,7 @@ export default function ArenaDesk({
                           ? c.empirical_coverage - c.target_coverage
                           : null;
                       return (
-                        <tr key={`${c.model}-${c.alpha ?? idx}`}>
+                        <tr key={`${c.model}-${c.alpha != null ? Number(c.alpha).toFixed(4) : "na"}-${idx}`}>
                           <td className="sticky-col font-semibold text-text-primary">
                             {fmtModelName(c.model)}
                           </td>

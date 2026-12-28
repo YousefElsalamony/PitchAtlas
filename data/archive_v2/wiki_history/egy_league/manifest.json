@@ -1,0 +1,51 @@
+[
+  {
+    "table": 4,
+    "rows": 20,
+    "cols": [
+      "Team",
+      "Location",
+      "Stadium[d]",
+      "Capacity"
+    ]
+  },
+  {
+    "table": 5,
+    "rows": 75,
+    "cols": [
+      "Season",
+      "Champions",
+      "Notes"
+    ]
+  },
+  {
+    "table": 6,
+    "rows": 17,
+    "cols": [
+      "Club",
+      "Winners",
+      "Runners-up",
+      "Third places",
+      "Winning Seasons"
+    ]
+  },
+  {
+    "table": 9,
+    "rows": 73,
+    "cols": [
+      "Season",
+      "Player",
+      "Club",
+      "Goals"
+    ]
+  },
+  {
+    "table": 11,
+    "rows": 10,
+    "cols": [
+      "No.",
+      "Player",
+      "Matches"
+    ]
+  }
+]

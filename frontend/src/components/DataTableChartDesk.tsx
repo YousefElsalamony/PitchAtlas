@@ -6,6 +6,7 @@ import ChartCard from "@/components/ChartCard";
 import type { ChartTheme } from "@/lib/chartTheme";
 import { useChartTheme } from "@/lib/chartTheme";
 import { downloadCsv, downloadJson, fmtNum } from "@/lib/format";
+import { ClubCrest, LeagueBadge, NationFlag } from "@/components/SportsBadges";
 
 export interface DeskColumn {
   key: string;
@@ -146,6 +147,37 @@ function buildBarOption(
       },
     ],
   };
+}
+
+
+const CLUB_COLS = new Set(["team", "club", "club_name", "home_team", "away_team", "focal_team", "focus_team", "winner", "runner_up"]);
+const LEAGUE_COLS = new Set(["league_code", "primary_league", "league"]);
+const NATION_COLS = new Set(["nation", "country", "referee_country"]);
+
+function renderEntityCell(colKey: string, raw: unknown, formatted: string) {
+  if (formatted === "-" || typeof raw !== "string" || !raw.trim()) return formatted;
+  const val = raw.trim();
+  const ck = colKey.toLowerCase();
+  if (LEAGUE_COLS.has(ck) && /^[A-Za-z0-9]{2,5}$/.test(val)) {
+    return <LeagueBadge code={val.toUpperCase()} compact />;
+  }
+  if (CLUB_COLS.has(ck)) {
+    return (
+      <span className="inline-flex items-center gap-2">
+        <ClubCrest name={val} size={17} />
+        <span>{formatted}</span>
+      </span>
+    );
+  }
+  if (NATION_COLS.has(ck)) {
+    return (
+      <span className="inline-flex items-center gap-2">
+        <NationFlag name={val} size={16} />
+        <span>{formatted}</span>
+      </span>
+    );
+  }
+  return formatted;
 }
 
 export default function DataTableChartDesk({
@@ -335,7 +367,7 @@ export default function DataTableChartDesk({
                             colIdx === 0 ? "sticky-col" : ""
                           } ${colorCls}`}
                         >
-                          {formatCell(raw, col.format)}
+                          {renderEntityCell(col.key, raw, formatCell(raw, col.format))}
                         </td>
                       );
                     })}

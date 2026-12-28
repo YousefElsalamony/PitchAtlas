@@ -1,0 +1,4 @@
+gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
+17,2026-12-27,20:00,Crystal Palace,Arsenal,ENG_20261227T1900_crystal-palace_vs_arsenal,0.5608,1.62,Unibetuk,-0.0915,no
+17,2026-12-27,17:30,Man Utd,Nott'm Forest,ENG_20261227T1630_manchester-united_vs_nottingham,0.6697,1.62,bet365,+0.0849,yes
+17,2026-12-27,15:00,Coventry,Chelsea,ENG_20261227T1400_coventry_vs_chelsea,0.7010,1.62,Unibetuk,+0.1357,yes

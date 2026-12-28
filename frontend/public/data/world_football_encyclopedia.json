@@ -1294,7 +1294,7 @@
         "year": 2022,
         "host": "Qatar",
         "winner": "Argentina",
-        "score": "Argentina",
+        "score": "3–3 (4–2 pen.)",
         "runner_up": "France",
         "third_place": "Croatia"
       },
@@ -1302,7 +1302,7 @@
         "year": 2018,
         "host": "Russia",
         "winner": "France",
-        "score": "France",
+        "score": "4–2",
         "runner_up": "Croatia",
         "third_place": "Belgium"
       },
@@ -1310,7 +1310,7 @@
         "year": 2014,
         "host": "Brazil",
         "winner": "Germany",
-        "score": "Germany",
+        "score": "1–0 (a.e.t.)",
         "runner_up": "Argentina",
         "third_place": "Netherlands"
       },
@@ -1318,7 +1318,7 @@
         "year": 2010,
         "host": "South Africa",
         "winner": "Spain",
-        "score": "Spain",
+        "score": "1–0 (a.e.t.)",
         "runner_up": "Netherlands",
         "third_place": "Germany"
       },
@@ -1326,15 +1326,15 @@
         "year": 2006,
         "host": "Germany",
         "winner": "Italy",
-        "score": "Italy",
+        "score": "1–1 (5–3 pen.)",
         "runner_up": "France",
         "third_place": "Germany"
       },
       {
         "year": 2002,
-        "host": "South Korea Japan",
+        "host": "South Korea / Japan",
         "winner": "Brazil",
-        "score": "Brazil",
+        "score": "2–0",
         "runner_up": "Germany",
         "third_place": "Turkey"
       },
@@ -1342,7 +1342,7 @@
         "year": 1998,
         "host": "France",
         "winner": "France",
-        "score": "France",
+        "score": "3–0",
         "runner_up": "Brazil",
         "third_place": "Croatia"
       },
@@ -1350,7 +1350,7 @@
         "year": 1994,
         "host": "United States",
         "winner": "Brazil",
-        "score": "Brazil",
+        "score": "0–0 (3–2 pen.)",
         "runner_up": "Italy",
         "third_place": "Sweden"
       },
@@ -1358,7 +1358,7 @@
         "year": 1990,
         "host": "Italy",
         "winner": "West Germany",
-        "score": "West Germany",
+        "score": "1–0",
         "runner_up": "Argentina",
         "third_place": "Italy"
       },
@@ -1366,7 +1366,7 @@
         "year": 1986,
         "host": "Mexico",
         "winner": "Argentina",
-        "score": "Argentina",
+        "score": "3–2",
         "runner_up": "West Germany",
         "third_place": "France"
       },
@@ -1374,7 +1374,7 @@
         "year": 1982,
         "host": "Spain",
         "winner": "Italy",
-        "score": "Italy",
+        "score": "3–1",
         "runner_up": "West Germany",
         "third_place": "Poland"
       },
@@ -1382,7 +1382,7 @@
         "year": 1978,
         "host": "Argentina",
         "winner": "Argentina",
-        "score": "Argentina",
+        "score": "3–1 (a.e.t.)",
         "runner_up": "Netherlands",
         "third_place": "Brazil"
       },
@@ -1390,7 +1390,7 @@
         "year": 1974,
         "host": "West Germany",
         "winner": "West Germany",
-        "score": "West Germany",
+        "score": "2–1",
         "runner_up": "Netherlands",
         "third_place": "Poland"
       },
@@ -1398,7 +1398,7 @@
         "year": 1970,
         "host": "Mexico",
         "winner": "Brazil",
-        "score": "Brazil",
+        "score": "4–1",
         "runner_up": "Italy",
         "third_place": "West Germany"
       },
@@ -1406,7 +1406,7 @@
         "year": 1966,
         "host": "England",
         "winner": "England",
-        "score": "England",
+        "score": "4–2 (a.e.t.)",
         "runner_up": "West Germany",
         "third_place": "Portugal"
       },
@@ -1414,7 +1414,7 @@
         "year": 1962,
         "host": "Chile",
         "winner": "Brazil",
-        "score": "Brazil",
+        "score": "3–1",
         "runner_up": "Czechoslovakia",
         "third_place": "Chile"
       },
@@ -1422,7 +1422,7 @@
         "year": 1958,
         "host": "Sweden",
         "winner": "Brazil",
-        "score": "Brazil",
+        "score": "5–2",
         "runner_up": "Sweden",
         "third_place": "France"
       },
@@ -1430,7 +1430,7 @@
         "year": 1954,
         "host": "Switzerland",
         "winner": "West Germany",
-        "score": "West Germany",
+        "score": "3–2",
         "runner_up": "Hungary",
         "third_place": "Austria"
       },
@@ -1438,7 +1438,7 @@
         "year": 1950,
         "host": "Brazil",
         "winner": "Uruguay",
-        "score": "Uruguay",
+        "score": "2–1 (final round)",
         "runner_up": "Brazil",
         "third_place": "Sweden"
       },
@@ -1446,7 +1446,7 @@
         "year": 1938,
         "host": "France",
         "winner": "Italy",
-        "score": "Italy",
+        "score": "4–2",
         "runner_up": "Hungary",
         "third_place": "Brazil"
       },
@@ -1454,7 +1454,7 @@
         "year": 1934,
         "host": "Italy",
         "winner": "Italy",
-        "score": "Italy",
+        "score": "2–1 (a.e.t.)",
         "runner_up": "Czechoslovakia",
         "third_place": "Germany"
       },
@@ -1462,7 +1462,7 @@
         "year": 1930,
         "host": "Uruguay",
         "winner": "Uruguay",
-        "score": "Uruguay",
+        "score": "4–2",
         "runner_up": "Argentina",
         "third_place": "United States"
       }

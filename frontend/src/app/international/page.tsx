@@ -1,8 +1,10 @@
 "use client";
+/* eslint-disable @next/next/no-img-element */
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { CLUB_BADGE_MAP as CLUB_BADGE_MAP } from "@/lib/badgeManifest";
+import { CLUB_BADGE_MAP, NATION_BADGE_MAP } from "@/lib/badgeManifest";
+import { PlayerPortrait } from "@/components/PlayerPortrait";
 
 interface NationRank {
   rank: number;
@@ -154,6 +156,15 @@ function MiniCrest({ name }: { name: string }) {
 
 export default function InternationalAtlasPage() {
   const [tab, setTab] = useState<TabId>("worldcup");
+  const [portraitMap, setPortraitMap] = useState<Record<string, string>>({});
+  useEffect(() => {
+    fetch("/data/golden_boot_portraits.json")
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((d: Record<string, string>) => {
+        if (d && typeof d === "object") setPortraitMap(d);
+      })
+      .catch(() => {});
+  }, []);
   const [atlas, setAtlas] = useState<IntlAtlas | null>(null);
   const [encyclo, setEncyclo] = useState<WorldEncyclopedia | null>(null);
   const [query, setQuery] = useState("");
@@ -177,6 +188,17 @@ export default function InternationalAtlasPage() {
       cancelled = true;
     };
   }, []);
+
+
+const lookupClubCrest = (name?: string | null): string | null => {
+  if (!name) return null;
+  const k = normalizeKey(name);
+  return (
+    CLUB_BADGE_MAP[k] ??
+    CLUB_BADGE_MAP[k.replace(/\b(fc|cf|ac|sc|afc|club)\b/g, "").replace(/\s+/g, " ").trim()] ??
+    null
+  );
+};
 
   const eloByNation = useMemo(() => {
     const m = new Map<string, NationRank>();
@@ -301,8 +323,18 @@ export default function InternationalAtlasPage() {
                 {(encyclo?.world_cup.all_time_nations ?? []).map((n, i) => (
                   <div key={n.nation} className="flex items-center justify-between py-2 text-sm">
                     <div>
-                      <span className="mr-2 font-mono text-xs text-text-muted">{i + 1}.</span>
-                      <span className="font-semibold text-text-primary">{n.nation}</span>
+                      <div className="flex items-center gap-2">
+                        <span className="w-4 shrink-0 font-mono text-xs text-text-muted">{i + 1}.</span>
+                        {NATION_BADGE_MAP[normalizeKey(n.nation)] && (
+                          <img
+                            src={NATION_BADGE_MAP[normalizeKey(n.nation)]}
+                            alt={n.nation}
+                            loading="lazy"
+                            className="h-4 w-5 shrink-0 object-contain"
+                          />
+                        )}
+                        <span className="font-semibold text-text-primary">{n.nation}</span>
+                      </div>
                       <div className="ml-5 font-mono text-[10px] text-text-muted">
                         {n.years.join(", ")}
                       </div>
@@ -340,9 +372,25 @@ export default function InternationalAtlasPage() {
                       <tr key={w.year} className="hover:bg-canvas/60">
                         <td className="num px-4 py-2 font-mono font-bold text-text-primary">{w.year}</td>
                         <td className="px-3 py-2 text-text-secondary">{w.host || "—"}</td>
-                        <td className="px-3 py-2 font-semibold text-text-primary">{w.winner}</td>
+                        <td className="px-3 py-2 font-semibold text-text-primary">
+                          <span className="inline-flex items-center gap-1.5">
+                            {NATION_BADGE_MAP[normalizeKey(w.winner)] && (
+                              <img src={NATION_BADGE_MAP[normalizeKey(w.winner)]} alt={w.winner} loading="lazy" className="h-4 w-5 shrink-0 object-contain" />
+                            )}
+                            <span>{w.winner}</span>
+                          </span>
+                        </td>
                         <td className="num px-3 py-2 font-mono text-text-secondary">{w.score || "—"}</td>
-                        <td className="px-3 py-2 text-text-secondary">{w.runner_up || "—"}</td>
+                        <td className="px-3 py-2 text-text-secondary">
+                          {w.runner_up ? (
+                            <span className="inline-flex items-center gap-1.5">
+                              {NATION_BADGE_MAP[normalizeKey(w.runner_up)] && (
+                                <img src={NATION_BADGE_MAP[normalizeKey(w.runner_up)]} alt={w.runner_up} loading="lazy" className="h-4 w-5 shrink-0 object-contain" />
+                              )}
+                              <span>{w.runner_up}</span>
+                            </span>
+                          ) : "—"}
+                        </td>
                       </tr>
                     ))}
                   </tbody>
@@ -482,9 +530,9 @@ export default function InternationalAtlasPage() {
                   {((showAllFinals ? encyclo?.ucl.finals : encyclo?.ucl.finals?.slice(0, 15)) ?? []).map((f, i) => (
                     <tr key={`${f.season}-${i}`} className="hover:bg-canvas/60">
                       <td className="num px-4 py-2 font-mono font-semibold text-text-primary">{f.season}</td>
-                      <td className="px-3 py-2 font-semibold text-text-primary">{f.winner}</td>
+                      <td className="px-3 py-2 font-semibold text-text-primary"><span className="inline-flex items-center gap-1.5">{lookupClubCrest(f.winner) && (<img src={lookupClubCrest(f.winner)!} alt={f.winner} loading="lazy" className="h-4 w-4 shrink-0 object-contain" />)}<span>{f.winner}</span></span></td>
                       <td className="num px-3 py-2 font-mono text-text-secondary">{f.score || "—"}</td>
-                      <td className="px-3 py-2 text-text-secondary">{f.runner_up}</td>
+                      <td className="px-3 py-2 text-text-secondary"><span className="inline-flex items-center gap-1.5">{lookupClubCrest(f.runner_up) && (<img src={lookupClubCrest(f.runner_up)!} alt={f.runner_up} loading="lazy" className="h-4 w-4 shrink-0 object-contain" />)}<span>{f.runner_up}</span></span></td>
                       <td className="px-3 py-2 text-text-muted">{f.venue || "—"}</td>
                     </tr>
                   ))}
@@ -531,20 +579,35 @@ export default function InternationalAtlasPage() {
                 <span className="font-mono text-[10px] text-accent">{blk.league_code}</span>
               </div>
               <div className="mt-2 divide-y divide-border-subtle">
-                {blk.leaders.slice(0, 8).map((p, idx) => (
-                  <div key={`${blk.league_code}-${p.player}-${idx}`} className="flex items-center justify-between py-1.5 text-xs">
-                    <div className="min-w-0 pr-2">
-                      <div className="truncate font-semibold text-text-primary">
-                        <span className="mr-1.5 font-mono text-text-muted">{idx + 1}.</span>
-                        {p.player}
+                {blk.leaders.slice(0, 8).map((p, idx) => {
+                  const pSrc = portraitMap[p.player] ?? portraitMap[normalizeKey(p.player)] ?? null;
+                  const cBadge = CLUB_BADGE_MAP[normalizeKey(p.club)] ?? null;
+                  return (
+                    <div key={`${blk.league_code}-${p.player}-${idx}`} className="flex items-center justify-between gap-2.5 py-2 text-xs">
+                      <div className="flex min-w-0 items-center gap-2.5">
+                        <span className="w-4 shrink-0 font-mono text-[11px] text-text-muted">{idx + 1}.</span>
+                        <PlayerPortrait name={p.player} src={pSrc} size={34} highlight={idx === 0} />
+                        <div className="min-w-0">
+                          <div className="truncate font-semibold text-text-primary">{p.player}</div>
+                          <div className="flex items-center gap-1.5 truncate text-[11px] text-text-muted">
+                            {cBadge && (
+                              <img
+                                src={cBadge}
+                                alt={p.club}
+                                loading="lazy"
+                                className="h-3.5 w-3.5 shrink-0 object-contain"
+                              />
+                            )}
+                            <span className="truncate">{p.club}</span>
+                          </div>
+                        </div>
                       </div>
-                      <div className="truncate pl-4 text-[11px] text-text-muted">{p.club}</div>
+                      <span className="num shrink-0 rounded bg-canvas px-2 py-0.5 font-mono text-xs font-bold text-text-primary">
+                        {p.goals}
+                      </span>
                     </div>
-                    <span className="num shrink-0 rounded bg-canvas px-2 py-0.5 font-mono text-xs font-bold text-text-primary">
-                      {p.goals}
-                    </span>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           ))}
@@ -580,7 +643,7 @@ export default function InternationalAtlasPage() {
                       return (
                         <tr key={f.nation} className="hover:bg-canvas/60">
                           <td className="num px-4 py-2 font-mono font-bold text-text-primary">{f.fifa_rank}</td>
-                          <td className="px-3 py-2 font-semibold text-text-primary">{f.nation}</td>
+                          <td className="px-3 py-2 font-semibold text-text-primary"><span className="inline-flex items-center gap-2">{NATION_BADGE_MAP[normalizeKey(f.nation)] && (<img src={NATION_BADGE_MAP[normalizeKey(f.nation)]} alt={f.nation} loading="lazy" className="h-4 w-5 shrink-0 object-contain" />)}<span>{f.nation}</span></span></td>
                           <td className="num px-3 py-2 text-right font-mono text-text-secondary">
                             {f.fifa_points.toFixed(1)}
                           </td>
@@ -640,7 +703,7 @@ export default function InternationalAtlasPage() {
                     {filteredNations.map((n) => (
                       <tr key={n.team} className="hover:bg-canvas/60">
                         <td className="num px-4 py-2 font-mono text-text-muted">{n.rank}</td>
-                        <td className="px-3 py-2 font-semibold text-text-primary">{n.team}</td>
+                        <td className="px-3 py-2 font-semibold text-text-primary"><span className="inline-flex items-center gap-2">{NATION_BADGE_MAP[normalizeKey(n.team)] && (<img src={NATION_BADGE_MAP[normalizeKey(n.team)]} alt={n.team} loading="lazy" className="h-4 w-5 shrink-0 object-contain" />)}<span>{n.team}</span></span></td>
                         <td className="num px-3 py-2 text-right font-mono font-bold text-text-primary">
                           {n.elo.toFixed(1)}
                         </td>
@@ -651,7 +714,7 @@ export default function InternationalAtlasPage() {
                           {n.wins} / {n.draws} / {n.losses}
                         </td>
                         <td className="num px-4 py-2 text-right font-mono text-text-secondary">
-                          {(n.win_rate * 100).toFixed(1)}%
+                          {((typeof n.win_rate === "number" && Number.isFinite(n.win_rate) ? n.win_rate : n.matches > 0 ? n.wins / n.matches : 0) * 100).toFixed(1)}%
                         </td>
                       </tr>
                     ))}

@@ -155,7 +155,12 @@ def fetch_competition_history_wikidata(comp: dict[str, Any]) -> tuple[list[dict]
                 "player_id": slugify(r["scorerLabel"]),
                 "player_name": r["scorerLabel"],
                 "player_qid": scorer_qid,
-                "club_name": r.get("clubLabel") or editions_map[edition_id]["champion_name"],
+                "club_name": re.sub(
+                    r"\s*(men'?s|women'?s)?\s*national\s+(association\s+)?(football|soccer)\s+team$",
+                    "",
+                    "" if re.match(r"^Q\d+$", (r.get("clubLabel") or "").strip()) else (r.get("clubLabel") or "").strip(),
+                    flags=re.I,
+                ).strip(),
                 "goals": goals_val,
                 "penalties": None,
                 "assists": None,

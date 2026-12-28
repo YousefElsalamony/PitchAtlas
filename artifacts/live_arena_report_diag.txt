@@ -1,0 +1,2 @@
+live_season_simulations leagues: {'JPN': 20, 'MEX': 18, 'POL': 18, 'ROU': 16, 'RUS': 16, 'DNK': 12, 'AUT': 12, 'SWZ': 12}
+live_summary: {"generated_at": "2026-12-25T03:47:15Z", "season_label": "2026/27", "n_sims": 10000, "seed": 20261225, "leagues": [{"league_code": "AUT", "as_of_date": "2026-12-13", "played_matches": 96, "n_remaining": 86, "teams": 12, "title_favourite": "SK Rapid", "title_favourite_prob": 0.6422, "second_favourite": "LASK", "second_favourite_prob": 0.1791, "top4_favourite": "Salzburg", "n_sims": 10000, "seconds"
