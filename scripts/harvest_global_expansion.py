@@ -1,6 +1,5 @@
 import concurrent.futures
 import json
-import math
 import re
 import sys
 import urllib.request
@@ -117,11 +116,14 @@ if res_csv.exists():
         last_seen[h] = d_str
         last_seen[a] = d_str
         if hg > ag:
-            wins[h] = wins.get(h, 0) + 1; losses[a] = losses.get(a, 0) + 1
+            wins[h] = wins.get(h, 0) + 1
+            losses[a] = losses.get(a, 0) + 1
         elif hg < ag:
-            wins[a] = wins.get(a, 0) + 1; losses[h] = losses.get(h, 0) + 1
+            wins[a] = wins.get(a, 0) + 1
+            losses[h] = losses.get(h, 0) + 1
         else:
-            draws[h] = draws.get(h, 0) + 1; draws[a] = draws.get(a, 0) + 1
+            draws[h] = draws.get(h, 0) + 1
+            draws[a] = draws.get(a, 0) + 1
 
         if h not in peak_elo or elo[h] > peak_elo[h][0]:
             peak_elo[h] = (elo[h], d_str)

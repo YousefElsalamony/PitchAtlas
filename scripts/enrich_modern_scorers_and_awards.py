@@ -182,10 +182,10 @@ def fetch_espn_byathlete(comp_id: str, espn_slug: str, season_year: int) -> list
         headshot = (ath.get("headshot") or {}).get("href") or ""
         cats = item.get("categories") or []
 
-        def _val(pair: tuple[int, int] | None) -> int | None:
-            if not pair or pair[0] >= len(cats):
+        def _val(pair: tuple[int, int] | None, _cats=cats) -> int | None:
+            if not pair or pair[0] >= len(_cats):
                 return None
-            vals = cats[pair[0]].get("totals") or cats[pair[0]].get("values") or []
+            vals = _cats[pair[0]].get("totals") or _cats[pair[0]].get("values") or []
             if pair[1] >= len(vals):
                 return None
             try:

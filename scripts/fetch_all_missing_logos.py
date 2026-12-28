@@ -47,7 +47,7 @@ STOP_WORDS = {
     "afc", "fk", "sk", "bk", "if", "ik", "nk", "gnk", "hnk", "aek", "paok", "club",
     "de", "del", "la", "el", "los", "las", "calcio", "sporting", "athletic", "atletico",
     "united", "city", "town", "rovers", "wanderers", "albion", "hotspur", "county",
-    "al", "el", "saudi", "egypt", "football", "soccer", "cp", "kv", "krc", "kaa", "rsc",
+    "al", "saudi", "egypt", "football", "soccer", "cp", "kv", "krc", "kaa", "rsc",
     "1899", "1907", "1909", "1913", "1846", "1860", "04", "05", "96", "98", "1", "ii", "b"
 }
 
@@ -539,11 +539,18 @@ if mena_pq.exists():
             teams[a]["gf"] += ag
             teams[a]["ga"] += hg
             if hg > ag:
-                teams[h]["w"] += 1; teams[h]["pts"] += 3; teams[a]["l"] += 1
+                teams[h]["w"] += 1
+                teams[h]["pts"] += 3
+                teams[a]["l"] += 1
             elif hg < ag:
-                teams[a]["w"] += 1; teams[a]["pts"] += 3; teams[h]["l"] += 1
+                teams[a]["w"] += 1
+                teams[a]["pts"] += 3
+                teams[h]["l"] += 1
             else:
-                teams[h]["d"] += 1; teams[h]["pts"] += 1; teams[a]["d"] += 1; teams[a]["pts"] += 1
+                teams[h]["d"] += 1
+                teams[h]["pts"] += 1
+                teams[a]["d"] += 1
+                teams[a]["pts"] += 1
         table = sorted(
             teams.values(),
             key=lambda x: (-x["pts"], -(x["gf"] - x["ga"]), -x["gf"], x["team"]),

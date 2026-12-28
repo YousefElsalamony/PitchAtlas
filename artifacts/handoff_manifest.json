@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:53:36Z",
+  "generated_at": "2026-12-28T02:23:54Z",
   "project": {
     "name": "PitchAtlas",
     "version": "1.0.0"
@@ -10,8 +10,8 @@
     "config_hash": "82a89e69def8e9b791082f18f7ca3f23cd48e2b0a53c64e70df5e083c8c7611d",
     "n_data_files": 47,
     "computed_at": "2026-12-25T03:05:07Z",
-    "code_hash": "3c5cdc07ccf3940a85dc4a424f8e5ccea83f85373262df6cc880220094b27030",
-    "code_hash_computed_at": "2026-12-25T03:53:32Z"
+    "code_hash": "c227deb439c4bc82ba30f9e6aa6d14f338156a36bacc1a1b1f0d59a85b2b725a",
+    "code_hash_computed_at": "2026-12-28T02:23:33Z"
   },
   "phases": {
     "ingest": {
@@ -88,10 +88,10 @@
     }
   },
   "counts": {
-    "n_artifacts": 122,
-    "n_parquet": 96,
-    "n_json": 24,
-    "n_figures": 10,
+    "n_artifacts": 140,
+    "n_parquet": 106,
+    "n_json": 29,
+    "n_figures": 16,
     "n_live_leagues": 8,
     "n_historical_cases": 6,
     "n_research_studies": 5,
@@ -209,6 +209,70 @@
       "bytes": 813293,
       "sha256": "651d3b86cff3764e8f584daf4a654c00771b414fcac4e251efe70491e36e81b8"
     },
+    "gold/expansion/all_40_leagues_unified_history.parquet": {
+      "path": "artifacts/gold/expansion/all_40_leagues_unified_history.parquet",
+      "artifact": "gold/expansion/all_40_leagues_unified_history.parquet",
+      "kind": "parquet",
+      "bytes": 2769116,
+      "sha256": "a2259f34e2e51874bbb651ea6bdd447b9449f7407e21676f701bd0f133f82993",
+      "rows": 508788,
+      "columns": 7
+    },
+    "gold/expansion/all_league_dossiers.json": {
+      "path": "artifacts/gold/expansion/all_league_dossiers.json",
+      "artifact": "gold/expansion/all_league_dossiers.json",
+      "kind": "json",
+      "bytes": 227145,
+      "sha256": "06744c3a3ccf535a82d10d33576e0187c9a0d02d838c0b855eadc3ada0ff7208"
+    },
+    "gold/expansion/analytics_lab_payload.json": {
+      "path": "artifacts/gold/expansion/analytics_lab_payload.json",
+      "artifact": "gold/expansion/analytics_lab_payload.json",
+      "kind": "json",
+      "bytes": 928177,
+      "sha256": "59485d50024469949a1c57d7c8461c99dd2827094304d1cd7243f187ffd9b31f"
+    },
+    "gold/expansion/expansion_payloads.json": {
+      "path": "artifacts/gold/expansion/expansion_payloads.json",
+      "artifact": "gold/expansion/expansion_payloads.json",
+      "kind": "json",
+      "bytes": 157487,
+      "sha256": "57dce7f24dfe955396d8c7ddfeec63cee4775e5ce67b854e4137d3d564892c14"
+    },
+    "gold/expansion/mena_club_ratings.parquet": {
+      "path": "artifacts/gold/expansion/mena_club_ratings.parquet",
+      "artifact": "gold/expansion/mena_club_ratings.parquet",
+      "kind": "parquet",
+      "bytes": 21201,
+      "sha256": "17cf99dae92384b89737b2e4c8cd214352e3b6e9b3777d068a70cab0ad02d88a",
+      "rows": 24,
+      "columns": 34
+    },
+    "gold/expansion/mena_hfa_summary.parquet": {
+      "path": "artifacts/gold/expansion/mena_hfa_summary.parquet",
+      "artifact": "gold/expansion/mena_hfa_summary.parquet",
+      "kind": "parquet",
+      "bytes": 9805,
+      "sha256": "141a6b96dcfea74d536a101fc37af586f3987e3ee1106ec48cca8f2102098c51",
+      "rows": 2,
+      "columns": 15
+    },
+    "gold/expansion/mena_historical_matches.parquet": {
+      "path": "artifacts/gold/expansion/mena_historical_matches.parquet",
+      "artifact": "gold/expansion/mena_historical_matches.parquet",
+      "kind": "parquet",
+      "bytes": 144363,
+      "sha256": "2fa7f8068c686cc8d08a3987f2e16f46dada3245cf98502a07aa9e4c7702d9cd",
+      "rows": 18384,
+      "columns": 8
+    },
+    "gold/expansion/world_football_encyclopedia.json": {
+      "path": "artifacts/gold/expansion/world_football_encyclopedia.json",
+      "artifact": "gold/expansion/world_football_encyclopedia.json",
+      "kind": "json",
+      "bytes": 54548,
+      "sha256": "c353f2e1474f0144174c67635fe3f1d8d108aff02f0f507e50ff2bab3878452b"
+    },
     "gold/glicko_history.parquet": {
       "path": "artifacts/gold/glicko_history.parquet",
       "artifact": "gold/glicko_history.parquet",
@@ -217,6 +281,88 @@
       "sha256": "8452407b91c66ea1e735d2bfafbfcdac32428a3d3fb648b8e097c4c000589fb6",
       "rows": 592392,
       "columns": 11
+    },
+    "gold/history/awards_history.parquet": {
+      "path": "artifacts/gold/history/awards_history.parquet",
+      "artifact": "gold/history/awards_history.parquet",
+      "kind": "parquet",
+      "bytes": 14669,
+      "sha256": "34d55d6a513a999ef28f3ddbd8f181591316e6e8f2ec09a7d15e9f47971b2b48",
+      "rows": 280,
+      "columns": 12
+    },
+    "gold/history/competitions_registry.parquet": {
+      "path": "artifacts/gold/history/competitions_registry.parquet",
+      "artifact": "gold/history/competitions_registry.parquet",
+      "kind": "parquet",
+      "bytes": 6379,
+      "sha256": "781276be73d72c3e6bf20b880beffa419db948681fd46d558ccefb93d4c483a7",
+      "rows": 23,
+      "columns": 8
+    },
+    "gold/history/history_summary.json": {
+      "path": "artifacts/gold/history/history_summary.json",
+      "artifact": "gold/history/history_summary.json",
+      "kind": "json",
+      "bytes": 338,
+      "sha256": "aa985a2be880ab2d0c56e659acd2a9b15769ada67bda96ee4aef7a65812e13dc"
+    },
+    "gold/history/player_season_roster.parquet": {
+      "path": "artifacts/gold/history/player_season_roster.parquet",
+      "artifact": "gold/history/player_season_roster.parquet",
+      "kind": "parquet",
+      "bytes": 35094,
+      "sha256": "1b23206488c60dfd6f3624353eedad86bc8d344e818844fb6b489a02f8eb27dc",
+      "rows": 988,
+      "columns": 7
+    },
+    "gold/history/player_season_roster.parquet.bak": {
+      "path": "artifacts/gold/history/player_season_roster.parquet.bak",
+      "artifact": "gold/history/player_season_roster.parquet.bak",
+      "kind": "bak",
+      "bytes": 36829,
+      "sha256": "3db7a63f7577b0e7d8f1d9f86af55535905f44a764db8c9138b66c3250717970"
+    },
+    "gold/history/season_editions.parquet": {
+      "path": "artifacts/gold/history/season_editions.parquet",
+      "artifact": "gold/history/season_editions.parquet",
+      "kind": "parquet",
+      "bytes": 33056,
+      "sha256": "0b1b4135d318b380bb6a9d4c21293fa37b5d8188104a5b2d4d4433319e23fa7b",
+      "rows": 1203,
+      "columns": 9
+    },
+    "gold/history/season_editions.parquet.bak": {
+      "path": "artifacts/gold/history/season_editions.parquet.bak",
+      "artifact": "gold/history/season_editions.parquet.bak",
+      "kind": "bak",
+      "bytes": 33051,
+      "sha256": "b7d008ef1b50ad1304237cadf872fa0e93fce14354f8beae4d7a956d5b6608af"
+    },
+    "gold/history/season_standings_day1.parquet": {
+      "path": "artifacts/gold/history/season_standings_day1.parquet",
+      "artifact": "gold/history/season_standings_day1.parquet",
+      "kind": "parquet",
+      "bytes": 152304,
+      "sha256": "6fa180572c0db00bb4dc2a8b0f7ea967714af2ff5500ee28909850b7e8673e87",
+      "rows": 16141,
+      "columns": 14
+    },
+    "gold/history/season_top_scorers.parquet": {
+      "path": "artifacts/gold/history/season_top_scorers.parquet",
+      "artifact": "gold/history/season_top_scorers.parquet",
+      "kind": "parquet",
+      "bytes": 40488,
+      "sha256": "069b7180be8cafc63205542446bd50b5e90274134bf206a5307511fde7a11711",
+      "rows": 806,
+      "columns": 17
+    },
+    "gold/history/season_top_scorers.parquet.bak": {
+      "path": "artifacts/gold/history/season_top_scorers.parquet.bak",
+      "artifact": "gold/history/season_top_scorers.parquet.bak",
+      "kind": "bak",
+      "bytes": 40779,
+      "sha256": "5e20ba997e8ad22a615e1949a273b0524f0bda86dcd7cbd27914ed36b62a3e97"
     },
     "gold/league_hfa_history.parquet": {
       "path": "artifacts/gold/league_hfa_history.parquet",
@@ -1172,101 +1318,155 @@
   "figures": [
     {
       "file": "fig01_data_reconciliation.png",
-      "path": "reports/figures/fig01_data_reconciliation.png",
-      "title": "Data reconciliation: 38 leagues, 296,196 clean matches",
-      "dpi": 300,
-      "bytes": 442863,
-      "sha256": "b94bc1a73091887c227991fde970ef5bb6ccf3266128f63063d5fdb7f9071f5b",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig01_data_reconciliation.png",
+      "title": "Unified data reconciliation: 40 leagues, 508,788 club + 50,093 international matches",
+      "dpi": 360,
+      "bytes": 945880,
+      "sha256": "367736eba1b193ef36cdd540e7e6e53ffcbfbec706e59d122209ea8fd1e5c5f0",
       "exists": true
     },
     {
       "file": "fig02_global_ratings.png",
-      "path": "reports/figures/fig02_global_ratings.png",
-      "title": "Global club strength: top-20 Elo and Elo vs Glicko-2",
-      "dpi": 300,
-      "bytes": 740356,
-      "sha256": "06f81a4032c4139fa32fb414c3b7a218d1b021cf95b9aa6b4e267a4e8bd69c4b",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig02_global_ratings.png",
+      "title": "Global club strength: unified 40-league Elo, Glicko-2 cross-check & league depth",
+      "dpi": 360,
+      "bytes": 1234526,
+      "sha256": "4c951265d168bf29ff5bf66813e053067270ed2fff5a18334a8b5ced3da89481",
       "exists": true
     },
     {
       "file": "fig03_home_advantage.png",
-      "path": "reports/figures/fig03_home_advantage.png",
-      "title": "Home advantage: 31-year decline and league levels",
-      "dpi": 300,
-      "bytes": 401346,
-      "sha256": "1bd74346c9c8796faed561a2782c2085c7e68109cbb7b0ec04e3ed47caeac09f",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig03_home_advantage.png",
+      "title": "Home advantage: 31-year structural decline and all 40 unified leagues ranked",
+      "dpi": 360,
+      "bytes": 1096731,
+      "sha256": "b296063bf2522baf8298c7fa05d66bafb15249f71f81cecb986c781f7957f58b",
       "exists": true
     },
     {
       "file": "fig04_dixon_coles.png",
-      "path": "reports/figures/fig04_dixon_coles.png",
-      "title": "Dixon-Coles club strength structure and league gamma",
-      "dpi": 300,
-      "bytes": 397237,
-      "sha256": "a49bb47f57998994e9485870f375674754726979cd54a41ea4e26bb0be1843e7",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig04_dixon_coles.png",
+      "title": "Dixon-Coles club attack/defence structure and league low-score correlation",
+      "dpi": 360,
+      "bytes": 954092,
+      "sha256": "fefc2e7ae4ff5282eea2bb5120b83f38ccab3e3e5891f6580bad2a9e6ac48f94",
       "exists": true
     },
     {
       "file": "fig05_arena_leaderboard.png",
-      "path": "reports/figures/fig05_arena_leaderboard.png",
-      "title": "Model arena leaderboard and season RPS",
-      "dpi": 300,
-      "bytes": 595452,
-      "sha256": "689394e97533cb7c2a043312be3bd4dd53943f71e8d107d3cc4d6019bb439659",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig05_arena_leaderboard.png",
+      "title": "Model arena: 6-model walk-forward leaderboard, trajectories & scorecard",
+      "dpi": 360,
+      "bytes": 1169751,
+      "sha256": "7995f85a3cf38deaaf4a5562fb95786441fc5803ff8b1adc16226a23ba6b1af7",
       "exists": true
     },
     {
       "file": "fig06_calibration_reliability.png",
-      "path": "reports/figures/fig06_calibration_reliability.png",
-      "title": "Reliability curves and calibration variant ECE",
-      "dpi": 300,
-      "bytes": 442710,
-      "sha256": "734af0cde97d27dc12495b21a02a584c08b499bdfd06011ff448243707860ccf",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig06_calibration_reliability.png",
+      "title": "Calibration reliability curves and post-hoc ECE reduction",
+      "dpi": 360,
+      "bytes": 884425,
+      "sha256": "812f7049eeb70089aa11e8e8c9162c93e2673aa5e92a231acafd73ba294656cf",
       "exists": true
     },
     {
       "file": "fig07_conformal_coverage.png",
-      "path": "reports/figures/fig07_conformal_coverage.png",
-      "title": "Conformal coverage deviation and set size",
-      "dpi": 300,
-      "bytes": 289446,
-      "sha256": "d8612af8fedb7d79e7c2f6048d096539954d159fdfaab8446fac766d17ee2728",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig07_conformal_coverage.png",
+      "title": "Conformal prediction coverage guarantees and set-size efficiency",
+      "dpi": 360,
+      "bytes": 777136,
+      "sha256": "93c21a9346202c6bf9a1e58a31d03335af58b7a51bdfafeab5aa922c327d5976",
       "exists": true
     },
     {
       "file": "fig08_live_at_stake.png",
-      "path": "reports/figures/fig08_live_at_stake.png",
-      "title": "Live 2026/27 title probabilities and At-Stake leverage",
-      "dpi": 300,
-      "bytes": 459701,
-      "sha256": "7bf3730032614609329d816d4bdb06998584dd21fe3e9a59d9ea1c9d72e8b21c",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig08_live_at_stake.png",
+      "title": "Live 2026/27 title probabilities (all 10 leagues incl. EGY & SAU) and At-Stake leverage",
+      "dpi": 360,
+      "bytes": 979300,
+      "sha256": "3b7239648c0cc7c018044516ef6ef55845ecd58c9f4b3670b08765a1cf548134",
       "exists": true
     },
     {
       "file": "fig09_backvalidation_counterfactuals.png",
-      "path": "reports/figures/fig09_backvalidation_counterfactuals.png",
-      "title": "Back-validation Brier skill and counterfactual effects",
-      "dpi": 300,
-      "bytes": 297873,
-      "sha256": "bdc4d13da6e68413413775127dabddb23513162bf0a0357f0f08266e31089b81",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig09_backvalidation_counterfactuals.png",
+      "title": "Historical back-validation Brier skill and counterfactual stress tests",
+      "dpi": 360,
+      "bytes": 658496,
+      "sha256": "14a98fba8bc66d81995bb3a17abd5707f4e2aefc8eab18f82d519b7d25e086d7",
       "exists": true
     },
     {
       "file": "fig10_research_synthesis.png",
-      "path": "reports/figures/fig10_research_synthesis.png",
-      "title": "Research synthesis: COVID-19, referees, promotion, rules",
-      "dpi": 300,
-      "bytes": 574728,
-      "sha256": "1ccf1de586cd8a838232ef88afb99c845400107ce116bc4437f8f98132504f52",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig10_research_synthesis.png",
+      "title": "Causal sports-science synthesis: COVID-19, referees, promotion & rule reforms",
+      "dpi": 360,
+      "bytes": 905720,
+      "sha256": "e0ed046c3081e1bbda9dc4c8ca030a7df777fdcab98d1688d2d14a4335e455f1",
+      "exists": true
+    },
+    {
+      "file": "fig11_global_atlas_overview.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig11_global_atlas_overview.png",
+      "title": "Global Executive Atlas: 154-year footprint, goal-scoring history & platform scale",
+      "dpi": 360,
+      "bytes": 1152496,
+      "sha256": "78907e1f0d19d490969b6164ced34e4828492d908524d67b8bcff62d16aa6529",
+      "exists": true
+    },
+    {
+      "file": "fig12_mena_egypt_saudi_spotlight.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig12_mena_egypt_saudi_spotlight.png",
+      "title": "MENA Football Spotlight: Egyptian Premier League & Saudi Pro League deep-dive",
+      "dpi": 360,
+      "bytes": 870101,
+      "sha256": "b4a6db314ab28048316f44a995a06960fcfcf28af33279ecf7717bb9ad39d91a",
+      "exists": true
+    },
+    {
+      "file": "fig13_live_2026_27_ten_league_twins.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig13_live_2026_27_ten_league_twins.png",
+      "title": "2026/27 Ten-League Live Digital Twin progress and title-race competitiveness map",
+      "dpi": 360,
+      "bytes": 789813,
+      "sha256": "9069a846cda370b9a628326feb947f867d10860b815f75fa7d5a858eb0cd8002",
+      "exists": true
+    },
+    {
+      "file": "fig14_international_world_cup_atlas.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig14_international_world_cup_atlas.png",
+      "title": "International football & FIFA World Cup Atlas (1872-2026, 119 rated nations)",
+      "dpi": 360,
+      "bytes": 1008450,
+      "sha256": "c9338fecb6ad53fe060683fb89b2d90df58d004094c032886becde65eebc1c94",
+      "exists": true
+    },
+    {
+      "file": "fig15_ucl_continental_dynasties.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig15_ucl_continental_dynasties.png",
+      "title": "UEFA Champions League (1955-2026) and CAF/AFC/CONMEBOL continental dynasties",
+      "dpi": 360,
+      "bytes": 881105,
+      "sha256": "82bb84d65b046ee79c0edfe874983b644a95a4f9a4dcfd263d7888c5c5d86337",
+      "exists": true
+    },
+    {
+      "file": "fig16_day1_archive_honours_era.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig16_day1_archive_honours_era.png",
+      "title": "Day-1 historical archive (1891-2026), individual honours & 2026/27 Golden Boot races",
+      "dpi": 360,
+      "bytes": 1128883,
+      "sha256": "90e8ca89bc9824a65a2a619534bb5390dd2ea10a4b4e464c7b23afe5507b78fe",
       "exists": true
     }
   ],
   "report": {
     "path": "reports/PITCHATLAS_RESEARCH_REPORT.md",
-    "bytes": 34127,
-    "sha256": "f7fa18bc837eea0b0622794bf95c7e0b384e7c7c85098aecd79b6cc4ff3c06c3",
-    "n_figures_embedded": 10,
-    "n_lines": 399
+    "bytes": 35941,
+    "sha256": "0fad6e2eafa5384d851e7313c9a8626356ddc55a171bc187f2ecdbff7dbd5201",
+    "n_figures_embedded": 16,
+    "n_lines": 409
   },
   "interfaces": {
     "api": {

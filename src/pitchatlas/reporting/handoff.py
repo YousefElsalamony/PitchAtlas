@@ -249,7 +249,7 @@ def run_handoff(cfg: PipelineConfig | None = None, verbose: bool = True) -> dict
         "pure_football_terminology_zero_hits": bool(scan["n_hits"] == 0),
         "leakage_guard_all_passed": bool(leakage.get("all_passed", False)),
         "required_artifacts_present": len(missing) == 0,
-        "figures_present": len(figures) == 10 and all(f["exists"] for f in figures),
+        "figures_present": len(figures) == 16 and all(f["exists"] for f in figures),
         "report_present": report_entry is not None,
         "phase_records_complete": all(
             isinstance(v, dict) and bool(v.get("signature")) and bool(v.get("completed_at")) and bool(v.get("summary"))

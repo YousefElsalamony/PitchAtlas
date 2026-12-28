@@ -1922,7 +1922,7 @@ def page_audit_vault() -> None:
     if repro:
         h(C.callout("<b>Reproduce:</b> " + " · ".join(f"<code>{k}</code>: {v}" for k, v in repro.items())))
 
-    st.markdown("#### Research report & 300-DPI figures")
+    st.markdown("#### Research report & 360-DPI figures")
     report_path = CFG.report("PITCHATLAS_RESEARCH_REPORT.md")
     report_text = report_path.read_text(encoding="utf-8") if report_path.exists() else ""
     report_meta = handoff.get("report", {})
@@ -1931,7 +1931,7 @@ def page_audit_vault() -> None:
         h(
             C.callout(
                 f"<b>PITCHATLAS_RESEARCH_REPORT.md</b> · {fmt_int(len(report_text.encode('utf-8')))} bytes · "
-                f"{report_text.count(chr(10)) + 1:,} lines · {fmt_int(handoff.get('counts', {}).get('n_figures', 0))} figures at 300 DPI"
+                f"{report_text.count(chr(10)) + 1:,} lines · {fmt_int(handoff.get('counts', {}).get('n_figures', 0))} figures at 360 DPI"
                 + (f" · sha256 {str(report_meta.get('sha256', ''))[:16]}…" if isinstance(report_meta, dict) and report_meta.get("sha256") else "")
             )
         )

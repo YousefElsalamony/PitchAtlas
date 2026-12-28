@@ -14,7 +14,6 @@ from __future__ import annotations
 import concurrent.futures
 import io
 import json
-import math
 import re
 import unicodedata
 import urllib.parse
@@ -208,7 +207,7 @@ FOUNDING_URLS = {
 
 # Download each unique CSV once and cache locally
 downloaded_files: set[str] = set()
-for code, (fname, url, _flt) in FOUNDING_URLS.items():
+for _code, (fname, url, _flt) in FOUNDING_URLS.items():
     dest = HIST_CACHE / fname
     if dest.exists() and dest.stat().st_size > 10000:
         downloaded_files.add(fname)
@@ -459,15 +458,25 @@ def compute_standings(df_s: pd.DataFrame) -> list[dict]:
         for t in (h, a):
             if t not in tbl:
                 tbl[t] = {"team": t, "played": 0, "w": 0, "d": 0, "l": 0, "gf": 0, "ga": 0, "gd": 0, "pts": 0}
-        tbl[h]["played"] += 1; tbl[a]["played"] += 1
-        tbl[h]["gf"] += hg; tbl[h]["ga"] += ag
-        tbl[a]["gf"] += ag; tbl[a]["ga"] += hg
+        tbl[h]["played"] += 1
+        tbl[a]["played"] += 1
+        tbl[h]["gf"] += hg
+        tbl[h]["ga"] += ag
+        tbl[a]["gf"] += ag
+        tbl[a]["ga"] += hg
         if hg > ag:
-            tbl[h]["w"] += 1; tbl[h]["pts"] += 3; tbl[a]["l"] += 1
+            tbl[h]["w"] += 1
+            tbl[h]["pts"] += 3
+            tbl[a]["l"] += 1
         elif hg < ag:
-            tbl[a]["w"] += 1; tbl[a]["pts"] += 3; tbl[h]["l"] += 1
+            tbl[a]["w"] += 1
+            tbl[a]["pts"] += 3
+            tbl[h]["l"] += 1
         else:
-            tbl[h]["d"] += 1; tbl[a]["d"] += 1; tbl[h]["pts"] += 1; tbl[a]["pts"] += 1
+            tbl[h]["d"] += 1
+            tbl[a]["d"] += 1
+            tbl[h]["pts"] += 1
+            tbl[a]["pts"] += 1
     rows = []
     for v in tbl.values():
         v["gd"] = v["gf"] - v["ga"]

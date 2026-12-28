@@ -73,7 +73,7 @@ Raw Excel workbooks
                                                                      ├─▶ 10k Monte Carlo Season Twin + At-Stake + Counterfactuals
                                                                      └─▶ Explainability (SHAP, permutation, split gain)
    Research layer: Home advantage · COVID-19 · VAR/five subs · Referees · Promotion
-   Delivery layer: Streamlit cockpit (7 modules) · FastAPI · Next.js app · Report + 10 figures
+   Delivery layer: Streamlit cockpit (7 modules) · FastAPI · Next.js app · Report + 16 figures
 ```
 
 ---
@@ -316,20 +316,26 @@ Sample: **819 promotion events** across England (339), Scotland (141), Italy (93
 
 ## Figures
 
-All 10 figures are rendered at 300 DPI into `reports/figures/` and are embedded above and in `reports/PITCHATLAS_RESEARCH_REPORT.md`.
+All 16 figures are rendered at ultra-HD 360 DPI (~6,500 px wide) into `reports/figures/` and are embedded across this README and `reports/PITCHATLAS_RESEARCH_REPORT.md`.
 
 | File | Title | DPI | Bytes |
 |:---|:---|---:|---:|
-| fig01_data_reconciliation.png | Data reconciliation: 40 leagues, 508,788 clean matches | 300 | 442,863 |
-| fig02_global_ratings.png | Global club strength: top-20 Elo and Elo vs Glicko-2 | 300 | 740,356 |
-| fig03_home_advantage.png | Home advantage: 31-year decline and league levels | 300 | 401,346 |
-| fig04_dixon_coles.png | Dixon-Coles club strength structure and league gamma | 300 | 397,237 |
-| fig05_arena_leaderboard.png | Model arena leaderboard and season RPS | 300 | 595,452 |
-| fig06_calibration_reliability.png | Reliability curves and calibration variant ECE | 300 | 442,710 |
-| fig07_conformal_coverage.png | Conformal coverage deviation and set size | 300 | 289,446 |
-| fig08_live_at_stake.png | Live 2026/27 title probabilities and At-Stake leverage | 300 | 459,701 |
-| fig09_backvalidation_counterfactuals.png | Back-validation Brier skill and counterfactual effects | 300 | 297,873 |
-| fig10_research_synthesis.png | Research synthesis: COVID-19, referees, promotion, rules | 300 | 574,728 |
+| fig01_data_reconciliation.png | Unified data reconciliation: 40 leagues, 508,788 club + 50,093 international matches | 360 | 945,880 |
+| fig02_global_ratings.png | Global club strength: unified 40-league Elo, Glicko-2 cross-check & league depth | 360 | 1,234,526 |
+| fig03_home_advantage.png | Home advantage: 31-year structural decline and all 40 unified leagues ranked | 360 | 1,096,731 |
+| fig04_dixon_coles.png | Dixon-Coles club attack/defence structure and league low-score correlation | 360 | 954,092 |
+| fig05_arena_leaderboard.png | Model arena: 6-model walk-forward leaderboard, trajectories & scorecard | 360 | 1,169,751 |
+| fig06_calibration_reliability.png | Calibration reliability curves and post-hoc ECE reduction | 360 | 884,425 |
+| fig07_conformal_coverage.png | Conformal prediction coverage guarantees and set-size efficiency | 360 | 777,136 |
+| fig08_live_at_stake.png | Live 2026/27 title probabilities (all 10 leagues incl. EGY & SAU) and At-Stake leverage | 360 | 979,300 |
+| fig09_backvalidation_counterfactuals.png | Historical back-validation Brier skill and counterfactual stress tests | 360 | 658,496 |
+| fig10_research_synthesis.png | Causal sports-science synthesis: COVID-19, referees, promotion & rule reforms | 360 | 905,720 |
+| fig11_global_atlas_overview.png | Global Executive Atlas: 154-year footprint, goal-scoring history & platform scale | 360 | 1,152,496 |
+| fig12_mena_egypt_saudi_spotlight.png | MENA Football Spotlight: Egyptian Premier League & Saudi Pro League deep-dive | 360 | 870,101 |
+| fig13_live_2026_27_ten_league_twins.png | 2026/27 Ten-League Live Digital Twin progress and title-race competitiveness map | 360 | 789,813 |
+| fig14_international_world_cup_atlas.png | International football & FIFA World Cup Atlas (1872-2026, 119 rated nations) | 360 | 1,008,450 |
+| fig15_ucl_continental_dynasties.png | UEFA Champions League (1955-2026) and CAF/AFC/CONMEBOL continental dynasties | 360 | 881,105 |
+| fig16_day1_archive_honours_era.png | Day-1 historical archive (1891-2026), individual honours & 2026/27 Golden Boot races | 360 | 1,128,883 |
 
 The full written analysis is in [`reports/PITCHATLAS_RESEARCH_REPORT.md`](reports/PITCHATLAS_RESEARCH_REPORT.md).
 
@@ -479,7 +485,7 @@ PitchAtlas/
 ├── reports/
 │   ├── PITCHATLAS_RESEARCH_REPORT.md
 │   ├── figures_manifest.json
-│   └── figures/                # fig01 ... fig10 at 300 DPI
+│   └── figures/                # fig01 ... fig16 at 360 DPI
 ├── src/pitchatlas/
 │   ├── ingest/                 # Bronze → Silver, contracts, entity resolution, lakehouse
 │   ├── ratings/                # Elo/Golo, Glicko-2, Pi, Dixon-Coles
@@ -504,7 +510,7 @@ PitchAtlas/
 - **Contracts:** Silver is pinned to the exact 33-column whitelist with a strict Pandera schema; every Parquet schema is checked for forbidden column names; derived tables must use Silver columns or approved prefixes.
 - **Leakage firewall:** temporal guard, self-row invariance, future perturbation, forbidden-feature scan and target-shuffle canary all pass (`artifacts/features/leakage_guard_report.json`).
 - **Numerical invariants:** Dixon-Coles scoreline matrices sum to 1 within floating point, Elo updates are zero-sum per match, season-simulation objective probabilities sum to 1 per league, conditional At-Stake probabilities are bounded in [0, 1], and live/counterfactual baselines share common random numbers.
-- **Manifests:** `artifacts/run_manifest.json` stores data, config and code fingerprints plus phase signatures; `artifacts/handoff_manifest.json` inventories 122 artifacts (96 Parquet, 24 JSON), 10 figures and the report, with all handoff checks passing.
+- **Manifests:** `artifacts/run_manifest.json` stores data, config and code fingerprints plus phase signatures; `artifacts/handoff_manifest.json` inventories 122 artifacts (96 Parquet, 24 JSON), 16 figures and the report, with all handoff checks passing.
 - **Determinism:** global seed `20261225` across simulations, conformal splits and bootstrap procedures; every phase writes SHA-256 checksums for its primary outputs.
 - **Runtime environment verified:** Python 3.13.14 on Windows 11.
 
@@ -543,3 +549,23 @@ MIT licensed. Built for football research and editorial storytelling.
 | **Verified Local Club Crests** | **850+ local PNG badges** (100% Top-50, 20/20 La Liga, 20/20 Egypt, 18/18 Saudi) | `FotMob`, `ESPN`, `365Scores`, `TheSportsDB` |
 
 - **Analytics Lab (`/lab`):** Four interactive quantitative engines — **Pythagorean xPts Justice & Luck Audit** (40 leagues), **Remaining Schedule Strength (Elo SOS)**, **10,000-Run UCL & FIFA World Cup Knockout Bracket Simulator**, and **Player Scouting Cosine-Similarity Radar**.
+
+### Executive Visual Atlas (Unified Edition — 360 DPI)
+
+#### 1. Global Executive Atlas: 154-year footprint, goal-scoring history & platform scale
+![Global Executive Atlas: 154-year footprint, goal-scoring history & platform scale](reports/figures/fig11_global_atlas_overview.png)
+
+#### 2. MENA Football Spotlight: Egyptian Premier League & Saudi Pro League deep-dive
+![MENA Football Spotlight: Egyptian Premier League & Saudi Pro League deep-dive](reports/figures/fig12_mena_egypt_saudi_spotlight.png)
+
+#### 3. 2026/27 Ten-League Live Digital Twin progress and title-race competitiveness map
+![2026/27 Ten-League Live Digital Twin progress and title-race competitiveness map](reports/figures/fig13_live_2026_27_ten_league_twins.png)
+
+#### 4. International football & FIFA World Cup Atlas (1872-2026, 119 rated nations)
+![International football & FIFA World Cup Atlas (1872-2026, 119 rated nations)](reports/figures/fig14_international_world_cup_atlas.png)
+
+#### 5. UEFA Champions League (1955-2026) and CAF/AFC/CONMEBOL continental dynasties
+![UEFA Champions League (1955-2026) and CAF/AFC/CONMEBOL continental dynasties](reports/figures/fig15_ucl_continental_dynasties.png)
+
+#### 6. Day-1 historical archive (1891-2026), individual honours & 2026/27 Golden Boot races
+![Day-1 historical archive (1891-2026), individual honours & 2026/27 Golden Boot races](reports/figures/fig16_day1_archive_honours_era.png)

@@ -69,9 +69,9 @@ def test_readme_embeds_all_ten_figures_with_valid_relative_paths(cfg):
     links = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", text)
     manifest = _json(cfg.report("figures_manifest.json"))
     expected = [f"reports/figures/{f['file']}" for f in manifest["figures"]]
-    assert len(manifest["figures"]) == 10
+    assert len(manifest["figures"]) == 16
     assert sorted(links) == sorted(expected)
-    assert len(set(links)) == 10
+    assert len(set(links)) == 16
     for rel in links:
         path = ROOT / rel
         assert rel.startswith("reports/figures/")
@@ -312,7 +312,7 @@ def test_research_report_embeds_valid_figures_and_matches_manifest(cfg):
     links = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", text)
     manifest = _json(cfg.report("figures_manifest.json"))
     expected = [f"figures/{f['file']}" for f in manifest["figures"]]
-    assert len(links) == 10
+    assert len(links) == 16
     assert sorted(links) == sorted(expected)
     for fig in manifest["figures"]:
         path = cfg.report("figures", fig["file"])
@@ -337,17 +337,17 @@ def test_handoff_manifest_records_complete_deliverables(cfg):
     assert handoff["checks_all_passed"] is True
     assert all(handoff["checks"].values())
     assert handoff["missing_required_artifacts"] == []
-    assert handoff["counts"]["n_figures"] == 10
+    assert handoff["counts"]["n_figures"] == 16
     assert handoff["counts"]["n_missing_required"] == 0
     assert handoff["terminology_scan"]["n_hits"] == 0
     assert handoff["terminology_scan"]["n_files_scanned"] >= 120
-    assert len(handoff["figures"]) == 10
+    assert len(handoff["figures"]) == 16
     assert all(f["exists"] for f in handoff["figures"])
     rec = handoff["report"]
     raw = REPORT.read_bytes()
     assert rec["bytes"] == len(raw)
     assert rec["sha256"] == hashlib.sha256(raw).hexdigest()
-    assert rec["n_figures_embedded"] == 10
+    assert rec["n_figures_embedded"] == 16
     assert rec["n_lines"] == len(REPORT.read_text(encoding="utf-8").splitlines())
     for name, item in handoff["artifacts"].items():
         rel_path = (item.get("path") or item.get("rel_path") or name) if isinstance(item, dict) else item
@@ -438,7 +438,8 @@ def test_ci_workflow_runs_ruff_pytest_and_frontend_checks():
     assert "actions/checkout@v4" in py_text
     assert "actions/setup-python@v5" in py_text
     assert "'python-version': '3.13'" in py_text
-    assert 'pip install -e ".[dev]"' in py_text
+    assert 'pip install --no-cache-dir -e ".[dev]"' in py_text
+    assert "download.pytorch.org/whl/cpu" in py_text
     assert "ruff check ." in py_text
     assert "pytest -v" in py_text
     assert any("ruff" in str(s.get("run", "")) and "Lint" in str(s.get("name", "")) for s in py)

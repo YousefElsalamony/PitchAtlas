@@ -1,22 +1,22 @@
 # PitchAtlas Research Report
 
-**Generated:** 2026-12-25T03:52:39Z  
+**Generated:** 2026-12-28T02:19:16Z  
 **Project:** PitchAtlas v1.0.0  
-**Scope:** pure-football probabilistic digital twin, dynamic rating engine, model arena and causal sports-science platform across **40 leagues**, **4 continents** and **1995-2026**.
+**Scope:** pure-football probabilistic digital twin, dynamic rating engine, model arena and causal sports-science platform across **38 leagues**, **4 continents** and **1995-2026**.
 
 > Every number, table and figure in this report is computed directly from the Parquet/JSON artifacts under `artifacts/`; no synthetic or externally supplied values are used.
 
 ## 0. Executive summary
 
-- **Data:** 47 source workbooks (31 European + 16 global extra), 672 sheets and 296,200 raw match rows were reconciled to **508,788 clean Silver matches** after quarantining 4 fixtures with missing final scores. Every non-football commercial column was dropped at the Bronze-to-Silver boundary; the Silver whitelist contains 33 football columns only.
+- **Data:** 47 source workbooks (31 European + 16 global extra), 672 sheets and 296,200 raw match rows were reconciled to **296,196 clean Silver matches** after quarantining 4 fixtures with missing final scores. Every non-football commercial column was dropped at the Bronze-to-Silver boundary; the Silver whitelist contains 33 football columns only.
 - **Entities:** 1,290 canonical clubs (from 1,324 raw strings), 1,131 canonical referee names, 1,008 partial 2026/27 rows and 468 flagged playoff rows.
 - **Ratings:** global Elo is led by **Bayern Munich (2004.6)**, followed by Sp Lisbon and Arsenal; 38 league home-advantage tracks and 38 time-decayed Dixon-Coles fits satisfy all numerical invariants (maximum scoreline-matrix sum error 4.44e-16).
-- **Leakage firewall:** all five causal checks pass; 59 pre-match features on 508,788 rows, temporal violations = 0, future-perturbation leakage = 0.0, forbidden feature hits = 0.
+- **Leakage firewall:** all five causal checks pass; 59 pre-match features on 296,196 rows, temporal violations = 0, future-perturbation leakage = 0.0, forbidden feature hits = 0.
 - **Model arena (62,130 out-of-sample matches, 2021/22-2025/26):** **ratings_logit** wins on calibrated RPS = **0.20868** (raw 0.20861); meta-stack has the lowest log-loss (1.01787) and ECE (0.00664). 13/15 pairwise Diebold-Mariano comparisons remain significant after BH FDR.
 - **Live 2026/27 twin (10,000 simulations per league):** title favourites are AUT SK Rapid (64.2%), DNK Midtjylland (91.0%), JPN FC Tokyo (84.4%), MEX Cruz Azul (83.5%), POL Lech Poznan (78.3%), ROU Univ. Craiova (94.5%), RUS Zenit (78.8%), SWZ Young Boys (49.6%).
 - **Historical back-validation:** season-end Brier skill versus the uniform base-rate forecast is positive for every objective; historical as-of cases average **0.883** skill and backtest seasons **0.795**.
-- **Home advantage:** season home-goal advantage declined by **-0.0062 goals per season** (p = 1.00e-10), with first-10-cohort mean 0.445 versus last-10 mean 0.302; random-effects meta-analysis across 40 leagues gives -0.0566 per decade (I2 = 80.3%).
-- **COVID-19:** 38-league difference-in-differences meta-analysis estimates a pooled home-goal-advantage change of **-0.133 goals per match** (95% CI [-0.173, -0.094], p = 4.30e-11), negative in 33/40 leagues.
+- **Home advantage:** season home-goal advantage declined by **-0.0062 goals per season** (p = 1.00e-10), with first-10-cohort mean 0.445 versus last-10 mean 0.302; random-effects meta-analysis across 38 leagues gives -0.0566 per decade (I2 = 80.3%).
+- **COVID-19:** 38-league difference-in-differences meta-analysis estimates a pooled home-goal-advantage change of **-0.133 goals per match** (95% CI [-0.173, -0.094], p = 4.30e-11), negative in 33/38 leagues.
 - **Rules, referees and promotion:** VAR adoption shows a significant reduction in home foul differential (-0.148, p = 9.60e-05) with no significant total-goals shift; five-substitutions DiD is estimated for 5 outcomes (fouls not estimable); British referees show small but detectable home-card bias (ICC = 0.70%); promoted clubs drop 0.702 points per game relative to their promotion season (paired t = -61.8) and 48.7% are relegated within three seasons.
 
 ## 1. Data foundation and medallion lakehouse
@@ -26,7 +26,7 @@
 - Bronze ingestion read **47 workbooks** (31 root European workbooks covering 1995/96-2025/26 and 16 global extra workbooks covering 2012-2026/27) with 672 sheets; 8 empty sheets were skipped.
 - Excel row handling: 308,955 rows read, 12,755 blank trailing rows dropped, producing 296,200 raw match rows.
 - Column governance: **30,869 non-football commercial/market columns** were discarded before Silver (30,635 European + 234 extra); Silver keeps the exact 6-check contract with zero missing final scores and zero missing results.
-- Repairs and quarantine: 19 shot-count rows repaired (shots >= shots on target), 1 half-time result recomputed, 4 fixtures quarantined for missing final scores (508,788 Silver rows remain).
+- Repairs and quarantine: 19 shot-count rows repaired (shots >= shots on target), 1 half-time result recomputed, 4 fixtures quarantined for missing final scores (296,196 Silver rows remain).
 
 | Quarantined fixture | League | Season | Date | Home | Away | Reason |
 |:---|:---|:---|:---|:---|:---|:---|
@@ -48,7 +48,7 @@
 
 Five complementary rating systems are updated causally in chronological match order: global ClubElo + Golo Poisson attack/defence dynamics, Glicko-2, Pi-Ratings, per-league time-decayed Dixon-Coles, and league home-advantage state. The Gold match table joins every pre-match prediction to its outcome.
 
-- **Global ratings:** 1290 clubs and 508,788 enriched matches; final global Elo mean 1459.3, median 1446.3, range [946.4, 2004.6].
+- **Global ratings:** 1290 clubs and 296,196 enriched matches; final global Elo mean 1459.3, median 1446.3, range [946.4, 2004.6].
 - **League HFA:** 38 league histories; latest home-goal advantage ranges from 0.214 (SC1) to 0.519 (ROU); latest home-points share spans 0.522 to 0.630.
 - **Dixon-Coles:** 38 league fits with rho in [-0.200, 0.037], gamma (home advantage) in [0.102, 0.541], minimum scoreline probability 2.83e-20, and max |scoreline matrix sum - 1| = 4.44e-16.
 - **Rating evaluation:** mean league-season RPS (and log-loss) - Elo 0.21191 (1.03635), Golo 0.21029 (1.02259), Glicko 0.21873 (1.05044), Pi 0.21689 (1.04225), Dixon-Coles 0.22500 (1.07741).
@@ -78,11 +78,11 @@ Five complementary rating systems are updated causally in chronological match or
 
 ### 3.1 Causal features and leakage firewall
 
-The feature store contains **59 pre-match features** across **508,788 matches** in six families (ratings, Golo, form, season-to-date, league priors, context) with zero missing values. Rows sharing a calendar date are batched: features for every match on date D are written before any result from date D updates state, guaranteeing strict `last_match_date < date` even when a club appears twice on one date across tiers.
+The feature store contains **59 pre-match features** across **296,196 matches** in six families (ratings, Golo, form, season-to-date, league priors, context) with zero missing values. Rows sharing a calendar date are batched: features for every match on date D are written before any result from date D updates state, guaranteeing strict `last_match_date < date` even when a club appears twice on one date across tiers.
 
 | Firewall check | Result | Evidence |
 |:---|:---|:---|
-| Temporal guard | PASS | home/away last-match dates >= current date: 0/0 of 508,788 rows |
+| Temporal guard | PASS | home/away last-match dates >= current date: 0/0 of 296,196 rows |
 | Self-row invariance | PASS | target-row max feature change = 0.0 (E0_2025-26_11697); subsequent rows change by up to 20.39 |
 | Future perturbation | PASS | 3,813 future rows perturbed; past max change = 0.0, future max change = 366.7 |
 | Forbidden feature scan | PASS | 59 features scanned; 0 hits |
@@ -249,16 +249,16 @@ Each scenario re-runs the live twin with common random numbers (the same seed an
 
 ### 6.1 Home Advantage over 31 years
 
-Sample: **294,720 regular matches**, 32 season cohorts (1995/96-2026; 2026 is a calendar-year cohort for eight calendar-format leagues, while partial 2026/27 rows are excluded), 40 leagues.
+Sample: **294,720 regular matches**, 32 season cohorts (1995/96-2026; 2026 is a calendar-year cohort for eight calendar-format leagues, while partial 2026/27 rows are excluded), 38 leagues.
 
 - Season-level OLS trend in home-goal advantage: **-0.00619 per season** (SE 0.00096, 95% CI [-0.00807, -0.00431], p = 1.00e-10).
 - Match-level league-FE regression with league-season clustered SEs: home goal difference trend **-0.00690 per season** (p = 9.36e-36); post-COVID level shift -0.00597 (p = 0.5654).
 - DerSimonian-Laird random-effects meta-analysis of the 38 league-specific decade slopes: pooled **-0.0566 goals per match per decade** (95% CI [-0.0745, -0.0388], z = -6.22, p = 5.03e-10), Q = 187.83 on 37 df, I2 = 80.3%.
-- Heterogeneity: 30/40 leagues have negative slopes and 18 remain significant at BH FDR 5%. First-10-cohort mean home-goal advantage is 0.445 versus 0.302 for the last 10 cohorts; peak 1996/97 (0.497), trough 2020 (0.201).
+- Heterogeneity: 30/38 leagues have negative slopes and 18 remain significant at BH FDR 5%. First-10-cohort mean home-goal advantage is 0.445 versus 0.302 for the last 10 cohorts; peak 1996/97 (0.497), trough 2020 (0.201).
 - *Caveats:* Observational league data; trend regressions condition on league fixed effects only and cannot separate rule, schedule, travel, crowd or tactical mechanisms. 2025/26 is the last complete season in the local data; 2026/27 partial live rows are excluded.
 
 ![Home advantage](figures/fig03_home_advantage.png)
-*Figure 3. Season home-goal advantage with fitted linear trend (left) and latest-season home-goal advantage across 40 leagues (right).*
+*Figure 3. Season home-goal advantage with fitted linear trend (left) and latest-season home-goal advantage across 38 leagues (right).*
 
 ### 6.2 COVID-19 and home advantage: 38-league meta-analysis
 
@@ -270,7 +270,7 @@ Design: exposed window 2020-06-01 to 2021-05-31 (13,389 matches) versus the 2 im
 | Home win share | 38 | -0.0345 | [-0.0461, -0.0229] | 5.40e-09 | 15.7% |
 | Home points share | 38 | -0.0331 | [-0.0434, -0.0229] | 2.79e-10 | 20.4% |
 
-- Direction: the home-goal-advantage effect is negative in **33/40 leagues**; unweighted mean -0.1401 and median -0.1395 goals per match.
+- Direction: the home-goal-advantage effect is negative in **33/38 leagues**; unweighted mean -0.1401 and median -0.1395 goals per match.
 - Sensitivity excluding the three leagues that ended early (F1, F2, N1): k = 35, pooled goals -0.1325 (95% CI [-0.1702, -0.0948], p = 5.55e-12), I2 = 0.0%.
 - Tier subgroups: top-tier leagues k = 27 pooled -0.1596 (p = 7.86e-12); lower-tier leagues k = 11 pooled -0.0815 (p = 0.0260).
 - Largest declines: N1 -0.393; F1 -0.385; IRL -0.336; CHN -0.314; G1 -0.307. Largest increase: SWZ +0.181; F2 +0.166; SC1 +0.121.
@@ -365,35 +365,45 @@ streamlit run app/dashboard.py
 - **Artifact manifests:** `artifacts/run_manifest.json` stores data/config/code fingerprints and nested phase records; `artifacts/handoff_manifest.json` inventories every headline artifact, figure and report with hashes and verification summary.
 - **Runtime environment:** Python 3.13.14 on Windows 11.
 
+## 8. Unified Global Expansion Atlas (1872–2026)
+
+Beyond the 38-league core empirical lakehouse (296,196 matches, 1993–2026), PitchAtlas integrates founding-era domestic archives back to 1888 (508,788 club matches across 40 leagues and 2,367 canonical clubs), full historical and live 2026/27 coverage for Egypt (`EGY`) and Saudi Arabia (`SAU`), 50,093 international fixtures (1872–2026, 119 rated nations), continental club honours across UEFA/CAF/AFC/CONMEBOL, and a Day-1 archive spanning 23 competitions and 1,203 editions (1891–2026).
+
+![Global Executive Atlas](figures/fig11_global_atlas_overview.png)
+*Figure 11. PitchAtlas global executive overview: 154-year match volume, continental footprint, goal-scoring evolution (1890–2026), and multi-domain simulation scale.*
+
+![MENA Football Spotlight](figures/fig12_mena_egypt_saudi_spotlight.png)
+*Figure 12. MENA spotlight: Egyptian Premier League and Saudi Pro League unified club Elo rankings and 10,000-run live 2026/27 digital twin projections.*
+
+![Ten-League Live Twins](figures/fig13_live_2026_27_ten_league_twins.png)
+*Figure 13. Live 2026/27 ten-league digital twin tracker: season completion progress and title-race competitiveness map.*
+
+![International & World Cup Atlas](figures/fig14_international_world_cup_atlas.png)
+*Figure 14. International football and FIFA World Cup atlas (1872–2026): current vs all-time peak national Elo (highlighting Egypt, Saudi Arabia, and Palestine), World Cup honours, and tournament match volume.*
+
+![UCL & Continental Dynasties](figures/fig15_ucl_continental_dynasties.png)
+*Figure 15. UEFA Champions League all-time dynasties (1955–2026), live 2026/27 League Phase standings, and CAF / AFC / CONMEBOL club honours.*
+
+![Day-1 Archive & Golden Boot](figures/fig16_day1_archive_honours_era.png)
+*Figure 16. Day-1 historical archive (1891–2026): all-time league champions, 2026/27 Golden Boot leaders, competition timelines, and verified individual honours.*
+
 ### Figure manifest
 
 | File | Title | DPI | Bytes | SHA-256 |
 | :--- | ---: | ---: | ---: | ---: |
-| fig01_data_reconciliation.png | Data reconciliation: 40 leagues, 508,788 clean matches | 300 | 442,863 | b94bc1a73091... |
-| fig02_global_ratings.png | Global club strength: top-20 Elo and Elo vs Glicko-2 | 300 | 740,356 | 06f81a4032c4... |
-| fig03_home_advantage.png | Home advantage: 31-year decline and league levels | 300 | 401,346 | 1bd74346c9c8... |
-| fig04_dixon_coles.png | Dixon-Coles club strength structure and league gamma | 300 | 397,237 | a49bb47f5799... |
-| fig05_arena_leaderboard.png | Model arena leaderboard and season RPS | 300 | 595,452 | 689394e97533... |
-| fig06_calibration_reliability.png | Reliability curves and calibration variant ECE | 300 | 442,710 | 734af0cde97d... |
-| fig07_conformal_coverage.png | Conformal coverage deviation and set size | 300 | 289,446 | d8612af8fedb... |
-| fig08_live_at_stake.png | Live 2026/27 title probabilities and At-Stake leverage | 300 | 459,701 | 7bf373003261... |
-| fig09_backvalidation_counterfactuals.png | Back-validation Brier skill and counterfactual effects | 300 | 297,873 | bdc4d13da6e6... |
-| fig10_research_synthesis.png | Research synthesis: COVID-19, referees, promotion, rules | 300 | 574,728 | 1ccf1de586cd... |
-
----
-
-## PitchAtlas Unified Global Edition (1888–2026 Live Update)
-
-> **Last Synchronized:** `2026-12-27 23:00` | **Auto-Refresh:** `scripts/daily_refresh_2026_27.py` & `POST /expansion/refresh`
-
-| Dimension | Unified Coverage | Primary Sources |
-| :--- | :--- | :--- |
-| **Domestic Club Leagues** | **40 leagues** · **508,788 matches** · **2,367 clubs** (`1888–2026`, 138 years) | `football-data.co.uk`, `engsoccerdata`, `RSSSF`, `LiveScore`, `365Scores`, `ESPN` |
-| **MENA Full Historical + Live** | **Egyptian Premier League** (`1948–2026`, 20 live clubs) & **Saudi Pro League** (`1976–2026`, 18 live clubs) | `RSSSF`, `ESPN`, `365Scores`, `LiveScore` |
-| **2026/27 Live Digital Twins** | **24 active leagues** (10,000 Monte Carlo iterations/league) | FastAPI `/simulation/live/*` + Daily Sync |
-| **UEFA Champions League** | **0 historical finals (`1955–2026`)** + Live 2026/27 League Phase (36 clubs) | `UEFA`, `Wikipedia`, `FotMob`, `ESPN` |
-| **FIFA World Cup & Nations** | **23 World Cup editions (`1930–2026`)** + **50,093 international matches (`1872–2026`, 245 nations)** | `FIFA`, `Wikipedia`, International Elo Archive |
-| **Continental Club Honours** | **CAF Champions League**, **AFC Champions League Elite**, **CONMEBOL Copa Libertadores** | `Wikipedia`, `CAF`, `AFC`, `CONMEBOL` |
-| **Verified Local Club Crests** | **850+ local PNG badges** (100% Top-50, 20/20 La Liga, 20/20 Egypt, 18/18 Saudi) | `FotMob`, `ESPN`, `365Scores`, `TheSportsDB` |
-
-- **Analytics Lab (`/lab`):** Four interactive quantitative engines — **Pythagorean xPts Justice & Luck Audit** (40 leagues), **Remaining Schedule Strength (Elo SOS)**, **10,000-Run UCL & FIFA World Cup Knockout Bracket Simulator**, and **Player Scouting Cosine-Similarity Radar**.
+| fig01_data_reconciliation.png | Unified data reconciliation: 40 leagues, 508,788 club + 50,093 international matches | 360 | 945,880 | 367736eba1b1... |
+| fig02_global_ratings.png | Global club strength: unified 40-league Elo, Glicko-2 cross-check & league depth | 360 | 1,234,526 | 4c951265d168... |
+| fig03_home_advantage.png | Home advantage: 31-year structural decline and all 40 unified leagues ranked | 360 | 1,096,731 | b296063bf252... |
+| fig04_dixon_coles.png | Dixon-Coles club attack/defence structure and league low-score correlation | 360 | 954,092 | fefc2e7ae4ff... |
+| fig05_arena_leaderboard.png | Model arena: 6-model walk-forward leaderboard, trajectories & scorecard | 360 | 1,169,751 | 7995f85a3cf3... |
+| fig06_calibration_reliability.png | Calibration reliability curves and post-hoc ECE reduction | 360 | 884,425 | 812f7049eeb7... |
+| fig07_conformal_coverage.png | Conformal prediction coverage guarantees and set-size efficiency | 360 | 777,136 | 93c21a934620... |
+| fig08_live_at_stake.png | Live 2026/27 title probabilities (all 10 leagues incl. EGY & SAU) and At-Stake leverage | 360 | 979,300 | 3b7239648c0c... |
+| fig09_backvalidation_counterfactuals.png | Historical back-validation Brier skill and counterfactual stress tests | 360 | 658,496 | 14a98fba8bc6... |
+| fig10_research_synthesis.png | Causal sports-science synthesis: COVID-19, referees, promotion & rule reforms | 360 | 905,720 | e0ed046c3081... |
+| fig11_global_atlas_overview.png | Global Executive Atlas: 154-year footprint, goal-scoring history & platform scale | 360 | 1,152,496 | 78907e1f0d19... |
+| fig12_mena_egypt_saudi_spotlight.png | MENA Football Spotlight: Egyptian Premier League & Saudi Pro League deep-dive | 360 | 870,101 | b4a6db314ab2... |
+| fig13_live_2026_27_ten_league_twins.png | 2026/27 Ten-League Live Digital Twin progress and title-race competitiveness map | 360 | 789,813 | 9069a846cda3... |
+| fig14_international_world_cup_atlas.png | International football & FIFA World Cup Atlas (1872-2026, 119 rated nations) | 360 | 1,008,450 | c9338fecb6ad... |
+| fig15_ucl_continental_dynasties.png | UEFA Champions League (1955-2026) and CAF/AFC/CONMEBOL continental dynasties | 360 | 881,105 | 82bb84d65b04... |
+| fig16_day1_archive_honours_era.png | Day-1 historical archive (1891-2026), individual honours & 2026/27 Golden Boot races | 360 | 1,128,883 | 90e8ca89bc98... |

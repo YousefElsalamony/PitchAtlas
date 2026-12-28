@@ -1,89 +1,137 @@
 {
-  "generated_at": "2026-12-25T03:52:39Z",
-  "n_figures": 10,
-  "dpi": 300,
-  "figures_dir": "reports/figures",
+  "generated_at": "2026-12-28T02:19:15Z",
+  "dpi": 360,
+  "n_figures": 16,
   "figures": [
     {
       "file": "fig01_data_reconciliation.png",
-      "path": "reports/figures/fig01_data_reconciliation.png",
-      "title": "Data reconciliation: 38 leagues, 296,196 clean matches",
-      "dpi": 300,
-      "bytes": 442863,
-      "sha256": "b94bc1a73091887c227991fde970ef5bb6ccf3266128f63063d5fdb7f9071f5b"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig01_data_reconciliation.png",
+      "title": "Unified data reconciliation: 40 leagues, 508,788 club + 50,093 international matches",
+      "dpi": 360,
+      "bytes": 945880,
+      "sha256": "367736eba1b193ef36cdd540e7e6e53ffcbfbec706e59d122209ea8fd1e5c5f0"
     },
     {
       "file": "fig02_global_ratings.png",
-      "path": "reports/figures/fig02_global_ratings.png",
-      "title": "Global club strength: top-20 Elo and Elo vs Glicko-2",
-      "dpi": 300,
-      "bytes": 740356,
-      "sha256": "06f81a4032c4139fa32fb414c3b7a218d1b021cf95b9aa6b4e267a4e8bd69c4b"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig02_global_ratings.png",
+      "title": "Global club strength: unified 40-league Elo, Glicko-2 cross-check & league depth",
+      "dpi": 360,
+      "bytes": 1234526,
+      "sha256": "4c951265d168bf29ff5bf66813e053067270ed2fff5a18334a8b5ced3da89481"
     },
     {
       "file": "fig03_home_advantage.png",
-      "path": "reports/figures/fig03_home_advantage.png",
-      "title": "Home advantage: 31-year decline and league levels",
-      "dpi": 300,
-      "bytes": 401346,
-      "sha256": "1bd74346c9c8796faed561a2782c2085c7e68109cbb7b0ec04e3ed47caeac09f"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig03_home_advantage.png",
+      "title": "Home advantage: 31-year structural decline and all 40 unified leagues ranked",
+      "dpi": 360,
+      "bytes": 1096731,
+      "sha256": "b296063bf2522baf8298c7fa05d66bafb15249f71f81cecb986c781f7957f58b"
     },
     {
       "file": "fig04_dixon_coles.png",
-      "path": "reports/figures/fig04_dixon_coles.png",
-      "title": "Dixon-Coles club strength structure and league gamma",
-      "dpi": 300,
-      "bytes": 397237,
-      "sha256": "a49bb47f57998994e9485870f375674754726979cd54a41ea4e26bb0be1843e7"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig04_dixon_coles.png",
+      "title": "Dixon-Coles club attack/defence structure and league low-score correlation",
+      "dpi": 360,
+      "bytes": 954092,
+      "sha256": "fefc2e7ae4ff5282eea2bb5120b83f38ccab3e3e5891f6580bad2a9e6ac48f94"
     },
     {
       "file": "fig05_arena_leaderboard.png",
-      "path": "reports/figures/fig05_arena_leaderboard.png",
-      "title": "Model arena leaderboard and season RPS",
-      "dpi": 300,
-      "bytes": 595452,
-      "sha256": "689394e97533cb7c2a043312be3bd4dd53943f71e8d107d3cc4d6019bb439659"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig05_arena_leaderboard.png",
+      "title": "Model arena: 6-model walk-forward leaderboard, trajectories & scorecard",
+      "dpi": 360,
+      "bytes": 1169751,
+      "sha256": "7995f85a3cf38deaaf4a5562fb95786441fc5803ff8b1adc16226a23ba6b1af7"
     },
     {
       "file": "fig06_calibration_reliability.png",
-      "path": "reports/figures/fig06_calibration_reliability.png",
-      "title": "Reliability curves and calibration variant ECE",
-      "dpi": 300,
-      "bytes": 442710,
-      "sha256": "734af0cde97d27dc12495b21a02a584c08b499bdfd06011ff448243707860ccf"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig06_calibration_reliability.png",
+      "title": "Calibration reliability curves and post-hoc ECE reduction",
+      "dpi": 360,
+      "bytes": 884425,
+      "sha256": "812f7049eeb70089aa11e8e8c9162c93e2673aa5e92a231acafd73ba294656cf"
     },
     {
       "file": "fig07_conformal_coverage.png",
-      "path": "reports/figures/fig07_conformal_coverage.png",
-      "title": "Conformal coverage deviation and set size",
-      "dpi": 300,
-      "bytes": 289446,
-      "sha256": "d8612af8fedb7d79e7c2f6048d096539954d159fdfaab8446fac766d17ee2728"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig07_conformal_coverage.png",
+      "title": "Conformal prediction coverage guarantees and set-size efficiency",
+      "dpi": 360,
+      "bytes": 777136,
+      "sha256": "93c21a9346202c6bf9a1e58a31d03335af58b7a51bdfafeab5aa922c327d5976"
     },
     {
       "file": "fig08_live_at_stake.png",
-      "path": "reports/figures/fig08_live_at_stake.png",
-      "title": "Live 2026/27 title probabilities and At-Stake leverage",
-      "dpi": 300,
-      "bytes": 459701,
-      "sha256": "7bf3730032614609329d816d4bdb06998584dd21fe3e9a59d9ea1c9d72e8b21c"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig08_live_at_stake.png",
+      "title": "Live 2026/27 title probabilities (all 10 leagues incl. EGY & SAU) and At-Stake leverage",
+      "dpi": 360,
+      "bytes": 979300,
+      "sha256": "3b7239648c0cc7c018044516ef6ef55845ecd58c9f4b3670b08765a1cf548134"
     },
     {
       "file": "fig09_backvalidation_counterfactuals.png",
-      "path": "reports/figures/fig09_backvalidation_counterfactuals.png",
-      "title": "Back-validation Brier skill and counterfactual effects",
-      "dpi": 300,
-      "bytes": 297873,
-      "sha256": "bdc4d13da6e68413413775127dabddb23513162bf0a0357f0f08266e31089b81"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig09_backvalidation_counterfactuals.png",
+      "title": "Historical back-validation Brier skill and counterfactual stress tests",
+      "dpi": 360,
+      "bytes": 658496,
+      "sha256": "14a98fba8bc66d81995bb3a17abd5707f4e2aefc8eab18f82d519b7d25e086d7"
     },
     {
       "file": "fig10_research_synthesis.png",
-      "path": "reports/figures/fig10_research_synthesis.png",
-      "title": "Research synthesis: COVID-19, referees, promotion, rules",
-      "dpi": 300,
-      "bytes": 574728,
-      "sha256": "1ccf1de586cd8a838232ef88afb99c845400107ce116bc4437f8f98132504f52"
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig10_research_synthesis.png",
+      "title": "Causal sports-science synthesis: COVID-19, referees, promotion & rule reforms",
+      "dpi": 360,
+      "bytes": 905720,
+      "sha256": "e0ed046c3081e1bbda9dc4c8ca030a7df777fdcab98d1688d2d14a4335e455f1"
+    },
+    {
+      "file": "fig11_global_atlas_overview.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig11_global_atlas_overview.png",
+      "title": "Global Executive Atlas: 154-year footprint, goal-scoring history & platform scale",
+      "dpi": 360,
+      "bytes": 1152496,
+      "sha256": "78907e1f0d19d490969b6164ced34e4828492d908524d67b8bcff62d16aa6529"
+    },
+    {
+      "file": "fig12_mena_egypt_saudi_spotlight.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig12_mena_egypt_saudi_spotlight.png",
+      "title": "MENA Football Spotlight: Egyptian Premier League & Saudi Pro League deep-dive",
+      "dpi": 360,
+      "bytes": 870101,
+      "sha256": "b4a6db314ab28048316f44a995a06960fcfcf28af33279ecf7717bb9ad39d91a"
+    },
+    {
+      "file": "fig13_live_2026_27_ten_league_twins.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig13_live_2026_27_ten_league_twins.png",
+      "title": "2026/27 Ten-League Live Digital Twin progress and title-race competitiveness map",
+      "dpi": 360,
+      "bytes": 789813,
+      "sha256": "9069a846cda370b9a628326feb947f867d10860b815f75fa7d5a858eb0cd8002"
+    },
+    {
+      "file": "fig14_international_world_cup_atlas.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig14_international_world_cup_atlas.png",
+      "title": "International football & FIFA World Cup Atlas (1872-2026, 119 rated nations)",
+      "dpi": 360,
+      "bytes": 1008450,
+      "sha256": "c9338fecb6ad53fe060683fb89b2d90df58d004094c032886becde65eebc1c94"
+    },
+    {
+      "file": "fig15_ucl_continental_dynasties.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig15_ucl_continental_dynasties.png",
+      "title": "UEFA Champions League (1955-2026) and CAF/AFC/CONMEBOL continental dynasties",
+      "dpi": 360,
+      "bytes": 881105,
+      "sha256": "82bb84d65b046ee79c0edfe874983b644a95a4f9a4dcfd263d7888c5c5d86337"
+    },
+    {
+      "file": "fig16_day1_archive_honours_era.png",
+      "path": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures\\fig16_day1_archive_honours_era.png",
+      "title": "Day-1 historical archive (1891-2026), individual honours & 2026/27 Golden Boot races",
+      "dpi": 360,
+      "bytes": 1128883,
+      "sha256": "90e8ca89bc9824a65a2a619534bb5390dd2ea10a4b4e464c7b23afe5507b78fe"
     }
   ],
-  "runtime_seconds": 14.8
+  "runtime_seconds": 42.55,
+  "figures_dir": "D:\\Zewail City\\Year 2\\Semester 1\\PitchAtlas\\reports\\figures"
 }

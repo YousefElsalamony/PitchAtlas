@@ -21,6 +21,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, ConfigDict, Field
 
+from app.expansion_bridge import attach_expansion_bridge
 from pitchatlas.config import get_config
 from pitchatlas.ingest.contracts import mask_forbidden_terms
 from pitchatlas.utils import clean_json, load_json, sha256_file
@@ -67,7 +68,7 @@ TAGS_METADATA = [
     {"name": "Explainability", "description": "Global Shapley feature attributions for the ensemble."},
     {"name": "Season Twin & Simulation", "description": "Live 2026/27 Monte Carlo season twins, at-stake leverage, back-validation and counterfactuals."},
     {"name": "Causal Research", "description": "Five causal sports-science studies with confidence intervals and caveats."},
-    {"name": "Reports & Figures", "description": "Generated research report and 300-DPI figure artifacts."},
+    {"name": "Reports & Figures", "description": "Generated research report and 360-DPI figure artifacts."},
     {"name": "Historical Archive", "description": "Day-1 competition history, season editions, standings, top scorers, and major awards (1891-2026)."},
     {"name": "Leagues", "description": "Unified 40-league dossiers and metadata."},
     {"name": "International", "description": "Global international football atlas (1872-2026), FIFA World Cup archive, and world encyclopedia."},
@@ -1030,7 +1031,7 @@ def report() -> dict[str, Any]:
     }
 
 
-@app.get("/report/figures", response_model=FiguresManifestResponse, tags=["Reports & Figures"], summary="300-DPI figure manifest with download URLs")
+@app.get("/report/figures", response_model=FiguresManifestResponse, tags=["Reports & Figures"], summary="360-DPI figure manifest with download URLs")
 def report_figures() -> dict[str, Any]:
     cfg = _cfg()
     path = cfg.root / cfg.paths.reports_dir / "figures_manifest.json"
@@ -1059,5 +1060,5 @@ def report_figure_file(filename: str) -> Any:
     return FileResponse(str(p), media_type="image/png", filename=safe)
 
 # --- PitchAtlas Global Expansion Bridge (EGY + SAU + Nations + Cups) ---
-from app.expansion_bridge import attach_expansion_bridge
+
 attach_expansion_bridge(app)

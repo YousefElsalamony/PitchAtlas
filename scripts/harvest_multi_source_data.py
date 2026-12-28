@@ -179,7 +179,7 @@ def dl_fd(job):
 fd_2627_count = 0
 fd_total_rows = 0
 with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
-    for code, seas, df in ex.map(dl_fd, fd_jobs):
+    for _code, seas, df in ex.map(dl_fd, fd_jobs):
         if df is not None and len(df) > 0:
             fd_total_rows += len(df)
             if seas == "2627":
@@ -269,9 +269,9 @@ for code, slugs in LIVESCORE_MAP.items():
                     mena_upcoming_rows.append(rec)
     ls_summary[code] = (used_slug, played_c, up_c)
     if code in ("EGY", "SAU"):
-        l = f"  [OK] LiveScore {code} ({used_slug}): {played_c} played + {up_c} upcoming 2026/27 fixtures"
-        print(l)
-        report_lines.append(l)
+        msg = f"  [OK] LiveScore {code} ({used_slug}): {played_c} played + {up_c} upcoming 2026/27 fixtures"
+        print(msg)
+        report_lines.append(msg)
 
 if ls_all_fixtures:
     pd.DataFrame(ls_all_fixtures).to_parquet(RAW_LIVE / "livescore_2026_27_fixtures.parquet", index=False)
@@ -343,9 +343,9 @@ for code, cid in [("EGY", egy_id), ("SAU", sau_id), ("E0", 7), ("SP1", 11), ("D1
                         "ftag": None,
                         "status": str(g.get("statusText") or "NS"),
                     })
-            l = f"  [OK] 365Scores {code} (id={cid}) {endpoint_tag}: {len(games)} games (played={p_cnt}, upcoming={u_cnt})"
-            print(l)
-            report_lines.append(l)
+            msg = f"  [OK] 365Scores {code} (id={cid}) {endpoint_tag}: {len(games)} games (played={p_cnt}, upcoming={u_cnt})"
+            print(msg)
+            report_lines.append(msg)
 
 # 3C. ESPN Soccer API for Egypt (egy.1) & Saudi (ksa.1) — multi-season sweep (2019 -> 2026/27)!
 print("  [..] Sweeping ESPN Soccer API for Egypt (egy.1) & Saudi Pro League (ksa.1) multi-season...")
@@ -364,9 +364,9 @@ for code, espn_slug in [("EGY", "egy.1"), ("SAU", "ksa.1")]:
         ("20230701", "20231031"), ("20231101", "20240228"), ("20240301", "20240630"),
         ("20220701", "20221031"), ("20221101", "20230228"), ("20230301", "20230630"),
     ]
-    def pull_espn_win(win):
+    def pull_espn_win(win, slug=espn_slug):
         d1, d2 = win
-        return fetch_json(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={d1}-{d2}&limit=500", timeout=10)
+        return fetch_json(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={d1}-{d2}&limit=500", timeout=10)
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         for res in ex.map(pull_espn_win, date_windows):
             if not isinstance(res, dict):
@@ -410,9 +410,9 @@ for code, espn_slug in [("EGY", "egy.1"), ("SAU", "ksa.1")]:
                         "ftag": None,
                         "status": "NS",
                     })
-    l = f"  [OK] ESPN {code} ({espn_slug}, 2022->2027): {espn_played:,} played + {espn_up:,} upcoming fixtures"
-    print(l)
-    report_lines.append(l)
+    msg = f"  [OK] ESPN {code} ({espn_slug}, 2022->2027): {espn_played:,} played + {espn_up:,} upcoming fixtures"
+    print(msg)
+    report_lines.append(msg)
 
 # 3D. Footiqo snapshots for E0, Egypt, Saudi
 for tag, url in [
@@ -440,9 +440,9 @@ if mena_played_rows:
     for lc in ("EGY", "SAU"):
         sub = mdf[mdf["league_code"] == lc]
         if len(sub) > 0:
-            l = f"  [OK] UNIFIED {lc} PLAYED: {len(sub):,} unique matches ({sub['date'].min():%Y-%m-%d} -> {sub['date'].max():%Y-%m-%d})"
-            print(l)
-            report_lines.append(l)
+            msg = f"  [OK] UNIFIED {lc} PLAYED: {len(sub):,} unique matches ({sub['date'].min():%Y-%m-%d} -> {sub['date'].max():%Y-%m-%d})"
+            print(msg)
+            report_lines.append(msg)
 
 if mena_upcoming_rows:
     udf = pd.DataFrame(mena_upcoming_rows)

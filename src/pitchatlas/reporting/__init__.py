@@ -1,4 +1,4 @@
-"""PitchAtlas publication figure suite (10 figures, 300 DPI, artifact-driven)."""
+"""PitchAtlas publication figure suite (16 figures, 360 DPI, artifact-driven)."""
 
 from __future__ import annotations
 

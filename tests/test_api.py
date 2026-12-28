@@ -588,8 +588,8 @@ def test_report_and_figure_endpoints(api_client, cfg):
     assert figs.status_code == 200
     manifest = figs.json()
     disk_manifest = json.loads((cfg.root / "reports" / "figures_manifest.json").read_text(encoding="utf-8"))
-    assert manifest["n_figures"] == len(manifest["figures"]) == 10
-    assert manifest["dpi"] == disk_manifest["dpi"] == 300
+    assert manifest["n_figures"] == len(manifest["figures"]) == 16
+    assert manifest["dpi"] == disk_manifest["dpi"] == 360
     assert manifest["figures_dir"] == disk_manifest["figures_dir"]
     for got, expected in zip(manifest["figures"], disk_manifest["figures"]):
         assert got["file"] == expected["file"]
@@ -597,9 +597,9 @@ def test_report_and_figure_endpoints(api_client, cfg):
         assert got["exists"] is True
         assert got["sha256"] == expected["sha256"]
         assert got["bytes"] == expected["bytes"]
-        assert got["dpi"] == 300
+        assert got["dpi"] == 360
     urls = [f["url"] for f in manifest["figures"]]
-    assert len(set(urls)) == 10
+    assert len(set(urls)) == 16
     for url in urls[:3]:
         img = api_client.get(url)
         assert img.status_code == 200
