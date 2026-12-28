@@ -742,10 +742,10 @@
   },
   "runtime_seconds": 22.2,
   "sources": {
-    "home_advantage_summary.json": "20e0f10e2b0423222a9bd094fc3deb04107e839b7fdfe3b452c00b25f58f0aa0",
-    "covid_summary.json": "92f35bc8fd13812a9fcc334779b0924fd681b74236a7b08c951e2560a534704a",
-    "rules_summary.json": "b53170ebaa2bc97249e362353cebca1a179a6b7024c03c84417cc2ca0193a273",
-    "referee_lab_summary.json": "3aee1c0b48545d5c7551dbd50bb14bd57602644eabf4401520fc933c656aedb8",
-    "promotion_summary.json": "ea48d8b3b469ebf8b5d7bb84c19ab89189301a47040cb796fccc3539ea17a275"
+    "home_advantage_summary.json": "1644d7da0ba4d4a5f1aceef1d93eac0e1c36124c51a1895a2714eb8fe7a2beff",
+    "covid_summary.json": "8f3405893822faf42511e6369c1efc815a8394fdd2ae405604176341149bdca2",
+    "rules_summary.json": "615dda306d3e0fe2790c3e8b928dcf2e4f6d23f395c705c6d5064f7f686bfbcb",
+    "referee_lab_summary.json": "6e5b1d6c68d3721548004e24f61db1bbf04c6a7115230e33503279b981d9f177",
+    "promotion_summary.json": "ce2a78a8ca22554301ebd4608f8a99285c32f5537aa256637c4e33a6a8f9f9f5"
   }
 }

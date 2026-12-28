@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:23:54Z",
+  "generated_at": "2026-12-28T02:54:43Z",
   "project": {
     "name": "PitchAtlas",
     "version": "1.0.0"
@@ -10,8 +10,8 @@
     "config_hash": "82a89e69def8e9b791082f18f7ca3f23cd48e2b0a53c64e70df5e083c8c7611d",
     "n_data_files": 47,
     "computed_at": "2026-12-25T03:05:07Z",
-    "code_hash": "c227deb439c4bc82ba30f9e6aa6d14f338156a36bacc1a1b1f0d59a85b2b725a",
-    "code_hash_computed_at": "2026-12-28T02:23:33Z"
+    "code_hash": "c8abf7ab1169bcbdd15f66a7630f4242351a24d9f46f3a136f4e797a164f82db",
+    "code_hash_computed_at": "2026-12-28T02:54:21Z"
   },
   "phases": {
     "ingest": {
@@ -126,15 +126,15 @@
       "path": "artifacts/audit/forensic_remediation_report.json",
       "artifact": "audit/forensic_remediation_report.json",
       "kind": "json",
-      "bytes": 5076,
-      "sha256": "23c5f2ad5b14b3c0056f09509796d11816526cfc880b07a7de50029fdd85e858"
+      "bytes": 4854,
+      "sha256": "fd19925fcf9c5165a768ce40aedddd32c41e01670f84cb0a58c5303afa33173d"
     },
     "audit/quarantined_matches.json": {
       "path": "artifacts/audit/quarantined_matches.json",
       "artifact": "audit/quarantined_matches.json",
       "kind": "json",
-      "bytes": 1239,
-      "sha256": "bdaa04532168dc9e76ab4c06799007cd9a509f6f7690af97faca85f2910ac836"
+      "bytes": 1190,
+      "sha256": "31c868cbb26885a5fc949e976f8b94191c2eacb05aebe89aa47e0ed90b768723"
     },
     "audit/quarantined_matches.parquet": {
       "path": "artifacts/audit/quarantined_matches.parquet",
@@ -149,8 +149,8 @@
       "path": "artifacts/bronze/ingest_audit.json",
       "artifact": "bronze/ingest_audit.json",
       "kind": "json",
-      "bytes": 15341,
-      "sha256": "553b17fd70deafcc768858351f221eb8fd8ad4e801da90009512478f6f4551a4"
+      "bytes": 14845,
+      "sha256": "a3aa0747556d777cfaedefba219c880d26c0cf5cb1e43bfb1a232c583192764f"
     },
     "bronze/ingest_audit.parquet": {
       "path": "artifacts/bronze/ingest_audit.parquet",
@@ -165,8 +165,8 @@
       "path": "artifacts/features/feature_manifest.json",
       "artifact": "features/feature_manifest.json",
       "kind": "json",
-      "bytes": 3967,
-      "sha256": "f215585d9bfb6d6503a19041196b3484969eaccc1bf0035af8e0a2ba3fac0422"
+      "bytes": 3805,
+      "sha256": "8f3ee257b3084cb7204a3d8d65d577f8215dcb4f3c107e38f45bc40bbf7f521d"
     },
     "features/features.parquet": {
       "path": "artifacts/features/features.parquet",
@@ -181,8 +181,8 @@
       "path": "artifacts/features/leakage_guard_report.json",
       "artifact": "features/leakage_guard_report.json",
       "kind": "json",
-      "bytes": 2801,
-      "sha256": "6a89ff9e2b871ccb9081c34529f060136a71db2a554c5b56d92c6cc6f0f72938"
+      "bytes": 2687,
+      "sha256": "2e213e9853106717ebcb200e96c6eba250f19414b1e5f65019cc42fc361fc743"
     },
     "features/targets.parquet": {
       "path": "artifacts/features/targets.parquet",
@@ -206,8 +206,8 @@
       "path": "artifacts/gold/dc_matrices/leagues.json",
       "artifact": "gold/dc_matrices/leagues.json",
       "kind": "json",
-      "bytes": 813293,
-      "sha256": "651d3b86cff3764e8f584daf4a654c00771b414fcac4e251efe70491e36e81b8"
+      "bytes": 786958,
+      "sha256": "671ad91ea45c0580d739d61413e44dce3736fafa6b673e62b11de669b3a1880f"
     },
     "gold/expansion/all_40_leagues_unified_history.parquet": {
       "path": "artifacts/gold/expansion/all_40_leagues_unified_history.parquet",
@@ -236,8 +236,8 @@
       "path": "artifacts/gold/expansion/expansion_payloads.json",
       "artifact": "gold/expansion/expansion_payloads.json",
       "kind": "json",
-      "bytes": 157487,
-      "sha256": "57dce7f24dfe955396d8c7ddfeec63cee4775e5ce67b854e4137d3d564892c14"
+      "bytes": 152039,
+      "sha256": "c2b09272d873d0fc15c350bf246fce8c627ac89841e6fc6e1ff7562061e43602"
     },
     "gold/expansion/mena_club_ratings.parquet": {
       "path": "artifacts/gold/expansion/mena_club_ratings.parquet",
@@ -304,8 +304,8 @@
       "path": "artifacts/gold/history/history_summary.json",
       "artifact": "gold/history/history_summary.json",
       "kind": "json",
-      "bytes": 338,
-      "sha256": "aa985a2be880ab2d0c56e659acd2a9b15769ada67bda96ee4aef7a65812e13dc"
+      "bytes": 326,
+      "sha256": "5442405b0ae50cc3429909e994ceb0d59f81af2ebc4bf545a2b71d35555426a1"
     },
     "gold/history/player_season_roster.parquet": {
       "path": "artifacts/gold/history/player_season_roster.parquet",
@@ -431,8 +431,8 @@
       "path": "artifacts/gold/ratings_summary.json",
       "artifact": "gold/ratings_summary.json",
       "kind": "json",
-      "bytes": 12845,
-      "sha256": "d9f2bf859cdd7a3edb183b8b25b427c619c014307cd47299ccfe671f12acf4c0"
+      "bytes": 12409,
+      "sha256": "c54d5b2d14f8d28d67137346b528272337cfc0179146af13fb7b0a8da2c0fb98"
     },
     "gold/team_ratings_latest.parquet": {
       "path": "artifacts/gold/team_ratings_latest.parquet",
@@ -492,22 +492,22 @@
       "path": "artifacts/models/arena_summary.json",
       "artifact": "models/arena_summary.json",
       "kind": "json",
-      "bytes": 5960,
-      "sha256": "b4324e053bb9bdc97879812ffddb35c40d4e022cd057fb488461cd4b28314a13"
+      "bytes": 5773,
+      "sha256": "bfbff8d081724250730421dafd7764d4ee34ae802e6e86ffa0b0f0cd57e85e86"
     },
     "models/calibration_params.json": {
       "path": "artifacts/models/calibration_params.json",
       "artifact": "models/calibration_params.json",
       "kind": "json",
-      "bytes": 27518,
-      "sha256": "4aefb0377c6e8508629240a62502389abeb147570c2927569c954a58889b3c91"
+      "bytes": 26430,
+      "sha256": "1808e6e08ded8316a873b872623b6ee504368d5bcc2673f2b2f8562e685e48fd"
     },
     "models/calibration_report.json": {
       "path": "artifacts/models/calibration_report.json",
       "artifact": "models/calibration_report.json",
       "kind": "json",
-      "bytes": 38283,
-      "sha256": "f60f1c02174f1621a6836590837b1e1ff91a3932cca368560c24b076734ebf4c"
+      "bytes": 36936,
+      "sha256": "450fac6e93340421de1193dd410408ea9cc5f7aff86e5daddad96656da125a79"
     },
     "models/calibration_variants.parquet": {
       "path": "artifacts/models/calibration_variants.parquet",
@@ -522,8 +522,8 @@
       "path": "artifacts/models/conformal_report.json",
       "artifact": "models/conformal_report.json",
       "kind": "json",
-      "bytes": 8859,
-      "sha256": "ec4f466aaad4b3adf55d60bcc99c9d1ce1e955b15780975fec94c632cd7e1f64"
+      "bytes": 8560,
+      "sha256": "786b9f3008b8a1cd4cf30a50f44dee2ab91f8260993e3f5aea9e7fea7d6cc3b7"
     },
     "models/conformal_sets.parquet": {
       "path": "artifacts/models/conformal_sets.parquet",
@@ -556,15 +556,15 @@
       "path": "artifacts/models/gbdt_final.txt",
       "artifact": "models/gbdt_final.txt",
       "kind": "txt",
-      "bytes": 3729716,
-      "sha256": "746992983bd93b4fd61582f675bfe9b33b49c8fba74745bbf708e04aa795f12c"
+      "bytes": 3709566,
+      "sha256": "81f4a590fd3e77bb2112f80d78a15c5e9516db15041dcb21c4616462e0d13682"
     },
     "models/gbdt_final_meta.json": {
       "path": "artifacts/models/gbdt_final_meta.json",
       "artifact": "models/gbdt_final_meta.json",
       "kind": "json",
-      "bytes": 1542,
-      "sha256": "a45be1349d6185a7d44e5d2efc60a7512a70d07a6af2d3df746827e7a2e6479a"
+      "bytes": 1477,
+      "sha256": "52c61f44fffb98c035e8b9c3acb0e5271598c27e33dcc1b5318ec83e6820c5bf"
     },
     "models/goal_metrics.parquet": {
       "path": "artifacts/models/goal_metrics.parquet",
@@ -597,8 +597,8 @@
       "path": "artifacts/models/shap_report.json",
       "artifact": "models/shap_report.json",
       "kind": "json",
-      "bytes": 5412,
-      "sha256": "a5d19c47397a97bb7d309ace35af73702042b63806798a03f377b31767b9d86b"
+      "bytes": 5242,
+      "sha256": "8e709fd05a4fb9d895fe4628e3a19939d0585d9ecd2aab9028c7c71295e752df"
     },
     "models/shap_sample.parquet": {
       "path": "artifacts/models/shap_sample.parquet",
@@ -629,8 +629,8 @@
       "path": "artifacts/research/covid_summary.json",
       "artifact": "research/covid_summary.json",
       "kind": "json",
-      "bytes": 11544,
-      "sha256": "92f35bc8fd13812a9fcc334779b0924fd681b74236a7b08c951e2560a534704a"
+      "bytes": 11138,
+      "sha256": "8f3405893822faf42511e6369c1efc815a8394fdd2ae405604176341149bdca2"
     },
     "research/five_subs_did.parquet": {
       "path": "artifacts/research/five_subs_did.parquet",
@@ -672,8 +672,8 @@
       "path": "artifacts/research/home_advantage_summary.json",
       "artifact": "research/home_advantage_summary.json",
       "kind": "json",
-      "bytes": 9768,
-      "sha256": "20e0f10e2b0423222a9bd094fc3deb04107e839b7fdfe3b452c00b25f58f0aa0"
+      "bytes": 9448,
+      "sha256": "1644d7da0ba4d4a5f1aceef1d93eac0e1c36124c51a1895a2714eb8fe7a2beff"
     },
     "research/home_advantage_trends.parquet": {
       "path": "artifacts/research/home_advantage_trends.parquet",
@@ -733,8 +733,8 @@
       "path": "artifacts/research/promotion_summary.json",
       "artifact": "research/promotion_summary.json",
       "kind": "json",
-      "bytes": 8876,
-      "sha256": "ea48d8b3b469ebf8b5d7bb84c19ab89189301a47040cb796fccc3539ea17a275"
+      "bytes": 8594,
+      "sha256": "ce2a78a8ca22554301ebd4608f8a99285c32f5537aa256637c4e33a6a8f9f9f5"
     },
     "research/referee_lab_referees.parquet": {
       "path": "artifacts/research/referee_lab_referees.parquet",
@@ -749,22 +749,22 @@
       "path": "artifacts/research/referee_lab_summary.json",
       "artifact": "research/referee_lab_summary.json",
       "kind": "json",
-      "bytes": 8558,
-      "sha256": "3aee1c0b48545d5c7551dbd50bb14bd57602644eabf4401520fc933c656aedb8"
+      "bytes": 8297,
+      "sha256": "6e5b1d6c68d3721548004e24f61db1bbf04c6a7115230e33503279b981d9f177"
     },
     "research/research_summary.json": {
       "path": "artifacts/research/research_summary.json",
       "artifact": "research/research_summary.json",
       "kind": "json",
-      "bytes": 23842,
-      "sha256": "6521fbc1401eac54a46d4a4592bab498be56d3eeec2a2031b0c3b56b21e14e9f"
+      "bytes": 23092,
+      "sha256": "4230a33e9c50076e856bb740a7aaef920a15e8fe6ede1bdd7f89d6a519acb20a"
     },
     "research/rules_summary.json": {
       "path": "artifacts/research/rules_summary.json",
       "artifact": "research/rules_summary.json",
       "kind": "json",
-      "bytes": 7070,
-      "sha256": "b53170ebaa2bc97249e362353cebca1a179a6b7024c03c84417cc2ca0193a273"
+      "bytes": 6852,
+      "sha256": "615dda306d3e0fe2790c3e8b928dcf2e4f6d23f395c705c6d5064f7f686bfbcb"
     },
     "research/var_adoption_did.parquet": {
       "path": "artifacts/research/var_adoption_did.parquet",
@@ -788,8 +788,8 @@
       "path": "artifacts/silver/data_quality_report.json",
       "artifact": "silver/data_quality_report.json",
       "kind": "json",
-      "bytes": 5076,
-      "sha256": "23c5f2ad5b14b3c0056f09509796d11816526cfc880b07a7de50029fdd85e858"
+      "bytes": 4854,
+      "sha256": "fd19925fcf9c5165a768ce40aedddd32c41e01670f84cb0a58c5303afa33173d"
     },
     "silver/matches/league_code=ARG/part-000.parquet": {
       "path": "artifacts/silver/matches/league_code=ARG/part-000.parquet",
@@ -1218,8 +1218,8 @@
       "path": "artifacts/simulation/counterfactual_summary.json",
       "artifact": "simulation/counterfactual_summary.json",
       "kind": "json",
-      "bytes": 11147,
-      "sha256": "c628f583e22258305e3149aedc55380e458fc3f5bb7b592bfc0313ddf5a174c6"
+      "bytes": 10832,
+      "sha256": "04a857466d4fe328474ce60be38c90aa18e6b8619f1e26b79408f0d3a9f62421"
     },
     "simulation/historical_at_stake.parquet": {
       "path": "artifacts/simulation/historical_at_stake.parquet",
@@ -1252,8 +1252,8 @@
       "path": "artifacts/simulation/historical_summary.json",
       "artifact": "simulation/historical_summary.json",
       "kind": "json",
-      "bytes": 8332,
-      "sha256": "3b7d788143468e2c15a327e360caa01e8664cf10479175a68d2fb81742cabc59"
+      "bytes": 8007,
+      "sha256": "6bf82fb6994c9ce4998c6f4d9b622c7a829d0bd19bf13cf47ce98576c678830a"
     },
     "simulation/live_at_stake.parquet": {
       "path": "artifacts/simulation/live_at_stake.parquet",
@@ -1304,15 +1304,15 @@
       "path": "artifacts/simulation/live_summary.json",
       "artifact": "simulation/live_summary.json",
       "kind": "json",
-      "bytes": 5768,
-      "sha256": "8189f11a449747cb36679851d39f0cdedb0dd287250dfffd51b2ea766f3d0115"
+      "bytes": 5574,
+      "sha256": "2275bfb38e50d9cf63e49eb332a8b5b0f441b9091b6e0edbf5ca7f3d0698ff00"
     },
     "simulation/simulation_summary.json": {
       "path": "artifacts/simulation/simulation_summary.json",
       "artifact": "simulation/simulation_summary.json",
       "kind": "json",
-      "bytes": 23823,
-      "sha256": "fa55899ec43d16e78fc8202c22cc7d3f68a7c75db0ecba49d9f5afbfdb216c0d"
+      "bytes": 23136,
+      "sha256": "10c61068ccf528826ac865bfd6540cacf4f69bf69d4213a5ce52c0e53a9555f9"
     }
   },
   "figures": [
@@ -1463,8 +1463,8 @@
   ],
   "report": {
     "path": "reports/PITCHATLAS_RESEARCH_REPORT.md",
-    "bytes": 35941,
-    "sha256": "0fad6e2eafa5384d851e7313c9a8626356ddc55a171bc187f2ecdbff7dbd5201",
+    "bytes": 35532,
+    "sha256": "5f7f1bacb2201ffe2aca1d79d15fa2cf9838b271cc23bb279f21f470d01924df",
     "n_figures_embedded": 16,
     "n_lines": 409
   },

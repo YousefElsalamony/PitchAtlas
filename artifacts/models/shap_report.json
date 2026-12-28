@@ -166,6 +166,6 @@
       "split": 707
     }
   ],
-  "gbdt_final_booster_sha256": "746992983bd93b4fd61582f675bfe9b33b49c8fba74745bbf708e04aa795f12c",
+  "gbdt_final_booster_sha256": "81f4a590fd3e77bb2112f80d78a15c5e9516db15041dcb21c4616462e0d13682",
   "runtime_seconds": 67.8
 }
